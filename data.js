@@ -337,8 +337,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c1.pdf",
       certificateUrl: "certificates/c1.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: true
     },
 
@@ -353,8 +352,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c2.pdf",
       certificateUrl: "certificates/c2.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -367,8 +365,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c3.pdf",
       certificateUrl: "certificates/c3.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -381,8 +378,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c4.pdf",
       certificateUrl: "certificates/c4.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -395,8 +391,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c5.pdf",
       certificateUrl: "certificates/c5.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -409,8 +404,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c6.pdf",
       certificateUrl: "certificates/c6.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -423,8 +417,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c7.pdf",
       certificateUrl: "certificates/c7.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -437,8 +430,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c8.pdf",
       certificateUrl: "certificates/c8.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -451,8 +443,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c9.pdf",
       certificateUrl: "certificates/c9.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -465,8 +456,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c10.pdf",
       certificateUrl: "certificates/c10.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -479,8 +469,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c11.pdf",
       certificateUrl: "certificates/c11.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -493,8 +482,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c12.pdf",
       certificateUrl: "certificates/c12.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -507,8 +495,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c13.pdf",
       certificateUrl: "certificates/c13.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -521,8 +508,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c14.pdf",
       certificateUrl: "certificates/c14.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -535,8 +521,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c15.pdf",
       certificateUrl: "certificates/c15.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -549,8 +534,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 7,
       image: "certificates/c16.pdf",
       certificateUrl: "certificates/c16.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     },
     {
@@ -563,8 +547,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 7,
       image: "certificates/c17.pdf",
       certificateUrl: "certificates/c17.pdf",
-      linkedinUrl: "",
-      credentialId: "",
+      
       featured: false
     }
   ],
@@ -588,7 +571,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 11,
       image: "certificates/c18.pdf",
       certificateUrl: "certificates/c18.pdf",
-      linkedinUrl: ""
+      
     },
     {
       id: "c19",
@@ -604,7 +587,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 10,
       image: "certificates/c19.pdf",
       certificateUrl: "certificates/c19.pdf",
-      linkedinUrl: ""
+      
     },
     {
       id: "c20",
@@ -620,7 +603,7 @@ const PORTFOLIO_DATA = {
       issueMonth: 5,
       image: "certificates/c20.pdf",
       certificateUrl: "certificates/c20.pdf",
-      linkedinUrl: ""
+      
     },
     {
       id: "c21",
@@ -630,13 +613,13 @@ const PORTFOLIO_DATA = {
       courseCode: "noc26-cs65",
       semester: "January–April 2026",
       result: "Completion",
-      score: "",
-      certificateDate: "",
+      
+      
       issueYear: 2026,
       issueMonth: 4,
       image: "certificates/c21.pdf",
       certificateUrl: "certificates/c21.pdf",
-      linkedinUrl: ""
+      
     }
   ],
 
