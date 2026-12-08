@@ -1,27 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tarun Ragav R | Data Analyst & Computer Science Engineering Student</title>
-  <meta name="description" content="Data Analyst portfolio of Tarun Ragav R — Second-year B.E. Computer Science & Engineering student (9.05/10 CGPA), Google Data Analytics Professional Certificate holder, Python, SQL, and Data Visualization practitioner." />
-  <meta name="keywords" content="Tarun Ragav R, Data Analyst, Data Visualization, Python, SQL, Google Data Analytics, NPTEL, Sports Analytics, Chennai" />
+  <title>Tarun Ragav R | Data Analyst Portfolio</title>
+  <meta name="description" content="Data Analyst portfolio of Tarun Ragav R — B.E. Computer Science & Engineering student (9.05/10 CGPA), Google Data Analytics Professional Certificate, Python, SQL, and Data Visualization." />
   <meta name="author" content="Tarun Ragav R" />
 
-  <!-- Open Graph Metadata -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Tarun Ragav R | Data Analyst Portfolio" />
-  <meta property="og:description" content="Data Analytics, Python, SQL, Data Visualization, Google Data Analytics Professional Certificate, NPTEL Distinctions, and Analytical Projects." />
-  <meta property="og:url" content="https://tarunragav.github.io/PORTFOLIO/" />
-  <meta property="og:image" content="profile.jpg" />
-
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png" />
 
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
@@ -34,14 +25,15 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
             mono: ['"JetBrains Mono"', 'monospace'],
           },
           colors: {
-            surface: {
-              dark: '#09090b',
-              darkCard: '#111114',
-              darkElevated: '#18181c',
+            obsidian: {
+              bg: '#050505',
+              card: '#0c0c0e',
+              elevated: '#141417',
+              border: '#242429'
             }
           }
         }
@@ -50,554 +42,117 @@
   </script>
 
   <style>
-    :root { --bg-grid: rgba(0, 0, 0, 0.04); }
-    html.dark { --bg-grid: rgba(255, 255, 255, 0.03); }
-
     body {
-      background-image: radial-gradient(var(--bg-grid) 1px, transparent 1px);
-      background-size: 24px 24px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
-
-    .glass-header {
+    main#page-root {
+      flex: 1 0 auto;
+    }
+    .glass-nav {
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
     }
-
-    .linear-card {
-      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease, box-shadow 0.22s ease;
+    .cert-card {
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .linear-card:hover { transform: translateY(-3px); }
-
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: rgba(113, 113, 122, 0.35); border-radius: 9999px; }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(14px);
-      transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    .cert-card:hover {
+      transform: translateY(-2px);
     }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
+    .page-fade-in {
+      animation: pageEnter 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes pageEnter {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .linear-card { transition: none; }
+      .page-fade-in { animation: none; }
+      .cert-card { transition: none; }
     }
   </style>
 </head>
-<body class="bg-zinc-50 text-zinc-900 dark:bg-surface-dark dark:text-zinc-100 antialiased selection:bg-emerald-500 selection:text-zinc-950">
-
-  <a href="#home" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-emerald-500 focus:text-zinc-950 focus:font-semibold focus:rounded-lg">
-    Skip to content
-  </a>
+<body class="bg-zinc-50 text-zinc-900 dark:bg-obsidian-bg dark:text-zinc-100 antialiased selection:bg-emerald-500 selection:text-zinc-950">
 
   <!-- ===================================================================== -->
-  <!-- TOP NAVIGATION                                                        -->
+  <!-- GLOBAL CONSISTENT NAVIGATION BAR                                      -->
   <!-- ===================================================================== -->
-  <header class="fixed top-0 inset-x-0 z-40 glass-header bg-white/85 dark:bg-surface-dark/85 border-b border-zinc-200/80 dark:border-zinc-800/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-      <a href="#home" class="flex items-center gap-3 focus:outline-none">
-        <img src="favicon.png" alt="RTR Emblem" onerror="this.style.display='none'" class="w-7 h-7 rounded-md object-cover border border-zinc-300 dark:border-zinc-700" />
-        <span id="nav-brand" class="font-extrabold tracking-tight text-base sm:text-lg">
+  <header class="sticky top-0 z-40 glass-nav bg-white/90 dark:bg-obsidian-bg/90 border-b border-zinc-200 dark:border-obsidian-border">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Left Branding -->
+      <a href="#/" class="flex items-center gap-2.5 shrink-0 focus:outline-none">
+        <img src="favicon.png" alt="RTR Logo" onerror="this.style.display='none'" class="w-7 h-7 rounded-md object-cover border border-zinc-300 dark:border-zinc-700" />
+        <span id="nav-brand" class="font-extrabold tracking-tight text-sm sm:text-base">
           <span class="text-emerald-500">R</span> <span class="text-emerald-500">T</span>ARUN <span class="text-emerald-500">R</span>AGAV
         </span>
       </a>
 
-      <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-5 text-xs font-medium text-zinc-600 dark:text-zinc-400">
-        <a href="#home" class="hover:text-zinc-950 dark:hover:text-white transition">Home</a>
-        <a href="#about" class="hover:text-zinc-950 dark:hover:text-white transition">About</a>
-        <a href="#skills" class="hover:text-zinc-950 dark:hover:text-white transition">Skills</a>
-        <a href="#projects" class="hover:text-zinc-950 dark:hover:text-white transition">Projects</a>
-        <a href="#certifications" class="hover:text-zinc-950 dark:hover:text-white transition">Certifications</a>
-        <a href="#achievements" class="hover:text-zinc-950 dark:hover:text-white transition">Achievements</a>
-        <a href="#coding-profiles" class="hover:text-zinc-950 dark:hover:text-white transition">Coding Profiles</a>
-        <a href="#government" class="hover:text-zinc-950 dark:hover:text-white transition">Gov Programmes</a>
-        <a href="#experience" class="hover:text-zinc-950 dark:hover:text-white transition">Experience</a>
-        <a href="#education" class="hover:text-zinc-950 dark:hover:text-white transition">Education</a>
-        <a href="#contact" class="hover:text-zinc-950 dark:hover:text-white transition">Contact</a>
+      <!-- Right Desktop Navigation (10 Independent Pages) -->
+      <nav id="desktop-nav" aria-label="Main Navigation" class="hidden xl:flex items-center gap-1 text-[12px] font-medium">
+        <!-- Populated dynamically from ROUTES -->
       </nav>
 
-      <div class="flex items-center gap-2.5">
-        <button id="theme-toggle" type="button" aria-label="Toggle Dark or Light Theme"
-          class="w-9 h-9 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard flex items-center justify-center text-zinc-700 dark:text-zinc-300 hover:border-emerald-500/60 transition">
-          <i id="theme-icon" class="fas fa-sun text-sm"></i>
+      <!-- Theme Toggle + Mobile Menu Button -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="theme-toggle" type="button" aria-label="Toggle Dark or Light Mode"
+          class="w-9 h-9 rounded-lg border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card flex items-center justify-center text-zinc-700 dark:text-zinc-300 hover:border-emerald-500/60 transition">
+          <i id="theme-icon" class="fas fa-sun text-xs"></i>
         </button>
 
-        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 hover:opacity-90 transition">
-          <span>Connect</span>
-          <i class="fas fa-arrow-right text-[10px]"></i>
-        </a>
-
-        <button id="mobile-menu-btn" type="button" aria-label="Open Navigation Menu" aria-expanded="false"
-          class="xl:hidden w-9 h-9 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard flex items-center justify-center text-zinc-700 dark:text-zinc-300">
-          <i class="fas fa-bars text-sm"></i>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Mobile Navigation" aria-expanded="false"
+          class="xl:hidden w-9 h-9 rounded-lg border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card flex items-center justify-center text-zinc-700 dark:text-zinc-300">
+          <i class="fas fa-bars text-xs"></i>
         </button>
       </div>
     </div>
 
-    <div id="mobile-menu" class="hidden xl:hidden border-t border-zinc-200 dark:border-zinc-800 bg-white/95 dark:bg-surface-dark/95 px-6 py-5">
-      <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm font-medium text-zinc-700 dark:text-zinc-300">
-        <a href="#home" class="mobile-nav-link py-1.5 hover:text-emerald-500">Home</a>
-        <a href="#about" class="mobile-nav-link py-1.5 hover:text-emerald-500">About</a>
-        <a href="#skills" class="mobile-nav-link py-1.5 hover:text-emerald-500">Skills</a>
-        <a href="#projects" class="mobile-nav-link py-1.5 hover:text-emerald-500">Projects</a>
-        <a href="#certifications" class="mobile-nav-link py-1.5 hover:text-emerald-500">Certifications</a>
-        <a href="#achievements" class="mobile-nav-link py-1.5 hover:text-emerald-500">Achievements</a>
-        <a href="#coding-profiles" class="mobile-nav-link py-1.5 hover:text-emerald-500">Coding Profiles</a>
-        <a href="#government" class="mobile-nav-link py-1.5 hover:text-emerald-500">Gov Programmes</a>
-        <a href="#experience" class="mobile-nav-link py-1.5 hover:text-emerald-500">Experience</a>
-        <a href="#education" class="mobile-nav-link py-1.5 hover:text-emerald-500">Education</a>
-        <a href="#contact" class="mobile-nav-link py-1.5 hover:text-emerald-500">Contact</a>
-      </div>
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden border-t border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-bg px-4 py-4">
+      <nav id="mobile-nav" aria-label="Mobile Navigation" class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 text-xs font-medium">
+        <!-- Populated dynamically from ROUTES -->
+      </nav>
     </div>
   </header>
 
-  <main>
-    <!-- =================================================================== -->
-    <!-- 1. HERO SECTION                                                     -->
-    <!-- =================================================================== -->
-    <section id="home" class="relative pt-28 pb-20 md:pt-36 md:pb-24 overflow-hidden border-b border-zinc-200/80 dark:border-zinc-800/80">
-      <div aria-hidden="true" class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[44rem] h-[22rem] rounded-full bg-gradient-to-r from-emerald-500/15 via-blue-500/10 to-transparent blur-3xl"></div>
-
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
-        <div class="grid lg:grid-cols-12 gap-12 items-center">
-          <!-- Left Identity -->
-          <div class="lg:col-span-7 space-y-6">
-            <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 text-xs font-mono">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              <span id="hero-availability">Open to Data Analyst & Analytics Internships</span>
-            </div>
-
-            <div class="space-y-2.5">
-              <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400" id="hero-location"></p>
-              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-zinc-950 dark:text-white leading-[1.1]" id="hero-name"></h1>
-              <p class="text-sm sm:text-base font-semibold text-emerald-600 dark:text-emerald-400 leading-snug" id="hero-designation"></p>
-            </div>
-
-            <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-300 leading-relaxed max-w-2xl" id="hero-headline"></p>
-
-            <!-- CTA Buttons -->
-            <div class="flex flex-wrap items-center gap-3 pt-1">
-              <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400 transition shadow-sm">
-                <i class="fas fa-chart-line"></i>
-                <span>Explore Analytical Work</span>
-              </a>
-
-              <button id="resume-btn" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-surface-darkCard hover:border-emerald-500 transition">
-                <i class="fas fa-file-arrow-down text-emerald-500"></i>
-                <span id="resume-btn-label">Download Resume</span>
-              </button>
-            </div>
-
-            <!-- Profile Links -->
-            <div class="flex flex-wrap items-center gap-4 pt-2 text-sm text-zinc-600 dark:text-zinc-400">
-              <a id="hero-github" href="https://github.com/TARUNRAGAV" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 hover:text-zinc-950 dark:hover:text-white transition">
-                <i class="fab fa-github text-base"></i>
-                <span>github.com/TARUNRAGAV</span>
-              </a>
-              <span class="text-zinc-300 dark:text-zinc-700">|</span>
-              <a id="hero-linkedin" href="https://www.linkedin.com/in/tarun-ragav/" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 hover:text-zinc-950 dark:hover:text-white transition">
-                <i class="fab fa-linkedin text-base text-blue-500"></i>
-                <span>LinkedIn</span>
-              </a>
-              <span class="text-zinc-300 dark:text-zinc-700">|</span>
-              <a id="hero-email" href="mailto:tarunragavravindran@gmail.com"
-                class="inline-flex items-center gap-2 hover:text-zinc-950 dark:hover:text-white transition">
-                <i class="fas fa-envelope text-base text-emerald-500"></i>
-                <span>tarunragavravindran@gmail.com</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Right Analyst Snapshot Card -->
-          <div class="lg:col-span-5">
-            <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard shadow-xl overflow-hidden">
-              <div class="px-4 py-3 border-b border-zinc-200 dark:border-zinc-800 bg-zinc-100/70 dark:bg-zinc-900/80 flex items-center justify-between">
-                <div class="flex items-center gap-2">
-                  <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
-                  <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
-                  <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
-                </div>
-                <span class="font-mono text-xs text-zinc-500">analyst_profile.sql</span>
-                <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">2026</span>
-              </div>
-
-              <div class="p-6 space-y-5">
-                <div class="flex items-center gap-4">
-                  <img id="hero-avatar" src="profile.jpg" alt="Tarun Ragav R"
-                    class="w-20 h-20 rounded-2xl object-cover border-2 border-emerald-500/40 shadow-md" />
-                  <div>
-                    <h2 class="font-bold text-lg text-zinc-950 dark:text-white">Tarun Ragav R</h2>
-                    <p class="text-xs font-mono text-zinc-500 dark:text-zinc-400">B.E. CSE • Second Year</p>
-                    <p class="text-xs text-zinc-600 dark:text-zinc-300 mt-1">Sri Sairam Engineering College</p>
-                  </div>
-                </div>
-
-                <div class="rounded-xl bg-zinc-950 text-zinc-200 p-4 font-mono text-xs leading-relaxed border border-zinc-800">
-                  <div class="text-zinc-500">-- Core Data Analyst Profile</div>
-                  <div><span class="text-sky-400">SELECT</span> role, cgpa, primary_stack</div>
-                  <div><span class="text-sky-400">FROM</span> tarun_ragav_profile</div>
-                  <div><span class="text-sky-400">WHERE</span> focus = <span class="text-emerald-400">'Data-Driven Decisions'</span>;</div>
-                  <div class="mt-2 pt-2 border-t border-zinc-800 text-zinc-400">
-                    <div>role: <span class="text-amber-300">"Data Analyst"</span></div>
-                    <div>cgpa: <span class="text-emerald-400">"9.05/10"</span></div>
-                    <div>stack: <span class="text-sky-300">["Python", "SQL", "Visualization", "BI"]</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4 Concise Hero Highlights (Rendered dynamically from data.js) -->
-        <div id="hero-highlights-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12 pt-10 border-t border-zinc-200/70 dark:border-zinc-800/70"></div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 2. ABOUT ME                                                         -->
-    <!-- =================================================================== -->
-    <section id="about" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="max-w-3xl mb-10">
-          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">01 / Analytical Profile</p>
-          <h2 class="text-3xl font-extrabold tracking-tight">About Me</h2>
-        </div>
-
-        <div class="grid lg:grid-cols-12 gap-10 items-start">
-          <div id="about-paragraphs" class="lg:col-span-7 space-y-4 text-zinc-600 dark:text-zinc-300 leading-relaxed text-base"></div>
-
-          <div class="lg:col-span-5 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6">
-            <h3 class="text-xs font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-4">Core Analytical Focus Areas</h3>
-            <div id="about-competencies" class="flex flex-wrap gap-2"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 3. TECHNICAL SKILLS                                                 -->
-    <!-- =================================================================== -->
-    <section id="skills" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="max-w-3xl mb-12">
-          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">02 / Technical Stack</p>
-          <h2 class="text-3xl font-extrabold tracking-tight">Technical Skills & Analytical Tooling</h2>
-        </div>
-
-        <div id="skills-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 4. PROJECTS SHOWCASE                                                -->
-    <!-- =================================================================== -->
-    <section id="projects" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-          <div>
-            <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">03 / Data & Engineering Work</p>
-            <h2 class="text-3xl font-extrabold tracking-tight">Projects & Analytical Case Studies</h2>
-          </div>
-
-          <div id="project-filters" class="flex flex-wrap gap-2"></div>
-        </div>
-
-        <div id="projects-grid" class="grid md:grid-cols-2 gap-6"></div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 5. CERTIFICATIONS & LEARNING (Google Featured + NPTEL + Courses)    -->
-    <!-- =================================================================== -->
-    <section id="certifications" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-14">
-        <!-- Section Header -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div>
-            <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">04 / Verified Credentials</p>
-            <div class="flex flex-wrap items-center gap-3">
-              <h2 class="text-3xl font-extrabold tracking-tight">Certifications & Learning</h2>
-              <span id="total-credentials-badge" class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">
-                21 Credentials
-              </span>
-            </div>
-          </div>
-
-          <!-- Search & Chronological Sort -->
-          <div class="flex flex-wrap items-center gap-3">
-            <div class="relative">
-              <i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400 text-xs"></i>
-              <input id="cert-search" type="search" placeholder="Search courses, issuers, skills..."
-                aria-label="Search certifications"
-                class="pl-8 pr-3 py-2 text-xs rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard focus:outline-none focus:border-emerald-500 w-60" />
-            </div>
-
-            <select id="cert-sort" aria-label="Sort certifications chronologically"
-              class="px-3 py-2 text-xs rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard focus:outline-none focus:border-emerald-500">
-              <option value="newest">Newest First</option>
-              <option value="oldest">Oldest First</option>
-            </select>
-          </div>
-        </div>
-
-        <!-- A. FEATURED PROFESSIONAL CERTIFICATE / SPECIALIZATION -->
-        <div id="featured-cert-container"></div>
-
-        <!-- B. NPTEL SUBSECTION -->
-        <div class="space-y-6">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-zinc-200 dark:border-zinc-800">
-            <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-500 flex items-center justify-center font-bold text-sm border border-amber-500/30">
-                <i class="fas fa-university"></i>
-              </div>
-              <div>
-                <h3 class="text-xl font-extrabold text-zinc-950 dark:text-white">NPTEL – National Programme on Technology Enhanced Learning</h3>
-                <p class="text-xs text-zinc-500">Proctored Academic Certifications • IIT / IISc Joint Initiative</p>
-              </div>
-            </div>
-            <span class="text-xs font-mono text-zinc-500">4 Verified Courses</span>
-          </div>
-
-          <div id="nptel-grid" class="grid md:grid-cols-2 gap-5"></div>
-        </div>
-
-        <!-- C. INDIVIDUAL COURSE CERTIFICATES WITH CATEGORY FILTERS -->
-        <div class="space-y-6">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-            <h3 class="text-xl font-extrabold text-zinc-950 dark:text-white">Specializations & Course Certificates</h3>
-            <span id="filtered-course-count" class="text-xs font-mono text-zinc-500"></span>
-          </div>
-
-          <div id="cert-category-filters" class="flex flex-wrap gap-2"></div>
-          <div id="certifications-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 6. ACHIEVEMENTS & RECOGNITION                                       -->
-    <!-- =================================================================== -->
-    <section id="achievements" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="max-w-3xl mb-12">
-          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">05 / Milestones & Distinctions</p>
-          <h2 class="text-3xl font-extrabold tracking-tight">Achievements & Recognition</h2>
-        </div>
-
-        <div id="achievements-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 7. CODING PROFILES & PLATFORM STATISTICS (Sourced from data.js)     -->
-    <!-- =================================================================== -->
-    <section id="coding-profiles" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
-          <div>
-            <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">06 / Verified Coding & Civic Activity</p>
-            <h2 class="text-3xl font-extrabold tracking-tight">Coding Profiles & Platform Progress</h2>
-            <p class="text-sm text-zinc-600 dark:text-zinc-400 mt-1">
-              All platform metrics are maintained centrally in <code>data.js</code> alongside live GitHub repository telemetry.
-            </p>
-          </div>
-          <div class="text-xs font-mono text-zinc-500">
-            Data Reference: <span id="metrics-last-updated">December 2026</span>
-          </div>
-        </div>
-
-        <div class="grid lg:grid-cols-2 gap-6 mb-6">
-          <!-- GitHub Card -->
-          <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-6">
-                <div class="flex items-center gap-3">
-                  <div class="w-11 h-11 rounded-xl bg-zinc-900 text-white dark:bg-zinc-800 flex items-center justify-center text-xl">
-                    <i class="fab fa-github"></i>
-                  </div>
-                  <div>
-                    <h3 class="font-bold text-lg">GitHub</h3>
-                    <p class="text-xs font-mono text-zinc-500">@TARUNRAGAV</p>
-                  </div>
-                </div>
-                <a href="https://github.com/TARUNRAGAV" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub Profile"
-                  class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500 transition text-xs font-medium">
-                  Profile <i class="fas fa-arrow-up-right-from-square ml-1 text-[10px]"></i>
-                </a>
-              </div>
-              <div id="github-stats-content" class="space-y-4"></div>
-            </div>
-          </div>
-
-          <!-- MyGov Card -->
-          <div id="mygov-dashboard-card" class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between"></div>
-
-          <!-- SkillRack Card -->
-          <div id="skillrack-dashboard-card" class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between"></div>
-
-          <!-- LeetCode Card -->
-          <div id="leetcode-dashboard-card" class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between"></div>
-        </div>
-
-        <div id="additional-platforms-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 8. GOVERNMENT PROGRAMMES & PROFESSIONAL DEVELOPMENT                 -->
-    <!-- =================================================================== -->
-    <section id="government" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="max-w-3xl mb-12">
-          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">07 / Public Initiatives & Training</p>
-          <h2 class="text-3xl font-extrabold tracking-tight">Government Programmes & Professional Development</h2>
-        </div>
-
-        <div id="government-grid" class="grid md:grid-cols-2 gap-6"></div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 9. EXPERIENCE & ACTIVITIES                                          -->
-    <!-- =================================================================== -->
-    <section id="experience" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="max-w-3xl mb-12">
-          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">08 / Leadership & Practice</p>
-          <h2 class="text-3xl font-extrabold tracking-tight">Experience & Activities</h2>
-        </div>
-
-        <div id="experience-timeline" class="relative border-l border-zinc-200 dark:border-zinc-800 ml-3 space-y-8"></div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 10. EDUCATION                                                       -->
-    <!-- =================================================================== -->
-    <section id="education" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="max-w-3xl mb-12">
-          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">09 / Academic Foundation</p>
-          <h2 class="text-3xl font-extrabold tracking-tight">Education</h2>
-        </div>
-
-        <div id="education-list" class="space-y-6"></div>
-      </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 11. CONTACT                                                         -->
-    <!-- =================================================================== -->
-    <section id="contact" class="py-20 reveal">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="grid lg:grid-cols-12 gap-12">
-          <div class="lg:col-span-5 space-y-6">
-            <div>
-              <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">10 / Get In Touch</p>
-              <h2 class="text-3xl font-extrabold tracking-tight">Connect for Data Analytics & Engineering Roles</h2>
-              <p class="text-sm text-zinc-600 dark:text-zinc-400 mt-3 leading-relaxed">
-                Available for Data Analyst internships, business intelligence projects, sports analytics collaborations, and data-driven software engineering opportunities.
-              </p>
-            </div>
-
-            <div class="space-y-3">
-              <a href="mailto:tarunragavravindran@gmail.com"
-                class="flex items-center gap-4 p-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard hover:border-emerald-500/60 transition">
-                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center">
-                  <i class="fas fa-envelope"></i>
-                </div>
-                <div>
-                  <div class="text-xs font-mono text-zinc-500">Email</div>
-                  <div class="text-sm font-semibold break-all">tarunragavravindran@gmail.com</div>
-                </div>
-              </a>
-
-              <a href="https://www.linkedin.com/in/tarun-ragav/" target="_blank" rel="noopener noreferrer"
-                class="flex items-center gap-4 p-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard hover:border-emerald-500/60 transition">
-                <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-500 flex items-center justify-center">
-                  <i class="fab fa-linkedin-in"></i>
-                </div>
-                <div>
-                  <div class="text-xs font-mono text-zinc-500">LinkedIn</div>
-                  <div class="text-sm font-semibold">linkedin.com/in/tarun-ragav</div>
-                </div>
-              </a>
-
-              <a href="https://github.com/TARUNRAGAV" target="_blank" rel="noopener noreferrer"
-                class="flex items-center gap-4 p-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard hover:border-emerald-500/60 transition">
-                <div class="w-10 h-10 rounded-xl bg-zinc-500/10 text-zinc-700 dark:text-zinc-200 flex items-center justify-center">
-                  <i class="fab fa-github"></i>
-                </div>
-                <div>
-                  <div class="text-xs font-mono text-zinc-500">GitHub</div>
-                  <div class="text-sm font-semibold">github.com/TARUNRAGAV</div>
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <div class="lg:col-span-7">
-            <form id="contact-form" novalidate class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-8 space-y-5 shadow-sm">
-              <div class="grid sm:grid-cols-2 gap-5">
-                <div>
-                  <label for="contact-name" class="block text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Your Name *</label>
-                  <input id="contact-name" name="name" type="text" required placeholder="Jane Doe"
-                    class="w-full px-4 py-3 rounded-xl text-sm border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 focus:outline-none focus:border-emerald-500" />
-                </div>
-                <div>
-                  <label for="contact-email" class="block text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Email Address *</label>
-                  <input id="contact-email" name="email" type="email" required placeholder="jane@company.com"
-                    class="w-full px-4 py-3 rounded-xl text-sm border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 focus:outline-none focus:border-emerald-500" />
-                </div>
-              </div>
-
-              <div>
-                <label for="contact-subject" class="block text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Subject *</label>
-                <input id="contact-subject" name="subject" type="text" required placeholder="Data Analyst Internship / Collaboration"
-                  class="w-full px-4 py-3 rounded-xl text-sm border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 focus:outline-none focus:border-emerald-500" />
-              </div>
-
-              <div>
-                <label for="contact-message" class="block text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Message *</label>
-                <textarea id="contact-message" name="message" rows="4" required placeholder="Share details about the opportunity or analytical project..."
-                  class="w-full px-4 py-3 rounded-xl text-sm border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 focus:outline-none focus:border-emerald-500"></textarea>
-              </div>
-
-              <div id="contact-feedback" role="status" aria-live="polite" class="hidden text-xs font-medium p-3.5 rounded-xl"></div>
-
-              <button type="submit"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400 transition">
-                <i class="fas fa-paper-plane"></i>
-                <span>Send Message</span>
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+  <!-- ===================================================================== -->
+  <!-- DYNAMIC ROUTE OUTLET (ONLY CURRENTLY SELECTED PAGE IS RENDERED HERE)  -->
+  <!-- ===================================================================== -->
+  <main id="page-root" aria-live="polite"></main>
 
   <!-- ===================================================================== -->
-  <!-- FOOTER                                                                -->
+  <!-- REUSABLE GLOBAL FOOTER (APPEARS ON EVERY PAGE)                        -->
   <!-- ===================================================================== -->
-  <footer class="border-t border-zinc-200/80 dark:border-zinc-800/80 py-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
-      <div>© 2026 <strong class="text-zinc-800 dark:text-zinc-200">Tarun Ragav R</strong>. Data Analyst Portfolio.</div>
-      <div class="font-mono">Tambaram, Chennai • B.E. CSE (9.05/10 CGPA)</div>
-    </div>
+  <footer id="global-footer" class="border-t border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card mt-16">
+    <!-- Rendered once globally from data.js -->
   </footer>
+
+  <!-- ===================================================================== -->
+  <!-- CERTIFICATE LIGHTBOX / MODAL PREVIEW                                  -->
+  <!-- ===================================================================== -->
+  <div id="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title"
+    class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm p-4 sm:p-6 overflow-y-auto flex items-center justify-center">
+    <div class="relative w-full max-w-4xl rounded-xl border border-zinc-800 bg-obsidian-card text-white p-5 sm:p-6 shadow-2xl my-6">
+      <div class="flex items-start justify-between gap-4 pb-4 mb-4 border-b border-zinc-800">
+        <div>
+          <h3 id="lightbox-title" class="text-lg sm:text-xl font-bold text-white"></h3>
+          <p id="lightbox-meta" class="text-xs text-zinc-400 mt-1"></p>
+        </div>
+        <button id="close-lightbox" type="button" aria-label="Close Certificate Preview"
+          class="w-9 h-9 rounded-lg border border-zinc-700 flex items-center justify-center text-zinc-400 hover:text-white hover:border-zinc-500 shrink-0">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div id="lightbox-body" class="w-full"></div>
+    </div>
+  </div>
 
   <!-- ===================================================================== -->
   <!-- PROJECT CASE STUDY MODAL                                              -->
   <!-- ===================================================================== -->
   <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title"
-    class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm p-4 sm:p-6 overflow-y-auto flex items-center justify-center">
-    <div class="relative w-full max-w-3xl rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-8 shadow-2xl my-8">
+    class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm p-4 sm:p-6 overflow-y-auto flex items-center justify-center">
+    <div class="relative w-full max-w-3xl rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-obsidian-card p-6 sm:p-8 shadow-2xl my-8">
       <button id="close-project-modal" type="button" aria-label="Close Project Details"
         class="absolute top-5 right-5 w-9 h-9 rounded-lg border border-zinc-200 dark:border-zinc-800 flex items-center justify-center text-zinc-500 hover:text-zinc-950 dark:hover:text-white">
         <i class="fas fa-times"></i>
@@ -606,21 +161,53 @@
     </div>
   </div>
 
-  <!-- Centralized Portfolio Data -->
+  <!-- Centralized Data Source -->
   <script src="data.js"></script>
 
-  <!-- Rendering Engine -->
+  <!-- Multi-Page Router & View Engine -->
   <script>
     (function () {
       if (typeof PORTFOLIO_DATA === 'undefined') {
-        console.error('PORTFOLIO_DATA is missing. Ensure data.js is loaded properly.');
+        document.getElementById('page-root').innerHTML = '<div class="p-10 text-center text-red-500">Error: data.js could not be loaded.</div>';
         return;
       }
 
       const data = PORTFOLIO_DATA;
-      const { personalInfo, socialLinks, professionalSummary, education, technicalSkills, projects, certifications, nptelCertificates, codingProfiles, platformStatistics, achievements, governmentProgrammes, experience } = data;
+      const {
+        personalInfo,
+        socialLinks,
+        professionalSummary,
+        education,
+        technicalSkills,
+        projects,
+        certifications,
+        nptelCertificates,
+        codingProfiles,
+        platformStatistics,
+        achievements,
+        governmentProgrammes,
+        experience
+      } = data;
 
-      // 1. Theme Toggle
+      // ---------------------------------------------------------------------
+      // 1. ROUTE DEFINITIONS (10 Dedicated Pages — Contact is Global Footer)
+      // ---------------------------------------------------------------------
+      const ROUTES = [
+        { path: '/', label: 'Home', title: `${personalInfo.fullName} | Data Analyst Portfolio` },
+        { path: '/about', label: 'About', title: `About | ${personalInfo.fullName}` },
+        { path: '/skills', label: 'Skills', title: `Skills | ${personalInfo.fullName}` },
+        { path: '/projects', label: 'Projects', title: `Projects | ${personalInfo.fullName}` },
+        { path: '/certifications', label: 'Courses & Certifications', title: `Courses & Certifications | ${personalInfo.fullName}` },
+        { path: '/achievements', label: 'Achievements', title: `Achievements | ${personalInfo.fullName}` },
+        { path: '/coding-profiles', label: 'Coding Profiles', title: `Coding Profiles | ${personalInfo.fullName}` },
+        { path: '/government', label: 'Government Programmes', title: `Government Programmes | ${personalInfo.fullName}` },
+        { path: '/experience', label: 'Experience & Activities', title: `Experience & Activities | ${personalInfo.fullName}` },
+        { path: '/education', label: 'Education', title: `Education | ${personalInfo.fullName}` }
+      ];
+
+      // ---------------------------------------------------------------------
+      // 2. THEME & BRANDING INITIALIZATION
+      // ---------------------------------------------------------------------
       const htmlEl = document.documentElement;
       const themeToggle = document.getElementById('theme-toggle');
       const themeIcon = document.getElementById('theme-icon');
@@ -628,193 +215,395 @@
       function applyTheme(theme) {
         if (theme === 'dark') {
           htmlEl.classList.add('dark');
-          themeIcon.className = 'fas fa-sun text-sm';
+          themeIcon.className = 'fas fa-sun text-xs';
         } else {
           htmlEl.classList.remove('dark');
-          themeIcon.className = 'fas fa-moon text-sm';
+          themeIcon.className = 'fas fa-moon text-xs';
         }
         localStorage.setItem('rtr_portfolio_theme', theme);
       }
-
       applyTheme(localStorage.getItem('rtr_portfolio_theme') || 'dark');
       themeToggle.addEventListener('click', () => {
         applyTheme(htmlEl.classList.contains('dark') ? 'light' : 'dark');
       });
 
-      // 2. Mobile Navigation
-      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      mobileMenuBtn.addEventListener('click', () => {
-        const expanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
-        mobileMenuBtn.setAttribute('aria-expanded', String(!expanded));
-        mobileMenu.classList.toggle('hidden');
-      });
-      document.querySelectorAll('.mobile-nav-link').forEach(link => {
-        link.addEventListener('click', () => {
-          mobileMenu.classList.add('hidden');
-          mobileMenuBtn.setAttribute('aria-expanded', 'false');
-        });
-      });
-
-      // 3. Hero Section & 4 Dynamic Highlights
       const brandHtml = personalInfo.brandSegments
         .map(seg => seg.accent ? `<span class="text-emerald-500">${seg.text}</span>` : seg.text)
         .join('');
       document.getElementById('nav-brand').innerHTML = brandHtml;
-      document.getElementById('hero-name').innerHTML = brandHtml;
-      document.getElementById('hero-availability').textContent = personalInfo.availability;
-      document.getElementById('hero-location').innerHTML = `<i class="fas fa-location-dot text-emerald-500 mr-1.5"></i>${personalInfo.location}`;
-      document.getElementById('hero-designation').textContent = personalInfo.designation;
-      document.getElementById('hero-headline').textContent = personalInfo.headline;
-      document.getElementById('metrics-last-updated').textContent = platformStatistics.lastUpdated;
 
-      const resumeBtn = document.getElementById('resume-btn');
-      const resumeBtnLabel = document.getElementById('resume-btn-label');
-      if (!personalInfo.resumeUrl) {
-        resumeBtnLabel.textContent = 'Request Resume';
-      }
-      resumeBtn.addEventListener('click', () => {
-        if (personalInfo.resumeUrl) {
-          window.open(personalInfo.resumeUrl, '_blank', 'noopener');
-        } else {
-          document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-          const subj = document.getElementById('contact-subject');
-          if (subj && !subj.value) subj.value = 'Resume Request — Tarun Ragav R (Data Analyst)';
-        }
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
       });
 
-      document.getElementById('hero-highlights-grid').innerHTML = professionalSummary.highlights.map(h => `
-        <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white/90 dark:bg-surface-darkCard/90 p-5 flex items-start gap-3.5">
-          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
-            <i class="fas ${h.icon || 'fa-check'}"></i>
-          </div>
-          <div>
-            <div class="font-extrabold text-sm sm:text-base text-zinc-950 dark:text-white">${h.title}</div>
-            <div class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">${h.subtitle}</div>
-          </div>
-        </div>
-      `).join('');
+      function renderNavBars(activePath) {
+        const desktopNav = document.getElementById('desktop-nav');
+        const mobileNav = document.getElementById('mobile-nav');
 
-      // 4. About Section
-      document.getElementById('about-paragraphs').innerHTML = professionalSummary.paragraphs
-        .map(p => `<p>${p}</p>`)
-        .join('');
+        desktopNav.innerHTML = ROUTES.map(r => {
+          const isActive = r.path === activePath;
+          return `
+            <a href="#${r.path}"
+              class="px-2.5 py-1.5 rounded-lg transition whitespace-nowrap ${
+                isActive
+                  ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-semibold border border-emerald-500/30'
+                  : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-900'
+              }">
+              ${r.label}
+            </a>
+          `;
+        }).join('');
 
-      document.getElementById('about-competencies').innerHTML = professionalSummary.coreCompetencies
-        .map(c => `
-          <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-zinc-900 text-zinc-800 dark:text-zinc-200 border border-zinc-200/80 dark:border-zinc-800">
-            ${c}
-          </span>
-        `).join('');
+        mobileNav.innerHTML = ROUTES.map(r => {
+          const isActive = r.path === activePath;
+          return `
+            <a href="#${r.path}"
+              class="mobile-route-link px-3 py-2 rounded-lg transition ${
+                isActive
+                  ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-semibold border border-emerald-500/30'
+                  : 'text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-900'
+              }">
+              ${r.label}
+            </a>
+          `;
+        }).join('');
 
-      // 5. Technical Skills
-      document.getElementById('skills-grid').innerHTML = technicalSkills.map(group => `
-        <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-9 h-9 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center text-sm">
-              <i class="fas ${group.icon}"></i>
-            </div>
-            <h3 class="font-bold text-sm text-zinc-950 dark:text-white">${group.category}</h3>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            ${group.items.map(item => `
-              <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-800">
-                ${item}
-              </span>
-            `).join('')}
-          </div>
-        </div>
-      `).join('');
-
-      // 6. Projects & Case Study Modal
-      let activeProjectCategory = 'All';
-      const projectCategories = ['All', ...new Set(projects.map(p => p.category))];
-
-      function renderProjectFilters() {
-        document.getElementById('project-filters').innerHTML = projectCategories.map(cat => `
-          <button type="button" data-pcat="${cat}"
-            class="project-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition ${
-              cat === activeProjectCategory
-                ? 'bg-emerald-500 text-zinc-950 border-emerald-500 font-semibold'
-                : 'border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard text-zinc-600 dark:text-zinc-400 hover:border-emerald-500/50'
-            }">
-            ${cat}
-          </button>
-        `).join('');
-
-        document.querySelectorAll('.project-filter-btn').forEach(btn => {
-          btn.addEventListener('click', () => {
-            activeProjectCategory = btn.dataset.pcat;
-            renderProjectFilters();
-            renderProjects();
+        document.querySelectorAll('.mobile-route-link').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
           });
         });
       }
 
-      function renderProjects() {
-        const filtered = activeProjectCategory === 'All'
-          ? projects
-          : projects.filter(p => p.category === activeProjectCategory);
-
-        document.getElementById('projects-grid').innerHTML = filtered.map(proj => `
-          <article class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-7 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="text-xs font-mono text-emerald-600 dark:text-emerald-400">${proj.category}</span>
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono border ${
-                  proj.status === 'Completed' || proj.status === 'Prototype Completed'
-                    ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400'
-                    : 'border-amber-500/30 bg-amber-500/10 text-amber-600 dark:text-amber-400'
-                }">${proj.status}</span>
+      // ---------------------------------------------------------------------
+      // 3. GLOBAL REUSABLE FOOTER (RENDERED ONCE ACROSS ALL PAGES)
+      // ---------------------------------------------------------------------
+      function renderGlobalFooter() {
+        const footer = document.getElementById('global-footer');
+        footer.innerHTML = `
+          <div class="max-w-[1380px] mx-auto px-4 sm:px-6 py-12">
+            <div class="grid lg:grid-cols-12 gap-10 pb-10 border-b border-zinc-200 dark:border-obsidian-border">
+              <!-- Column 1: Identity & Bio -->
+              <div class="lg:col-span-5 space-y-4">
+                <div class="flex items-center gap-2.5">
+                  <img src="favicon.png" alt="RTR" onerror="this.style.display='none'" class="w-7 h-7 rounded-md object-cover border border-zinc-300 dark:border-zinc-700" />
+                  <span class="font-extrabold text-lg tracking-tight">${brandHtml}</span>
+                </div>
+                <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed max-w-md">
+                  ${personalInfo.footerBio}
+                </p>
+                <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                  <a href="mailto:${personalInfo.email}"
+                    class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium border border-zinc-200 dark:border-obsidian-border bg-zinc-50 dark:bg-obsidian-elevated hover:border-emerald-500/60 transition">
+                    <i class="fas fa-envelope text-emerald-500"></i>
+                    <span>${personalInfo.email}</span>
+                  </a>
+                  <a href="${socialLinks.linkedin}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+                    class="w-9 h-9 rounded-lg border border-zinc-200 dark:border-obsidian-border bg-zinc-50 dark:bg-obsidian-elevated flex items-center justify-center text-blue-500 hover:border-emerald-500/60 transition">
+                    <i class="fab fa-linkedin-in"></i>
+                  </a>
+                  <a href="${socialLinks.github}" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+                    class="w-9 h-9 rounded-lg border border-zinc-200 dark:border-obsidian-border bg-zinc-50 dark:bg-obsidian-elevated flex items-center justify-center text-zinc-800 dark:text-zinc-200 hover:border-emerald-500/60 transition">
+                    <i class="fab fa-github"></i>
+                  </a>
+                  <button id="footer-resume-btn" type="button"
+                    class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400 transition">
+                    <i class="fas fa-file-arrow-down"></i>
+                    <span>${personalInfo.resumeUrl ? 'Download Resume' : 'Request Resume'}</span>
+                  </button>
+                </div>
               </div>
 
-              <h3 class="text-xl font-bold text-zinc-950 dark:text-white mb-1.5">${proj.title}</h3>
-              <p class="text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-4">${proj.tagline}</p>
-              <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-5">${proj.overview}</p>
+              <!-- Column 2: Quick Navigation -->
+              <div class="lg:col-span-3 space-y-3">
+                <h3 class="text-xs font-mono uppercase tracking-wider text-zinc-500">Portfolio Pages</h3>
+                <div class="grid grid-cols-2 gap-2 text-xs text-zinc-600 dark:text-zinc-400">
+                  ${ROUTES.map(r => `<a href="#${r.path}" class="hover:text-emerald-500 transition">${r.label}</a>`).join('')}
+                </div>
+              </div>
 
-              <div class="flex flex-wrap gap-1.5 mb-6">
-                ${proj.technologies.map(t => `
-                  <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/70 dark:border-zinc-800">${t}</span>
-                `).join('')}
+              <!-- Column 3: Compact Direct Message Form -->
+              <div class="lg:col-span-4">
+                <h3 class="text-xs font-mono uppercase tracking-wider text-zinc-500 mb-3">Quick Contact</h3>
+                <form id="footer-contact-form" novalidate class="space-y-2.5">
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <input id="fc-name" type="text" required placeholder="Your Name"
+                      class="w-full px-3 py-2 rounded-lg text-xs border border-zinc-200 dark:border-obsidian-border bg-zinc-50 dark:bg-obsidian-elevated focus:outline-none focus:border-emerald-500" />
+                    <input id="fc-email" type="email" required placeholder="Your Email"
+                      class="w-full px-3 py-2 rounded-lg text-xs border border-zinc-200 dark:border-obsidian-border bg-zinc-50 dark:bg-obsidian-elevated focus:outline-none focus:border-emerald-500" />
+                  </div>
+                  <div class="flex gap-2">
+                    <input id="fc-message" type="text" required placeholder="Message regarding Data Analyst roles or projects..."
+                      class="w-full px-3 py-2 rounded-lg text-xs border border-zinc-200 dark:border-obsidian-border bg-zinc-50 dark:bg-obsidian-elevated focus:outline-none focus:border-emerald-500" />
+                    <button type="submit"
+                      class="px-4 py-2 rounded-lg text-xs font-semibold bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 hover:opacity-90 shrink-0 transition">
+                      Send
+                    </button>
+                  </div>
+                  <p id="fc-feedback" class="hidden text-[11px] font-medium"></p>
+                </form>
               </div>
             </div>
 
-            <div class="pt-4 border-t border-zinc-200/80 dark:border-zinc-800/80 flex flex-wrap items-center justify-between gap-3">
-              <button type="button" data-open-project="${proj.id}"
-                class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
-                <span>View Case Study</span>
-                <i class="fas fa-arrow-right text-[10px]"></i>
-              </button>
-
-              <div class="flex items-center gap-2">
-                ${proj.githubUrl ? `
-                  <a href="${proj.githubUrl}" target="_blank" rel="noopener noreferrer"
-                    class="px-3 py-1.5 rounded-lg text-xs font-medium border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500 transition">
-                    <i class="fab fa-github mr-1"></i>Repo
-                  </a>` : ''}
-                ${proj.liveUrl ? `
-                  <a href="${proj.liveUrl}" target="_blank" rel="noopener noreferrer"
-                    class="px-3 py-1.5 rounded-lg text-xs font-medium bg-zinc-900 text-white dark:bg-white dark:text-zinc-950">
-                    Live Demo
-                  </a>` : ''}
-              </div>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
+              <div>© 2026 <strong class="text-zinc-800 dark:text-zinc-200">${personalInfo.fullName}</strong>. All rights reserved.</div>
+              <div class="font-mono">${personalInfo.location} • B.E. CSE (CGPA: 9.05/10)</div>
             </div>
-          </article>
-        `).join('');
+          </div>
+        `;
 
-        document.querySelectorAll('[data-open-project]').forEach(btn => {
-          btn.addEventListener('click', () => openProjectModal(btn.dataset.openProject));
+        document.getElementById('footer-resume-btn').addEventListener('click', () => {
+          if (personalInfo.resumeUrl) {
+            window.open(personalInfo.resumeUrl, '_blank', 'noopener');
+          } else {
+            window.location.href = `mailto:${personalInfo.email}?subject=${encodeURIComponent('Resume Request — Tarun Ragav R (Data Analyst)')}`;
+          }
+        });
+
+        document.getElementById('footer-contact-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('fc-name').value.trim();
+          const email = document.getElementById('fc-email').value.trim();
+          const msg = document.getElementById('fc-message').value.trim();
+          const fb = document.getElementById('fc-feedback');
+
+          if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !msg) {
+            fb.className = 'text-[11px] font-medium text-rose-500';
+            fb.textContent = 'Please enter a valid name, email, and message.';
+            fb.classList.remove('hidden');
+            return;
+          }
+
+          fb.className = 'text-[11px] font-medium text-emerald-500';
+          fb.textContent = 'Opening your email client...';
+          fb.classList.remove('hidden');
+          window.location.href = `mailto:${personalInfo.email}?subject=${encodeURIComponent(`Portfolio Inquiry from ${name}`)}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${msg}`)}`;
         });
       }
 
-      const projectModal = document.getElementById('project-modal');
-      const projectModalBody = document.getElementById('project-modal-body');
+      // ---------------------------------------------------------------------
+      // 4. CERTIFICATE CARD & LIGHTBOX HELPERS (COURSERA-STYLE GALLERY)
+      // ---------------------------------------------------------------------
+      function buildLinkedInAddUrl(cert) {
+        if (cert.linkedinUrl) return cert.linkedinUrl;
+        const params = new URLSearchParams({
+          startTask: 'CERTIFICATION_NAME',
+          name: cert.title,
+          organizationName: cert.issuer
+        });
+        if (cert.issueYear) params.set('issueYear', String(cert.issueYear));
+        if (cert.issueMonth) params.set('issueMonth', String(cert.issueMonth));
+        if (cert.credentialId) params.set('certId', cert.credentialId);
+        if (cert.certificateUrl && /^https?:\/\//i.test(cert.certificateUrl)) {
+          params.set('certUrl', cert.certificateUrl);
+        }
+        return `https://www.linkedin.com/profile/add?${params.toString()}`;
+      }
 
+      function isPdfAsset(path) {
+        return typeof path === 'string' && /\.pdf(\?.*)?$/i.test(path.trim());
+      }
+
+      function renderCertificateMedia(cert) {
+        const src = (cert.image || '').trim();
+        const placeholderHtml = `
+          <div class="cert-placeholder w-full h-full flex flex-col items-center justify-center bg-zinc-950 text-zinc-500 p-4 text-center">
+            <i class="fas fa-award text-2xl text-zinc-700 mb-2"></i>
+            <span class="text-[11px] font-mono text-zinc-500">Certificate Preview</span>
+            <span class="text-[10px] font-mono text-zinc-600 mt-0.5">${src || 'Upload to /certificates/'}</span>
+          </div>
+        `;
+
+        if (!src) return placeholderHtml;
+
+        if (isPdfAsset(src)) {
+          // Renders PDF preview frame cleanly and falls back gracefully if file is not yet uploaded
+          return `
+            <div class="relative w-full h-full bg-zinc-950 overflow-hidden">
+              <object data="${src}#toolbar=0&navpanes=0&scrollbar=0&view=FitH" type="application/pdf" class="w-full h-full pointer-events-none">
+                ${placeholderHtml}
+              </object>
+              <div class="absolute inset-0 bg-transparent"></div>
+            </div>
+          `;
+        }
+
+        return `
+          <img src="${src}" alt="${cert.title} Certificate" loading="lazy"
+            onerror="this.parentElement.innerHTML = \`${placeholderHtml.replace(/`/g, '\\`')}\`"
+            class="w-full h-full object-contain bg-zinc-950 transition-transform duration-300 group-hover:scale-[1.02]" />
+        `;
+      }
+
+      function openCertificateLightbox(cert) {
+        const lightbox = document.getElementById('cert-lightbox');
+        const titleEl = document.getElementById('lightbox-title');
+        const metaEl = document.getElementById('lightbox-meta');
+        const bodyEl = document.getElementById('lightbox-body');
+
+        titleEl.textContent = cert.title;
+        const metaParts = [cert.issuer];
+        if (cert.courseCode) metaParts.push(`Course Code: ${cert.courseCode}`);
+        if (cert.semester) metaParts.push(cert.semester);
+        if (cert.result) metaParts.push(cert.score ? `${cert.result} · ${cert.score}` : cert.result);
+        if (cert.certificateDate || cert.completionDate) {
+          metaParts.push(cert.certificateDate || `Completed ${cert.completionDate}`);
+        }
+        metaEl.textContent = metaParts.join(' • ');
+
+        const targetAsset = (cert.certificateUrl || cert.image || '').trim();
+        if (!targetAsset) {
+          bodyEl.innerHTML = `
+            <div class="h-80 rounded-xl border border-zinc-800 bg-zinc-950 flex flex-col items-center justify-center text-zinc-400 p-6 text-center">
+              <i class="fas fa-file-circle-plus text-3xl text-zinc-600 mb-3"></i>
+              <p class="text-sm font-medium text-zinc-300">Certificate file not yet uploaded</p>
+              <p class="text-xs font-mono text-zinc-500 mt-1">Place the file in your repository's <code>certificates/</code> folder to enable full preview.</p>
+            </div>
+          `;
+        } else if (isPdfAsset(targetAsset)) {
+          bodyEl.innerHTML = `
+            <div class="space-y-3">
+              <div class="w-full h-[70vh] rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950">
+                <iframe src="${targetAsset}" title="${cert.title}" class="w-full h-full"></iframe>
+              </div>
+              <div class="flex justify-end">
+                <a href="${targetAsset}" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400">
+                  <span>Open PDF in New Tab</span>
+                  <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          `;
+        } else {
+          bodyEl.innerHTML = `
+            <div class="rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950 flex items-center justify-center">
+              <img src="${targetAsset}" alt="${cert.title}" class="max-h-[75vh] w-auto object-contain" />
+            </div>
+          `;
+        }
+
+        lightbox.classList.remove('hidden');
+      }
+
+      document.getElementById('close-lightbox').addEventListener('click', () => {
+        document.getElementById('cert-lightbox').classList.add('hidden');
+      });
+      document.getElementById('cert-lightbox').addEventListener('click', (e) => {
+        if (e.target.id === 'cert-lightbox') {
+          document.getElementById('cert-lightbox').classList.add('hidden');
+        }
+      });
+
+      /**
+       * Renders a certificate card in the EXACT required vertical order:
+       * 1. Actual certificate image
+       * 2. Certificate title
+       * 3. "Add to LinkedIn" link
+       * 4. "View Certificate" link
+       * 5. Issuing organization
+       * 6. Completion date (+ NPTEL compact metadata where applicable)
+       */
+      function renderGalleryCertificateCard(cert, isNptel = false) {
+        const linkedinHref = buildLinkedInAddUrl(cert);
+        const rawUrl = (cert.certificateUrl || '').trim();
+        const isExternalUrl = /^https?:\/\//i.test(rawUrl);
+        const hasValidDestination = Boolean(rawUrl || (cert.image || '').trim());
+
+        const viewCertHtml = hasValidDestination
+          ? (isExternalUrl
+              ? `<a href="${rawUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-medium text-sky-400 hover:text-sky-300 hover:underline w-fit">
+                   <span>View Certificate</span>
+                   <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+                 </a>`
+              : `<button type="button" data-preview-cert="${cert.id}" class="inline-flex items-center gap-1.5 text-xs font-medium text-sky-400 hover:text-sky-300 hover:underline w-fit text-left">
+                   <span>View Certificate</span>
+                 </button>`)
+          : '';
+
+        let nptelMetaHtml = '';
+        if (isNptel) {
+          const isGold = cert.result === 'Elite + Gold';
+          const isSilver = cert.result === 'Elite + Silver';
+          const badgeClasses = isGold
+            ? 'text-amber-300 bg-amber-500/15 border-amber-400/35'
+            : isSilver
+              ? 'text-zinc-200 bg-zinc-400/15 border-zinc-400/35'
+              : 'text-zinc-400 bg-zinc-800/80 border-zinc-700';
+
+          const resultDisplay = cert.score ? `${cert.result} · ${cert.score}` : cert.result;
+
+          nptelMetaHtml = `
+            <div class="pt-2.5 mt-2.5 border-t border-zinc-800/90 space-y-1.5">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono border ${badgeClasses}">
+                  ${resultDisplay}
+                </span>
+              </div>
+              <div class="text-[11px] font-mono text-zinc-400">
+                ${cert.courseCode} · ${cert.semester}
+              </div>
+              ${cert.certificateDate ? `<div class="text-xs text-zinc-400">Issued ${cert.certificateDate}</div>` : ''}
+            </div>
+          `;
+        }
+
+        const dateLine = !isNptel && cert.completionDate
+          ? `<div class="text-xs text-zinc-400">Completed ${cert.completionDate}</div>`
+          : '';
+
+        return `
+          <article class="cert-card group rounded-xl border border-zinc-800 bg-[#0a0a0c] hover:border-zinc-600 p-4 flex flex-col justify-between">
+            <div>
+              <!-- 1. Actual Certificate Image (Click to enlarge) -->
+              <div data-preview-cert="${cert.id}" role="button" tabindex="0" aria-label="Preview ${cert.title}"
+                class="aspect-[16/11] w-full rounded-lg overflow-hidden border border-zinc-800/90 bg-zinc-950 mb-4 cursor-pointer">
+                ${renderCertificateMedia(cert)}
+              </div>
+
+              <!-- 2. Certificate Title (White) -->
+              <h3 class="text-[15px] font-semibold text-white leading-snug mb-2.5 line-clamp-2">
+                ${cert.title}
+              </h3>
+
+              <!-- 3. "Add to LinkedIn" Link -->
+              <div class="flex flex-col gap-1.5 mb-3">
+                <a href="${linkedinHref}" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-xs font-medium text-sky-400 hover:text-sky-300 hover:underline w-fit">
+                  <i class="fab fa-linkedin text-[11px]"></i>
+                  <span>Add to LinkedIn</span>
+                </a>
+
+                <!-- 4. "View Certificate" Link -->
+                ${viewCertHtml}
+              </div>
+            </div>
+
+            <!-- 5. Issuing Organization & 6. Completion Date -->
+            <div class="pt-2 border-t border-zinc-900">
+              <div class="text-xs font-medium text-zinc-300">${cert.issuer}</div>
+              ${dateLine}
+              ${nptelMetaHtml}
+            </div>
+          </article>
+        `;
+      }
+
+      // ---------------------------------------------------------------------
+      // 5. PROJECT MODAL HELPER
+      // ---------------------------------------------------------------------
       function openProjectModal(projectId) {
         const proj = projects.find(p => p.id === projectId);
         if (!proj) return;
 
-        projectModalBody.innerHTML = `
+        const projectModal = document.getElementById('project-modal');
+        document.getElementById('project-modal-body').innerHTML = `
           <div class="space-y-6">
             <div>
               <div class="flex flex-wrap items-center gap-2 mb-2">
@@ -858,647 +647,720 @@
         projectModal.classList.remove('hidden');
       }
 
-      document.getElementById('close-project-modal').addEventListener('click', () => projectModal.classList.add('hidden'));
-      projectModal.addEventListener('click', (e) => { if (e.target === projectModal) projectModal.classList.add('hidden'); });
-
-      renderProjectFilters();
-      renderProjects();
-
-      // 7. Certifications & Learning (Featured Google Card + NPTEL + Filterable Courses)
-      const certCategories = [
-        "All",
-        "Professional Certificates / Specializations",
-        "Data Analytics",
-        "Programming & Computer Science",
-        "Sports Analytics",
-        "Professional Development",
-        "Other Technical Courses"
-      ];
-      let activeCertCategory = "All";
-      let certSearchQuery = "";
-      let certSortOrder = "newest";
-
-      function getIssuerIcon(issuer) {
-        const lower = issuer.toLowerCase();
-        if (lower.includes('google')) return 'fab fa-google text-emerald-500';
-        if (lower.includes('michigan')) return 'fas fa-university text-amber-500';
-        if (lower.includes('hong kong') || lower.includes('hyderabad')) return 'fas fa-landmark text-sky-500';
-        if (lower.includes('coursera')) return 'fas fa-graduation-cap text-blue-500';
-        if (lower.includes('scrimba')) return 'fas fa-code text-purple-500';
-        return 'fas fa-certificate text-emerald-500';
-      }
-
-      // Render Featured Google Data Analytics Professional Certificate
-      function renderFeaturedCertificate() {
-        const featured = certifications.find(c => c.featured);
-        const container = document.getElementById('featured-cert-container');
-        if (!featured) {
-          container.innerHTML = '';
-          return;
+      document.getElementById('close-project-modal').addEventListener('click', () => {
+        document.getElementById('project-modal').classList.add('hidden');
+      });
+      document.getElementById('project-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'project-modal') {
+          document.getElementById('project-modal').classList.add('hidden');
         }
+      });
 
-        container.innerHTML = `
-          <div class="relative rounded-3xl border-2 border-emerald-500/50 bg-gradient-to-br from-emerald-500/10 via-white to-blue-500/5 dark:from-emerald-500/10 dark:via-surface-darkCard dark:to-blue-500/5 p-6 sm:p-8 shadow-lg">
-            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-              <div class="space-y-3 max-w-3xl">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-emerald-500 text-zinc-950">
-                    <i class="fab fa-google"></i> Featured Specialization
-                  </span>
-                  <span class="px-3 py-1 rounded-full text-xs font-mono border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300">
-                    ${featured.type}
-                  </span>
-                  <span class="text-xs font-mono text-zinc-500">Completed: ${featured.completionDate}</span>
+      // ---------------------------------------------------------------------
+      // 6. INDIVIDUAL PAGE RENDERERS (MOUNTED ONLY FOR THE ACTIVE ROUTE)
+      // ---------------------------------------------------------------------
+
+      // PAGE 1: HOME (CONCISE INTRODUCTORY LANDING PAGE ONLY)
+      function renderHomePage() {
+        const featuredProjects = projects.filter(p => p.featured).slice(0, 2);
+        const featuredCert = certifications.find(c => c.featured) || certifications[0];
+
+        return `
+          <div class="page-fade-in">
+            <!-- Hero Section -->
+            <section class="relative pt-14 pb-16 sm:pt-20 sm:pb-20 border-b border-zinc-200 dark:border-obsidian-border overflow-hidden">
+              <div aria-hidden="true" class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[42rem] h-[20rem] rounded-full bg-emerald-500/10 blur-3xl"></div>
+              <div class="max-w-[1380px] mx-auto px-4 sm:px-6 relative z-10">
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
+                  <div class="lg:col-span-8 space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-mono">
+                      <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                      <span>${personalInfo.availability} • CGPA: 9.05/10</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-zinc-950 dark:text-white leading-[1.1]">
+                      ${personalInfo.fullName}
+                    </h1>
+
+                    <p class="text-sm sm:text-base font-semibold text-emerald-600 dark:text-emerald-400">
+                      ${personalInfo.designation}
+                    </p>
+
+                    <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-300 leading-relaxed max-w-2xl">
+                      ${personalInfo.headline}
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3 pt-2">
+                      <a href="#/projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400 transition">
+                        <i class="fas fa-chart-line"></i>
+                        <span>View Analytical Projects</span>
+                      </a>
+                      <a href="#/certifications" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold border border-zinc-300 dark:border-obsidian-border bg-white dark:bg-obsidian-card hover:border-emerald-500 transition">
+                        <i class="fas fa-certificate text-emerald-500"></i>
+                        <span>Browse Certificate Gallery (21)</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="lg:col-span-4 flex justify-start lg:justify-end">
+                    <div class="w-full max-w-sm rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6 space-y-4">
+                      <div class="flex items-center gap-4">
+                        <img src="${personalInfo.profileImage}" alt="${personalInfo.fullName}"
+                          class="w-16 h-16 rounded-xl object-cover border border-emerald-500/40" />
+                        <div>
+                          <div class="font-bold text-base text-zinc-950 dark:text-white">${personalInfo.fullName}</div>
+                          <div class="text-xs font-mono text-zinc-500">B.E. CSE • Second Year</div>
+                          <div class="text-xs font-mono text-emerald-500 mt-0.5">CGPA: 9.05/10</div>
+                        </div>
+                      </div>
+                      <div class="pt-3 border-t border-zinc-200 dark:border-obsidian-border grid grid-cols-2 gap-3 text-xs">
+                        <div>
+                          <div class="text-zinc-500 font-mono">Primary Focus</div>
+                          <div class="font-semibold mt-0.5">Data Analytics & BI</div>
+                        </div>
+                        <div>
+                          <div class="text-zinc-500 font-mono">Core Stack</div>
+                          <div class="font-semibold mt-0.5">Python, SQL, Pandas</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
 
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-zinc-950 dark:text-white tracking-tight">
-                  ${featured.title}
-                </h3>
-                <p class="text-sm font-medium text-zinc-600 dark:text-zinc-300">
-                  Issued by <strong class="text-zinc-950 dark:text-white">${featured.issuer}</strong> • End-to-end training covering data preparation, cleaning, SQL & Python analysis, visualization, and a capstone business case study.
-                </p>
+                <!-- 4 Selected Highlights -->
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
+                  ${professionalSummary.highlights.map(h => `
+                    <div class="rounded-xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-5 flex items-start gap-3.5">
+                      <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
+                        <i class="fas ${h.icon}"></i>
+                      </div>
+                      <div>
+                        <div class="font-bold text-sm text-zinc-950 dark:text-white">${h.title}</div>
+                        <div class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">${h.subtitle}</div>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </section>
 
-                <div class="flex flex-wrap gap-2 pt-1">
-                  ${(featured.skills || []).map(s => `
-                    <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white/80 dark:bg-zinc-900/90 text-zinc-800 dark:text-zinc-200 border border-zinc-200 dark:border-zinc-800">
-                      ${s}
+            <!-- Featured Previews (Limited: 2 Projects + 1 Specialization + Page Directory) -->
+            <section class="max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-14">
+              <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Featured Projects Preview -->
+                <div class="lg:col-span-8 space-y-5">
+                  <div class="flex items-center justify-between">
+                    <h2 class="text-xl font-extrabold tracking-tight">Featured Analytical Projects</h2>
+                    <a href="#/projects" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
+                      All Projects (${projects.length}) <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                  </div>
+
+                  <div class="grid md:grid-cols-2 gap-5">
+                    ${featuredProjects.map(proj => `
+                      <div class="rounded-xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6 flex flex-col justify-between">
+                        <div>
+                          <span class="text-xs font-mono text-emerald-500">${proj.category}</span>
+                          <h3 class="text-lg font-bold text-zinc-950 dark:text-white mt-1 mb-2">${proj.title}</h3>
+                          <p class="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed mb-4">${proj.overview}</p>
+                        </div>
+                        <div class="flex items-center justify-between pt-3 border-t border-zinc-200 dark:border-obsidian-border">
+                          <div class="flex flex-wrap gap-1.5">
+                            ${proj.technologies.slice(0, 3).map(t => `<span class="px-2 py-0.5 rounded text-[10px] font-mono bg-zinc-100 dark:bg-obsidian-elevated text-zinc-600 dark:text-zinc-300">${t}</span>`).join('')}
+                          </div>
+                          <button type="button" data-open-project="${proj.id}" class="text-xs font-semibold text-emerald-500 hover:underline shrink-0">
+                            Details →
+                          </button>
+                        </div>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <!-- Featured Certification Preview -->
+                <div class="lg:col-span-4 space-y-5">
+                  <div class="flex items-center justify-between">
+                    <h2 class="text-xl font-extrabold tracking-tight">Featured Credential</h2>
+                    <a href="#/certifications" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
+                      Gallery <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                  </div>
+
+                  <div class="rounded-xl border border-zinc-800 bg-[#0a0a0c] p-5 text-white space-y-3">
+                    <span class="inline-block px-2.5 py-0.5 rounded text-[11px] font-mono bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                      ${featuredCert.category}
+                    </span>
+                    <h3 class="text-base font-bold text-white leading-snug">${featuredCert.title}</h3>
+                    <p class="text-xs text-zinc-400">${featuredCert.issuer} • Completed ${featuredCert.completionDate}</p>
+                    <div class="pt-2">
+                      <a href="#/certifications" class="inline-flex items-center gap-1.5 text-xs font-medium text-sky-400 hover:underline">
+                        <span>Explore All 21 Certificates</span>
+                        <i class="fas fa-arrow-right text-[10px]"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Clear Navigation Directory to Other Pages -->
+              <div class="pt-8 border-t border-zinc-200 dark:border-obsidian-border">
+                <h2 class="text-sm font-mono uppercase tracking-wider text-zinc-500 mb-4">Explore Portfolio Sections</h2>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+                  ${ROUTES.filter(r => r.path !== '/').map(r => `
+                    <a href="#${r.path}" class="p-3.5 rounded-xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card hover:border-emerald-500/60 transition flex items-center justify-between text-xs font-semibold">
+                      <span>${r.label}</span>
+                      <i class="fas fa-arrow-right text-[10px] text-emerald-500"></i>
+                    </a>
+                  `).join('')}
+                </div>
+              </div>
+            </section>
+          </div>
+        `;
+      }
+
+      // PAGE 2: ABOUT
+      function renderAboutPage() {
+        return `
+          <div class="page-fade-in max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-10">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-widest text-emerald-500 mb-2">Analytical Profile</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">About Me</h1>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+              <div class="lg:col-span-7 space-y-4 text-zinc-600 dark:text-zinc-300 leading-relaxed text-base">
+                ${professionalSummary.paragraphs.map(p => `<p>${p}</p>`).join('')}
+              </div>
+
+              <div class="lg:col-span-5 rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6 space-y-5">
+                <h2 class="text-xs font-mono uppercase tracking-widest text-emerald-500">Core Analytical Focus Areas</h2>
+                <div class="flex flex-wrap gap-2">
+                  ${professionalSummary.coreCompetencies.map(c => `
+                    <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-obsidian-elevated text-zinc-800 dark:text-zinc-200 border border-zinc-200 dark:border-obsidian-border">
+                      ${c}
                     </span>
                   `).join('')}
                 </div>
               </div>
-
-              ${featured.certificateUrl ? `
-                <div class="shrink-0">
-                  <a href="${featured.certificateUrl}" target="_blank" rel="noopener noreferrer"
-                    class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400 transition">
-                    <span>View Certificate</span>
-                    <i class="fas fa-arrow-up-right-from-square text-xs"></i>
-                  </a>
-                </div>
-              ` : ''}
             </div>
           </div>
         `;
       }
 
-      // Render NPTEL Subsection
-      function renderNptelSection() {
-        document.getElementById('nptel-grid').innerHTML = nptelCertificates.map(cert => {
-          const isGold = cert.result === 'Elite + Gold';
-          const isSilver = cert.result === 'Elite + Silver';
-          const badgeStyle = isGold
-            ? 'border-amber-400/50 bg-amber-500/15 text-amber-600 dark:text-amber-300 font-bold'
-            : isSilver
-              ? 'border-slate-400/50 bg-slate-500/15 text-slate-700 dark:text-slate-200 font-bold'
-              : 'border-zinc-300 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400';
-
-          return `
-            <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between">
-              <div>
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <span class="font-mono text-xs text-zinc-500">Course Code: <strong class="text-zinc-800 dark:text-zinc-200">${cert.courseCode}</strong></span>
-                  <span class="px-3 py-1 rounded-full text-xs font-mono border ${badgeStyle}">
-                    ${isGold ? '<i class="fas fa-medal text-amber-400 mr-1.5"></i>' : isSilver ? '<i class="fas fa-medal text-slate-400 mr-1.5"></i>' : ''}
-                    ${cert.result}
-                  </span>
-                </div>
-
-                <h4 class="text-lg font-bold text-zinc-950 dark:text-white mb-1">${cert.title}</h4>
-                <p class="text-xs text-zinc-500 mb-4">${cert.issuer} • Semester: ${cert.semester}</p>
-
-                <div class="grid grid-cols-2 gap-3 p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800 text-xs">
-                  <div>
-                    <div class="text-[11px] font-mono text-zinc-500">Consolidated Score</div>
-                    <div class="font-bold text-sm mt-0.5 ${isGold ? 'text-amber-500' : isSilver ? 'text-emerald-500' : 'text-zinc-600 dark:text-zinc-400'}">
-                      ${cert.score}
-                    </div>
-                  </div>
-                  <div>
-                    <div class="text-[11px] font-mono text-zinc-500">Certificate Date</div>
-                    <div class="font-semibold text-sm mt-0.5 text-zinc-800 dark:text-zinc-200">
-                      ${cert.certificateDate}
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              ${cert.certificateUrl ? `
-                <div class="mt-4 pt-3 border-t border-zinc-200/80 dark:border-zinc-800/80 flex justify-end">
-                  <a href="${cert.certificateUrl}" target="_blank" rel="noopener noreferrer"
-                    class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
-                    <span>View Certificate</span>
-                    <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                  </a>
-                </div>
-              ` : ''}
-            </div>
-          `;
-        }).join('');
-      }
-
-      function renderCertCategoryPills() {
-        document.getElementById('cert-category-filters').innerHTML = certCategories.map(cat => `
-          <button type="button" data-ccat="${cat}"
-            class="cert-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition ${
-              cat === activeCertCategory
-                ? 'bg-emerald-500 text-zinc-950 border-emerald-500 font-semibold'
-                : 'border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard text-zinc-600 dark:text-zinc-400 hover:border-emerald-500/50'
-            }">
-            ${cat}
-          </button>
-        `).join('');
-
-        document.querySelectorAll('.cert-cat-btn').forEach(btn => {
-          btn.addEventListener('click', () => {
-            activeCertCategory = btn.dataset.ccat;
-            renderCertCategoryPills();
-            renderCourseCards();
-          });
-        });
-      }
-
-      function renderCourseCards() {
-        const totalCount = certifications.length + nptelCertificates.length;
-        document.getElementById('total-credentials-badge').textContent = `${totalCount} Verified Credentials`;
-
-        let list = certifications.filter(c => !c.featured);
-        if (activeCertCategory !== "All") {
-          list = certifications.filter(c => c.category === activeCertCategory);
-        }
-        if (certSearchQuery.trim()) {
-          const q = certSearchQuery.toLowerCase();
-          list = certifications.filter(c =>
-            c.title.toLowerCase().includes(q) ||
-            c.issuer.toLowerCase().includes(q) ||
-            c.category.toLowerCase().includes(q) ||
-            (c.skills || []).some(s => s.toLowerCase().includes(q))
-          );
-        }
-
-        list.sort((a, b) => {
-          return certSortOrder === 'newest'
-            ? (b.sortDate || '').localeCompare(a.sortDate || '')
-            : (a.sortDate || '').localeCompare(b.sortDate || '');
-        });
-
-        document.getElementById('filtered-course-count').textContent = `Showing ${list.length} item${list.length === 1 ? '' : 's'}`;
-
-        const grid = document.getElementById('certifications-grid');
-        if (list.length === 0) {
-          grid.innerHTML = `
-            <div class="col-span-full rounded-2xl border border-dashed border-zinc-300 dark:border-zinc-800 p-8 text-center text-sm text-zinc-500">
-              No course certificates match the current filter.
-            </div>
-          `;
-          return;
-        }
-
-        grid.innerHTML = list.map(cert => `
-          <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between">
+      // PAGE 3: SKILLS
+      function renderSkillsPage() {
+        return `
+          <div class="page-fade-in max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-10">
             <div>
-              <div class="flex items-start justify-between gap-3 mb-3">
-                <div class="flex items-center gap-2.5">
-                  <div class="w-8 h-8 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 flex items-center justify-center text-sm shrink-0">
-                    <i class="${getIssuerIcon(cert.issuer)}"></i>
-                  </div>
-                  <span class="text-xs font-semibold text-zinc-700 dark:text-zinc-300 leading-tight">${cert.issuer}</span>
-                </div>
-                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono bg-zinc-100 dark:bg-zinc-900 text-zinc-500 shrink-0">
-                  ${cert.type}
-                </span>
-              </div>
-
-              <h4 class="font-bold text-base text-zinc-950 dark:text-white mb-2 leading-snug">${cert.title}</h4>
-              <div class="flex items-center justify-between text-xs font-mono text-zinc-500 mb-4">
-                <span>${cert.category}</span>
-                <span>${cert.completionDate}</span>
-              </div>
-
-              ${(cert.skills && cert.skills.length) ? `
-                <div class="flex flex-wrap gap-1.5 mb-4">
-                  ${cert.skills.map(s => `<span class="px-2 py-0.5 rounded text-[11px] bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">${s}</span>`).join('')}
-                </div>
-              ` : ''}
+              <p class="font-mono text-xs uppercase tracking-widest text-emerald-500 mb-2">Technical Stack</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Skills & Analytical Tooling</h1>
             </div>
 
-            ${cert.certificateUrl ? `
-              <div class="pt-3 border-t border-zinc-200/80 dark:border-zinc-800/80 flex justify-end">
-                <a href="${cert.certificateUrl}" target="_blank" rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
-                  <span>View Certificate</span>
-                  <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                </a>
-              </div>
-            ` : ''}
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${technicalSkills.map(group => `
+                <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6">
+                  <div class="flex items-center gap-3 mb-4">
+                    <div class="w-9 h-9 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center text-sm">
+                      <i class="fas ${group.icon}"></i>
+                    </div>
+                    <h2 class="font-bold text-sm text-zinc-950 dark:text-white">${group.category}</h2>
+                  </div>
+                  <div class="flex flex-wrap gap-2">
+                    ${group.items.map(item => `
+                      <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-obsidian-elevated text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-obsidian-border">
+                        ${item}
+                      </span>
+                    `).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
           </div>
-        `).join('');
+        `;
       }
 
-      document.getElementById('cert-search').addEventListener('input', (e) => {
-        certSearchQuery = e.target.value;
-        renderCourseCards();
-      });
-      document.getElementById('cert-sort').addEventListener('change', (e) => {
-        certSortOrder = e.target.value;
-        renderCourseCards();
-      });
+      // PAGE 4: PROJECTS
+      function renderProjectsPage() {
+        return `
+          <div class="page-fade-in max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-10">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-widest text-emerald-500 mb-2">Data & Engineering Work</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Projects & Analytical Case Studies</h1>
+            </div>
 
-      renderFeaturedCertificate();
-      renderNptelSection();
-      renderCertCategoryPills();
-      renderCourseCards();
-
-      // 8. Achievements
-      document.getElementById('achievements-grid').innerHTML = achievements.map(item => `
-        <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6">
-          <div class="flex items-center justify-between text-xs font-mono mb-3">
-            <span class="text-emerald-600 dark:text-emerald-400">${item.category}</span>
-            <span class="text-zinc-500">${item.year}</span>
+            <div class="grid md:grid-cols-2 gap-6">
+              ${projects.map(proj => `
+                <article class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6 sm:p-7 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                      <span class="text-xs font-mono text-emerald-500">${proj.category}</span>
+                      <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono border border-emerald-500/30 bg-emerald-500/10 text-emerald-500">${proj.status}</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-zinc-950 dark:text-white mb-1.5">${proj.title}</h2>
+                    <p class="text-xs font-medium text-zinc-500 mb-4">${proj.tagline}</p>
+                    <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-5">${proj.overview}</p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                      ${proj.technologies.map(t => `<span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-zinc-100 dark:bg-obsidian-elevated text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-obsidian-border">${t}</span>`).join('')}
+                    </div>
+                  </div>
+                  <div class="pt-4 border-t border-zinc-200 dark:border-obsidian-border flex items-center justify-between gap-3">
+                    <button type="button" data-open-project="${proj.id}" class="text-xs font-semibold text-emerald-500 hover:underline">
+                      View Case Study <i class="fas fa-arrow-right ml-1 text-[10px]"></i>
+                    </button>
+                    ${proj.githubUrl ? `<a href="${proj.githubUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-zinc-200 dark:border-obsidian-border hover:border-emerald-500 transition"><i class="fab fa-github mr-1"></i>Repo</a>` : ''}
+                  </div>
+                </article>
+              `).join('')}
+            </div>
           </div>
-          <h3 class="font-bold text-base text-zinc-950 dark:text-white mb-2">${item.title}</h3>
-          <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">${item.description}</p>
-        </div>
-      `).join('');
+        `;
+      }
 
-      // 9. Coding Profiles & Platform Statistics (Read from data.js + Public GitHub API)
-      async function renderGitHubCard() {
-        const container = document.getElementById('github-stats-content');
-        const username = codingProfiles.github.username;
-        const ghConfig = platformStatistics.github;
+      // PAGE 5: COURSES & CERTIFICATIONS (COURSERA-STYLE GALLERY ON NEAR-BLACK SURFACE)
+      function renderCertificationsPage() {
+        const specializationCerts = certifications.filter(c => c.category === 'Specialization');
+        const courseCerts = certifications.filter(c => c.category === 'Courses');
 
-        if (!ghConfig.useLiveApi) {
-          container.innerHTML = `
-            <div class="grid grid-cols-3 gap-3">
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-xl font-extrabold">${ghConfig.fallbackPublicRepos ?? '—'}</div>
-                <div class="text-[11px] font-mono text-zinc-500">Public Repos</div>
+        return `
+          <div class="page-fade-in bg-[#050505] text-white border-b border-zinc-900">
+            <div class="max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-14">
+              <!-- Page Header -->
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-zinc-800/80">
+                <div>
+                  <p class="font-mono text-xs uppercase tracking-widest text-zinc-400 mb-2">Verified Credentials Gallery</p>
+                  <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">Courses & Certifications</h1>
+                </div>
+                <div class="text-xs font-mono text-zinc-400">
+                  1 Specialization • 16 Courses • 4 NPTEL Certifications
+                </div>
               </div>
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-xl font-extrabold">${ghConfig.fallbackFollowers ?? '—'}</div>
-                <div class="text-[11px] font-mono text-zinc-500">Followers</div>
+
+              <!-- A. SPECIALIZATION SECTION -->
+              <section class="space-y-5">
+                <h2 class="text-xl font-bold text-white tracking-tight">Specialization</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                  ${specializationCerts.map(cert => renderGalleryCertificateCard(cert, false)).join('')}
+                </div>
+              </section>
+
+              <!-- B. COURSES SECTION (16 Courses — 4 per row desktop, 2 tablet, 1 mobile) -->
+              <section class="space-y-5 pt-4 border-t border-zinc-900">
+                <div class="flex items-center justify-between">
+                  <h2 class="text-xl font-bold text-white tracking-tight">Courses</h2>
+                  <span class="text-xs font-mono text-zinc-400">${courseCerts.length} Certificates</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                  ${courseCerts.map(cert => renderGalleryCertificateCard(cert, false)).join('')}
+                </div>
+              </section>
+
+              <!-- C. NPTEL CERTIFICATES SECTION (Same Certificate-Gallery Card Design) -->
+              <section class="space-y-5 pt-4 border-t border-zinc-900">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <h2 class="text-xl font-bold text-white tracking-tight">NPTEL – National Programme on Technology Enhanced Learning</h2>
+                    <p class="text-xs text-zinc-400 mt-0.5">Proctored Academic Certifications</p>
+                  </div>
+                  <span class="text-xs font-mono text-zinc-400">${nptelCertificates.length} Certificates</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                  ${nptelCertificates.map(cert => renderGalleryCertificateCard(cert, true)).join('')}
+                </div>
+              </section>
+            </div>
+          </div>
+        `;
+      }
+
+      // PAGE 6: ACHIEVEMENTS
+      function renderAchievementsPage() {
+        return `
+          <div class="page-fade-in max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-10">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-widest text-emerald-500 mb-2">Milestones & Distinctions</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Achievements & Recognition</h1>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${achievements.map(item => `
+                <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6">
+                  <div class="flex items-center justify-between text-xs font-mono mb-3">
+                    <span class="text-emerald-500">${item.category}</span>
+                    <span class="text-zinc-500">${item.year}</span>
+                  </div>
+                  <h2 class="font-bold text-base text-zinc-950 dark:text-white mb-2">${item.title}</h2>
+                  <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">${item.description}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      // PAGE 7: CODING PROFILES
+      function renderCodingProfilesPage() {
+        const mg = platformStatistics.mygov;
+        const sr = platformStatistics.skillrack;
+        const lc = platformStatistics.leetcode;
+        const sumLc = (lc.easySolved || 0) + (lc.mediumSolved || 0) + (lc.hardSolved || 0);
+        const totalLc = lc.totalSolved !== null ? lc.totalSolved : (sumLc > 0 ? sumLc : null);
+
+        return `
+          <div class="page-fade-in max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-10">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-widest text-emerald-500 mb-2">Platform Activity</p>
+                <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Coding Profiles & Statistics</h1>
               </div>
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-xl font-extrabold">${ghConfig.fallbackFollowing ?? '—'}</div>
-                <div class="text-[11px] font-mono text-zinc-500">Following</div>
+              <span class="text-xs font-mono text-zinc-500">Maintained in data.js • Updated ${platformStatistics.lastUpdated}</span>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-6">
+              <!-- GitHub -->
+              <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6">
+                <div class="flex items-center justify-between mb-6">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-zinc-900 text-white dark:bg-obsidian-elevated flex items-center justify-center text-lg"><i class="fab fa-github"></i></div>
+                    <div>
+                      <h2 class="font-bold text-lg">GitHub</h2>
+                      <p class="text-xs font-mono text-zinc-500">@${codingProfiles.github.username}</p>
+                    </div>
+                  </div>
+                  <a href="${codingProfiles.github.profileUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-obsidian-border text-xs font-medium hover:border-emerald-500">Profile ↗</a>
+                </div>
+                <div id="gh-live-box" class="text-xs text-zinc-500">Loading GitHub repository telemetry...</div>
+              </div>
+
+              <!-- MyGov -->
+              <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6">
+                <div class="flex items-center justify-between mb-6">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-500 flex items-center justify-center text-lg"><i class="fas fa-landmark"></i></div>
+                    <div>
+                      <h2 class="font-bold text-lg">MyGov India</h2>
+                      <p class="text-xs font-mono text-zinc-500">${mg.role}</p>
+                    </div>
+                  </div>
+                  <a href="${codingProfiles.mygov.proofAsset}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-obsidian-border text-xs font-medium hover:border-emerald-500">Badge Proof</a>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
+                  <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-lg font-extrabold text-emerald-500">${mg.totalPoints ?? '—'}</div>
+                    <div class="text-[10px] font-mono text-zinc-500">Points</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-lg font-extrabold">${mg.completedChallenges ?? '—'}</div>
+                    <div class="text-[10px] font-mono text-zinc-500">Challenges</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-lg font-extrabold">${mg.completedTasks ?? '—'}</div>
+                    <div class="text-[10px] font-mono text-zinc-500">Tasks</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-lg font-extrabold">${mg.participatedQuizzes ?? '—'}</div>
+                    <div class="text-[10px] font-mono text-zinc-500">Quizzes</div>
+                  </div>
+                </div>
+                <div class="space-y-1.5 text-xs text-zinc-600 dark:text-zinc-400">
+                  ${mg.campaigns.map(c => `<div>• ${c}</div>`).join('')}
+                </div>
+              </div>
+
+              <!-- SkillRack -->
+              <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6">
+                <div class="flex items-center justify-between mb-6">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-blue-500 flex items-center justify-center text-lg"><i class="fas fa-terminal"></i></div>
+                    <div>
+                      <h2 class="font-bold text-lg">SkillRack</h2>
+                      <p class="text-xs font-mono text-zinc-500">${sr.focus}</p>
+                    </div>
+                  </div>
+                  <a href="${codingProfiles.skillrack.profileUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-obsidian-border text-xs font-medium hover:border-emerald-500">Portal ↗</a>
+                </div>
+                <div class="grid grid-cols-3 gap-3">
+                  <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-xl font-extrabold text-blue-500">${sr.totalPoints ?? '—'}</div>
+                    <div class="text-[11px] font-mono text-zinc-500">Points</div>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-xl font-extrabold">${sr.problemsSolved ?? '—'}</div>
+                    <div class="text-[11px] font-mono text-zinc-500">Solved</div>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-xl font-extrabold">${sr.dailyStreak ?? '—'}</div>
+                    <div class="text-[11px] font-mono text-zinc-500">Streak</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LeetCode -->
+              <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6">
+                <div class="flex items-center justify-between mb-6">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-500 flex items-center justify-center text-lg"><i class="fas fa-code"></i></div>
+                    <div>
+                      <h2 class="font-bold text-lg">LeetCode</h2>
+                      <p class="text-xs font-mono text-zinc-500">Algorithms, Data Structures & SQL</p>
+                    </div>
+                  </div>
+                  <a href="${codingProfiles.leetcode.profileUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-obsidian-border text-xs font-medium hover:border-emerald-500">Portal ↗</a>
+                </div>
+                <div class="grid grid-cols-4 gap-2.5">
+                  <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-lg font-extrabold">${totalLc ?? '—'}</div>
+                    <div class="text-[10px] font-mono text-zinc-500">Total</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-lg font-extrabold text-emerald-500">${lc.easySolved ?? '—'}</div>
+                    <div class="text-[10px] font-mono text-zinc-500">Easy</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-lg font-extrabold text-amber-500">${lc.mediumSolved ?? '—'}</div>
+                    <div class="text-[10px] font-mono text-zinc-500">Medium</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
+                    <div class="text-lg font-extrabold text-rose-500">${lc.hardSolved ?? '—'}</div>
+                    <div class="text-[10px] font-mono text-zinc-500">Hard</div>
+                  </div>
+                </div>
               </div>
             </div>
-          `;
-          return;
-        }
+          </div>
+        `;
+      }
 
+      async function hydrateGitHubStats() {
+        const box = document.getElementById('gh-live-box');
+        if (!box) return;
+        const username = codingProfiles.github.username;
         try {
           const cacheKey = `gh_stats_${username}`;
-          let payload = null;
-          const cached = sessionStorage.getItem(cacheKey);
-          if (cached) {
-            payload = JSON.parse(cached);
-          } else {
-            const [userRes, reposRes] = await Promise.all([
+          let payload = sessionStorage.getItem(cacheKey) ? JSON.parse(sessionStorage.getItem(cacheKey)) : null;
+          if (!payload) {
+            const [uRes, rRes] = await Promise.all([
               fetch(`https://api.github.com/users/${username}`),
               fetch(`https://api.github.com/users/${username}/repos?per_page=100&sort=updated`)
             ]);
-            if (!userRes.ok) throw new Error('GitHub API error');
-            const user = await userRes.json();
-            const repos = reposRes.ok ? await reposRes.json() : [];
-            payload = { user, repos };
+            if (!uRes.ok) throw new Error('GitHub API error');
+            payload = { user: await uRes.json(), repos: rRes.ok ? await rRes.json() : [] };
             sessionStorage.setItem(cacheKey, JSON.stringify(payload));
           }
-
           const { user, repos } = payload;
-          const langCounts = {};
-          repos.forEach(r => { if (r.language) langCounts[r.language] = (langCounts[r.language] || 0) + 1; });
-          const topLangs = Object.entries(langCounts).sort((a, b) => b[1] - a[1]).slice(0, 5);
-          const featuredRepos = repos.filter(r => !r.fork).slice(0, 3);
+          const langs = {};
+          repos.forEach(r => { if (r.language) langs[r.language] = (langs[r.language] || 0) + 1; });
+          const topLangs = Object.entries(langs).sort((a, b) => b[1] - a[1]).slice(0, 5);
 
-          container.innerHTML = `
-            <div class="grid grid-cols-3 gap-3">
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+          box.innerHTML = `
+            <div class="grid grid-cols-3 gap-3 mb-4">
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
                 <div class="text-xl font-extrabold text-zinc-950 dark:text-white">${user.public_repos}</div>
                 <div class="text-[11px] font-mono text-zinc-500">Public Repos</div>
               </div>
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
                 <div class="text-xl font-extrabold text-zinc-950 dark:text-white">${user.followers}</div>
                 <div class="text-[11px] font-mono text-zinc-500">Followers</div>
               </div>
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-obsidian-elevated border border-zinc-200 dark:border-obsidian-border">
                 <div class="text-xl font-extrabold text-zinc-950 dark:text-white">${user.following}</div>
                 <div class="text-[11px] font-mono text-zinc-500">Following</div>
               </div>
             </div>
-
-            ${topLangs.length ? `
-              <div>
-                <div class="text-xs font-mono text-zinc-500 mb-2">Languages Across Repositories</div>
-                <div class="flex flex-wrap gap-1.5">
-                  ${topLangs.map(([lang, count]) => `
-                    <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20">
-                      ${lang} (${count})
-                    </span>
-                  `).join('')}
-                </div>
-              </div>` : ''}
-
-            ${featuredRepos.length ? `
-              <div class="space-y-2">
-                ${featuredRepos.map(r => `
-                  <a href="${r.html_url}" target="_blank" rel="noopener noreferrer"
-                    class="flex items-center justify-between p-2.5 rounded-xl border border-zinc-200/80 dark:border-zinc-800 hover:border-emerald-500/50 transition text-xs">
-                    <span class="font-semibold truncate pr-2">${r.name}</span>
-                    <span class="font-mono text-zinc-500 shrink-0">${r.language || 'Repo'} • ★ ${r.stargazers_count}</span>
-                  </a>
-                `).join('')}
-              </div>` : ''}
+            <div class="flex flex-wrap gap-1.5">
+              ${topLangs.map(([l, c]) => `<span class="px-2.5 py-1 rounded text-xs font-mono bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">${l} (${c})</span>`).join('')}
+            </div>
           `;
-        } catch (e) {
-          container.innerHTML = `
-            <p class="text-xs text-zinc-500">Visit <a href="${codingProfiles.github.profileUrl}" target="_blank" rel="noopener noreferrer" class="text-emerald-500 underline">github.com/${username}</a> to view public repositories and activity.</p>
-          `;
+        } catch (err) {
+          box.innerHTML = `<a href="${codingProfiles.github.profileUrl}" target="_blank" rel="noopener noreferrer" class="text-emerald-500 underline">View public repositories on GitHub →</a>`;
         }
       }
 
-      function renderPlatformStatsFromData() {
-        const mg = platformStatistics.mygov;
-        const mgProfile = codingProfiles.mygov;
-        document.getElementById('mygov-dashboard-card').innerHTML = `
-          <div>
-            <div class="flex items-center justify-between gap-4 mb-6">
-              <div class="flex items-center gap-3">
-                <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-500 flex items-center justify-center text-xl">
-                  <i class="fas fa-landmark"></i>
-                </div>
-                <div>
-                  <h3 class="font-bold text-lg">MyGov India</h3>
-                  <p class="text-xs font-mono text-zinc-500">${mg.role}</p>
-                </div>
-              </div>
-              <a href="${mgProfile.proofAsset}" target="_blank" rel="noopener noreferrer"
-                class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500 transition text-xs font-medium">
-                Badge Proof <i class="fas fa-certificate text-emerald-500 ml-1"></i>
-              </a>
-            </div>
-
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5">
-              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-lg font-extrabold text-emerald-500">${mg.totalPoints !== null ? mg.totalPoints : '—'}</div>
-                <div class="text-[10px] font-mono text-zinc-500">MyGov Points</div>
-              </div>
-              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-lg font-extrabold">${mg.completedChallenges !== null ? mg.completedChallenges : '—'}</div>
-                <div class="text-[10px] font-mono text-zinc-500">Challenges</div>
-              </div>
-              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-lg font-extrabold">${mg.completedTasks !== null ? mg.completedTasks : '—'}</div>
-                <div class="text-[10px] font-mono text-zinc-500">Tasks</div>
-              </div>
-              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-lg font-extrabold">${mg.participatedQuizzes !== null ? mg.participatedQuizzes : '—'}</div>
-                <div class="text-[10px] font-mono text-zinc-500">Quizzes</div>
-              </div>
-            </div>
-
-            <div class="space-y-1.5 text-xs text-zinc-600 dark:text-zinc-400">
-              ${mg.campaigns.map(c => `<div class="flex items-start gap-2"><i class="fas fa-check-circle text-emerald-500 mt-0.5"></i><span>${c}</span></div>`).join('')}
-            </div>
-          </div>
-          <div class="mt-4 pt-3 border-t border-zinc-200/70 dark:border-zinc-800/70 flex items-center justify-between text-[11px] font-mono text-zinc-500">
-            <span>Source: data.js</span>
-            <a href="${mgProfile.profileUrl}" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500">MyGov Portal</a>
-          </div>
-        `;
-
-        const sr = platformStatistics.skillrack;
-        document.getElementById('skillrack-dashboard-card').innerHTML = `
-          <div>
-            <div class="flex items-center justify-between gap-4 mb-6">
-              <div class="flex items-center gap-3">
-                <div class="w-11 h-11 rounded-xl bg-blue-500/15 text-blue-500 flex items-center justify-center text-xl">
-                  <i class="fas fa-terminal"></i>
-                </div>
-                <div>
-                  <h3 class="font-bold text-lg">SkillRack</h3>
-                  <p class="text-xs font-mono text-zinc-500">${sr.focus}</p>
-                </div>
-              </div>
-              <a href="${codingProfiles.skillrack.profileUrl}" target="_blank" rel="noopener noreferrer"
-                class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500 transition text-xs font-medium">
-                Platform <i class="fas fa-arrow-up-right-from-square ml-1 text-[10px]"></i>
-              </a>
-            </div>
-
-            <div class="grid grid-cols-3 gap-3 mb-4">
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-xl font-extrabold text-blue-500">${sr.totalPoints !== null ? sr.totalPoints : '—'}</div>
-                <div class="text-[11px] font-mono text-zinc-500">Points</div>
-              </div>
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-xl font-extrabold">${sr.problemsSolved !== null ? sr.problemsSolved : '—'}</div>
-                <div class="text-[11px] font-mono text-zinc-500">Solved</div>
-              </div>
-              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-xl font-extrabold">${sr.dailyStreak !== null ? sr.dailyStreak : '—'}</div>
-                <div class="text-[11px] font-mono text-zinc-500">Streak</div>
-              </div>
-            </div>
-          </div>
-          <div class="mt-4 pt-3 border-t border-zinc-200/70 dark:border-zinc-800/70 flex items-center justify-between text-[11px] font-mono text-zinc-500">
-            <span>Source: data.js</span>
-            <span>Competitive Coding</span>
-          </div>
-        `;
-
-        const lc = platformStatistics.leetcode;
-        const sumLc = (lc.easySolved || 0) + (lc.mediumSolved || 0) + (lc.hardSolved || 0);
-        const totalLc = lc.totalSolved !== null ? lc.totalSolved : (sumLc > 0 ? sumLc : null);
-        const easyPct = totalLc ? Math.round(((lc.easySolved || 0) / totalLc) * 100) : 0;
-        const medPct = totalLc ? Math.round(((lc.mediumSolved || 0) / totalLc) * 100) : 0;
-        const hardPct = totalLc ? Math.round(((lc.hardSolved || 0) / totalLc) * 100) : 0;
-
-        document.getElementById('leetcode-dashboard-card').innerHTML = `
-          <div>
-            <div class="flex items-center justify-between gap-4 mb-6">
-              <div class="flex items-center gap-3">
-                <div class="w-11 h-11 rounded-xl bg-orange-500/15 text-orange-500 flex items-center justify-center text-xl">
-                  <i class="fas fa-code"></i>
-                </div>
-                <div>
-                  <h3 class="font-bold text-lg">LeetCode</h3>
-                  <p class="text-xs font-mono text-zinc-500">${codingProfiles.leetcode.username ? `@${codingProfiles.leetcode.username}` : 'Data Structures & SQL Practice'}</p>
-                </div>
-              </div>
-              <a href="${codingProfiles.leetcode.profileUrl}" target="_blank" rel="noopener noreferrer"
-                class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500 transition text-xs font-medium">
-                Platform <i class="fas fa-arrow-up-right-from-square ml-1 text-[10px]"></i>
-              </a>
-            </div>
-
-            <div class="grid grid-cols-4 gap-2.5 mb-4">
-              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-lg font-extrabold">${totalLc !== null ? totalLc : '—'}</div>
-                <div class="text-[10px] font-mono text-zinc-500">Total</div>
-              </div>
-              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-lg font-extrabold text-emerald-500">${lc.easySolved !== null ? lc.easySolved : '—'}</div>
-                <div class="text-[10px] font-mono text-zinc-500">Easy</div>
-              </div>
-              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-lg font-extrabold text-amber-500">${lc.mediumSolved !== null ? lc.mediumSolved : '—'}</div>
-                <div class="text-[10px] font-mono text-zinc-500">Medium</div>
-              </div>
-              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
-                <div class="text-lg font-extrabold text-rose-500">${lc.hardSolved !== null ? lc.hardSolved : '—'}</div>
-                <div class="text-[10px] font-mono text-zinc-500">Hard</div>
-              </div>
-            </div>
-
-            <div class="w-full h-2 rounded-full bg-zinc-200 dark:bg-zinc-800 overflow-hidden flex">
-              <div style="width: ${easyPct}%" class="bg-emerald-500"></div>
-              <div style="width: ${medPct}%" class="bg-amber-500"></div>
-              <div style="width: ${hardPct}%" class="bg-rose-500"></div>
-            </div>
-          </div>
-          <div class="mt-4 pt-3 border-t border-zinc-200/70 dark:border-zinc-800/70 flex items-center justify-between text-[11px] font-mono text-zinc-500">
-            <span>Source: data.js</span>
-            <span>${lc.contestRating ? `Rating: ${lc.contestRating}` : 'Algorithms & SQL'}</span>
-          </div>
-        `;
-
-        document.getElementById('additional-platforms-grid').innerHTML = platformStatistics.additionalPlatforms.map(p => `
-          <a href="${p.profileUrl}" target="_blank" rel="noopener noreferrer"
-            class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-5 flex items-start gap-4">
-            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
-              <i class="fas ${p.icon}"></i>
-            </div>
+      // PAGE 8: GOVERNMENT PROGRAMMES
+      function renderGovernmentPage() {
+        return `
+          <div class="page-fade-in max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-10">
             <div>
-              <div class="flex items-center gap-2">
-                <h4 class="font-bold text-sm">${p.name}</h4>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-500">${p.status}</span>
-              </div>
-              <p class="text-xs text-zinc-600 dark:text-zinc-400 mt-1">${p.summary}</p>
+              <p class="font-mono text-xs uppercase tracking-widest text-emerald-500 mb-2">Public Initiatives & Training</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Government Programmes</h1>
             </div>
-          </a>
-        `).join('');
+
+            <div class="grid md:grid-cols-2 gap-6">
+              ${governmentProgrammes.map(gp => `
+                <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                      <span class="text-xs font-mono text-zinc-500">${gp.category}</span>
+                      <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono border border-emerald-500/30 bg-emerald-500/10 text-emerald-500">${gp.status}</span>
+                    </div>
+                    <h2 class="font-bold text-lg text-zinc-950 dark:text-white mb-1">${gp.name}</h2>
+                    <p class="text-xs text-zinc-500 mb-4">${gp.authority} • ${gp.registrationDate}</p>
+                    <div class="flex flex-wrap gap-1.5 mb-5">
+                      ${gp.skillsGained.map(s => `<span class="px-2.5 py-1 rounded-md text-xs bg-zinc-100 dark:bg-obsidian-elevated text-zinc-700 dark:text-zinc-300">${s}</span>`).join('')}
+                    </div>
+                  </div>
+                  <div class="pt-4 border-t border-zinc-200 dark:border-obsidian-border flex items-center justify-between text-xs">
+                    ${gp.proofUrl ? `<a href="${gp.proofUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold text-emerald-500 hover:underline">${gp.proofLabel}</a>` : `<span class="text-zinc-500 font-mono">Tracked</span>`}
+                    ${gp.officialUrl ? `<a href="${gp.officialUrl}" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white">Portal ↗</a>` : ''}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
       }
 
-      renderGitHubCard();
-      renderPlatformStatsFromData();
-
-      // 10. Government Programmes
-      const statusBadgeMap = {
-        "Completed": "border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
-        "Certificate Received": "border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
-        "In Progress": "border-blue-500/30 bg-blue-500/10 text-blue-600 dark:text-blue-400",
-        "Registered": "border-amber-500/30 bg-amber-500/10 text-amber-600 dark:text-amber-400",
-        "Applied": "border-zinc-400/40 bg-zinc-500/10 text-zinc-600 dark:text-zinc-300"
-      };
-
-      document.getElementById('government-grid').innerHTML = governmentProgrammes.map(gp => `
-        <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="text-xs font-mono text-zinc-500">${gp.category}</span>
-              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono border ${statusBadgeMap[gp.status] || statusBadgeMap['Applied']}">
-                ${gp.status}
-              </span>
-            </div>
-            <h3 class="font-bold text-lg text-zinc-950 dark:text-white mb-1">${gp.name}</h3>
-            <p class="text-xs text-zinc-500 mb-4">${gp.authority} • ${gp.registrationDate}</p>
-
-            <div class="flex flex-wrap gap-1.5 mb-5">
-              ${gp.skillsGained.map(s => `<span class="px-2.5 py-1 rounded-md text-xs bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">${s}</span>`).join('')}
-            </div>
-          </div>
-
-          <div class="pt-4 border-t border-zinc-200/80 dark:border-zinc-800/80 flex items-center justify-between text-xs">
-            ${gp.proofUrl
-              ? `<a href="${gp.proofUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold text-emerald-600 dark:text-emerald-400 hover:underline"><i class="fas fa-file-circle-check mr-1"></i>${gp.proofLabel}</a>`
-              : `<span class="text-zinc-400 font-mono text-[11px]">Status Tracked</span>`}
-            ${gp.officialUrl
-              ? `<a href="${gp.officialUrl}" target="_blank" rel="noopener noreferrer" class="text-zinc-500 hover:text-zinc-900 dark:hover:text-white">Portal <i class="fas fa-arrow-up-right-from-square text-[10px]"></i></a>`
-              : ''}
-          </div>
-        </div>
-      `).join('');
-
-      // 11. Experience & Activities
-      document.getElementById('experience-timeline').innerHTML = experience.map(exp => `
-        <div class="relative pl-8">
-          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-zinc-50 dark:ring-surface-dark"></span>
-          <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-xs font-mono text-emerald-600 dark:text-emerald-400">${exp.type}</span>
-              <span class="text-xs font-mono text-zinc-500">${exp.duration}</span>
-            </div>
-            <h3 class="text-lg font-bold text-zinc-950 dark:text-white">${exp.role}</h3>
-            <p class="text-xs font-medium text-zinc-500 mb-3">${exp.organization}</p>
-            <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-4">${exp.description}</p>
-            <div class="flex flex-wrap gap-2">
-              ${exp.highlights.map(h => `<span class="px-2.5 py-1 rounded-md text-xs bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/70 dark:border-zinc-800">${h}</span>`).join('')}
-            </div>
-          </div>
-        </div>
-      `).join('');
-
-      // 12. Education
-      document.getElementById('education-list').innerHTML = education.map(edu => `
-        <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-8">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+      // PAGE 9: EXPERIENCE & ACTIVITIES
+      function renderExperiencePage() {
+        return `
+          <div class="page-fade-in max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-10">
             <div>
-              <h3 class="text-xl font-bold text-zinc-950 dark:text-white">${edu.degree}</h3>
-              <p class="text-sm text-zinc-600 dark:text-zinc-300 mt-1">${edu.institution} • ${edu.location}</p>
+              <p class="font-mono text-xs uppercase tracking-widest text-emerald-500 mb-2">Leadership & Practice</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Experience & Activities</h1>
             </div>
-            <div class="flex items-center gap-2 shrink-0">
-              <span class="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 font-semibold">
-                CGPA: ${edu.cgpa}
-              </span>
-              <span class="px-3 py-1 rounded-full text-xs font-mono bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">
-                ${edu.duration}
-              </span>
+
+            <div class="relative border-l border-zinc-200 dark:border-obsidian-border ml-3 space-y-8">
+              ${experience.map(exp => `
+                <div class="relative pl-8">
+                  <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-zinc-50 dark:ring-obsidian-bg"></span>
+                  <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                      <span class="text-xs font-mono text-emerald-500">${exp.type}</span>
+                      <span class="text-xs font-mono text-zinc-500">${exp.duration}</span>
+                    </div>
+                    <h2 class="text-lg font-bold text-zinc-950 dark:text-white">${exp.role}</h2>
+                    <p class="text-xs font-medium text-zinc-500 mb-3">${exp.organization}</p>
+                    <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-4">${exp.description}</p>
+                    <div class="flex flex-wrap gap-2">
+                      ${exp.highlights.map(h => `<span class="px-2.5 py-1 rounded-md text-xs bg-zinc-100 dark:bg-obsidian-elevated text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-obsidian-border">${h}</span>`).join('')}
+                    </div>
+                  </div>
+                </div>
+              `).join('')}
             </div>
           </div>
-          <p class="text-xs font-mono text-zinc-500 mb-3">${edu.currentYear} • ${edu.department}</p>
-          <ul class="space-y-2 text-sm text-zinc-600 dark:text-zinc-300">
-            ${edu.highlights.map(h => `<li class="flex items-start gap-2.5"><i class="fas fa-graduation-cap text-emerald-500 mt-1 text-xs"></i><span>${h}</span></li>`).join('')}
-          </ul>
-        </div>
-      `).join('');
+        `;
+      }
 
-      // 13. Validated Contact Form
-      const contactForm = document.getElementById('contact-form');
-      const contactFeedback = document.getElementById('contact-feedback');
+      // PAGE 10: EDUCATION
+      function renderEducationPage() {
+        return `
+          <div class="page-fade-in max-w-[1380px] mx-auto px-4 sm:px-6 py-14 space-y-10">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-widest text-emerald-500 mb-2">Academic Foundation</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Education</h1>
+            </div>
 
-      contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('contact-name').value.trim();
-        const email = document.getElementById('contact-email').value.trim();
-        const subject = document.getElementById('contact-subject').value.trim();
-        const message = document.getElementById('contact-message').value.trim();
+            <div class="space-y-6">
+              ${education.map(edu => `
+                <div class="rounded-2xl border border-zinc-200 dark:border-obsidian-border bg-white dark:bg-obsidian-card p-6 sm:p-8">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                    <div>
+                      <h2 class="text-xl font-bold text-zinc-950 dark:text-white">${edu.degree}</h2>
+                      <p class="text-sm text-zinc-600 dark:text-zinc-300 mt-1">${edu.institution} • ${edu.location}</p>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                      <span class="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-500 border border-emerald-500/30 font-semibold">
+                        CGPA: ${edu.cgpa}
+                      </span>
+                      <span class="px-3 py-1 rounded-full text-xs font-mono bg-zinc-100 dark:bg-obsidian-elevated text-zinc-500">
+                        ${edu.duration}
+                      </span>
+                    </div>
+                  </div>
+                  <p class="text-xs font-mono text-zinc-500 mb-3">${edu.currentYear} • ${edu.department}</p>
+                  <ul class="space-y-2 text-sm text-zinc-600 dark:text-zinc-300">
+                    ${edu.highlights.map(h => `<li class="flex items-start gap-2.5"><i class="fas fa-graduation-cap text-emerald-500 mt-1 text-xs"></i><span>${h}</span></li>`).join('')}
+                  </ul>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
 
-        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-        if (!name || !emailValid || !subject || !message) {
-          contactFeedback.className = 'text-xs font-medium p-3.5 rounded-xl bg-rose-500/10 text-rose-500 border border-rose-500/30';
-          contactFeedback.textContent = 'Please fill in all required fields with a valid email address.';
-          contactFeedback.classList.remove('hidden');
-          return;
+      // ---------------------------------------------------------------------
+      // 7. ROUTER ENGINE (HANDLES HASH ROUTES, DIRECT URLS, BACK/FORWARD)
+      // ---------------------------------------------------------------------
+      const allCertificatesLookup = [...certifications, ...nptelCertificates];
+
+      function resolveRoutePath() {
+        const rawHash = window.location.hash.replace(/^#/, '');
+        if (!rawHash || rawHash === '') return '/';
+        const normalized = rawHash.startsWith('/') ? rawHash : `/${rawHash}`;
+        return ROUTES.some(r => r.path === normalized) ? normalized : '/';
+      }
+
+      function navigateToCurrentRoute() {
+        const path = resolveRoutePath();
+        const routeMeta = ROUTES.find(r => r.path === path) || ROUTES[0];
+        document.title = routeMeta.title;
+
+        renderNavBars(path);
+
+        const root = document.getElementById('page-root');
+        switch (path) {
+          case '/about':
+            root.innerHTML = renderAboutPage();
+            break;
+          case '/skills':
+            root.innerHTML = renderSkillsPage();
+            break;
+          case '/projects':
+            root.innerHTML = renderProjectsPage();
+            break;
+          case '/certifications':
+            root.innerHTML = renderCertificationsPage();
+            break;
+          case '/achievements':
+            root.innerHTML = renderAchievementsPage();
+            break;
+          case '/coding-profiles':
+            root.innerHTML = renderCodingProfilesPage();
+            hydrateGitHubStats();
+            break;
+          case '/government':
+            root.innerHTML = renderGovernmentPage();
+            break;
+          case '/experience':
+            root.innerHTML = renderExperiencePage();
+            break;
+          case '/education':
+            root.innerHTML = renderEducationPage();
+            break;
+          case '/':
+          default:
+            root.innerHTML = renderHomePage();
+            break;
         }
 
-        const mailtoHref = `mailto:${personalInfo.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${message}`)}`;
-        contactFeedback.className = 'text-xs font-medium p-3.5 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
-        contactFeedback.textContent = 'Opening your email client with your message pre-filled...';
-        contactFeedback.classList.remove('hidden');
-        window.location.href = mailtoHref;
-      });
-
-      // 14. Scroll Reveal
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
+        // Attach event listeners for dynamically rendered interactive cards
+        root.querySelectorAll('[data-open-project]').forEach(btn => {
+          btn.addEventListener('click', () => openProjectModal(btn.dataset.openProject));
         });
-      }, { threshold: 0.08 });
 
-      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        root.querySelectorAll('[data-preview-cert]').forEach(el => {
+          const openHandler = () => {
+            const cert = allCertificatesLookup.find(c => c.id === el.dataset.previewCert);
+            if (cert) openCertificateLightbox(cert);
+          };
+          el.addEventListener('click', openHandler);
+          el.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openHandler();
+            }
+          });
+        });
+
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      window.addEventListener('hashchange', navigateToCurrentRoute);
+
+      // Initial boot
+      renderGlobalFooter();
+      navigateToCurrentRoute();
     })();
   </script>
 </body>
