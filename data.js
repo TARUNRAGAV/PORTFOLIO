@@ -2,7 +2,10 @@
  * ============================================================================
  * TARUN RAGAV R — DATA ANALYST PORTFOLIO CONFIGURATION (data.js)
  * ============================================================================
-
+ * Single source of truth for all 10 routes and the global footer.
+ * Upload certificate files into the `/certificates/` folder in your repo root
+ * and update `image` / `certificateUrl` below.
+ * ============================================================================
  */
 
 const PORTFOLIO_DATA = {
@@ -17,12 +20,13 @@ const PORTFOLIO_DATA = {
     ],
     fullName: "Tarun Ragav R",
     designation: "Data Analyst | Computer Science Engineering Student | Data Visualization | Python | SQL | Data-Driven Problem Solving",
-    headline: "Transforming raw datasets into structured insights, visual stories, and measurable decisions.",
+    headline: "Turning raw, complex datasets into structured business intelligence, statistical clarity, and visual stories.",
+    footerBio: "Second-year B.E. Computer Science & Engineering student (9.05/10 CGPA) specializing in Data Analytics, Python, SQL, Statistical Analysis, and Data Visualization.",
     location: "Tambaram, Chennai, Tamil Nadu, India",
     email: "tarunragavravindran@gmail.com",
     profileImage: "profile.jpg",
     favicon: "favicon.png",
-    resumeUrl: "", // Add your resume PDF filename when ready (e.g., "Tarun_Ragav_Data_Analyst_Resume.pdf")
+    resumeUrl: "", // Set to e.g. "Tarun_Ragav_Resume.pdf" once uploaded to repo root
     availability: "Open to Data Analyst & Analytics Internships",
     lastUpdated: "December 2026"
   },
@@ -37,9 +41,9 @@ const PORTFOLIO_DATA = {
 
   professionalSummary: {
     paragraphs: [
-      "I am a second-year B.E. Computer Science and Engineering undergraduate at Sri Sairam Engineering College, Chennai, maintaining a 9.05/10 CGPA. My analytical work centers on turning complex, messy datasets into clear business intelligence, statistical evidence, and practical decisions.",
-      "Having completed the Google Data Analytics Professional Certificate alongside University of Michigan sports analytics coursework and NPTEL Python and data science tracks, I specialize in data cleaning and preparation, SQL querying, Python-based exploratory data analysis, statistical modeling, and visual storytelling.",
-      "Across national data challenges and applied software builds—from auditing 1.3 billion demographic enrollment records for UIDAI to multi-factor cricket pitch surface analytics and civic grievance dashboards—I focus on rigorous methodology, reproducible pipelines, and clear communication."
+      "I am a second-year B.E. Computer Science and Engineering undergraduate at Sri Sairam Engineering College, Chennai, maintaining a 9.05/10 CGPA. My analytical work focuses on transforming large, unstructured datasets into reliable insights, clean data pipelines, and clear visual narratives.",
+      "Having completed the Google Data Analytics Professional Certificate alongside University of Michigan sports analytics courses and NPTEL Python and data science certifications, I specialize in data cleaning and preparation, SQL querying, Python exploratory data analysis, statistical modeling, and business intelligence.",
+      "Across national data challenges and applied builds—from auditing demographic and biometric enrollment records for UIDAI to multi-factor cricket pitch surface analytics and civic grievance tracking—I prioritize statistical rigor, reproducibility, and clear stakeholder communication."
     ],
     coreCompetencies: [
       "Data Analytics",
@@ -56,22 +60,22 @@ const PORTFOLIO_DATA = {
     highlights: [
       {
         title: "9.05/10 CGPA",
-        subtitle: "Academic Excellence",
+        subtitle: "B.E. Computer Science & Engineering",
         icon: "fa-graduation-cap"
       },
       {
         title: "Google Data Analytics",
-        subtitle: "Professional Certificate",
+        subtitle: "Professional Certificate (Oct 2026)",
         icon: "fa-chart-column"
       },
       {
         title: "NPTEL Elite + Gold",
-        subtitle: "90% – UN Sustainable Development Goals",
+        subtitle: "90.0% – UN Sustainable Development Goals",
         icon: "fa-award"
       },
       {
         title: "Data Analytics & Python",
-        subtitle: "Data Preparation, Analysis & Visualization",
+        subtitle: "Cleaning, SQL, Analysis & Visualization",
         icon: "fa-database"
       }
     ]
@@ -87,7 +91,7 @@ const PORTFOLIO_DATA = {
       currentYear: "Second Year",
       cgpa: "9.05/10",
       highlights: [
-        "Focused on statistical computing, database systems, Python data workflows, and algorithmic problem solving."
+        "Focused on database management systems, statistical computing, Python data analysis workflows, and structured problem solving."
       ]
     }
   ],
@@ -167,6 +171,7 @@ const PORTFOLIO_DATA = {
   projects: [
     {
       id: "uidai-shuddhi",
+      featured: true,
       title: "UIDAI Strategic Analysis (Project Shuddhi)",
       tagline: "Large-Scale Demographic Anomaly & Biometric Lifecycle Data Analysis",
       category: "Data Analytics & Public Policy",
@@ -193,7 +198,8 @@ const PORTFOLIO_DATA = {
       ]
     },
     {
-      id: "cricpitch-ai",
+      id: "cricpitch-analytics",
+      featured: true,
       title: "CricPitch Analytics",
       tagline: "10-Factor Cricket Pitch Surface Evaluation & Soil Moisture Telemetry System",
       category: "Sports Analytics",
@@ -217,6 +223,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "querypal",
+      featured: false,
       title: "QueryPal by STRIKERS",
       tagline: "Natural-Language SQL/NoSQL Querying & Automated Data Visualization Tool",
       category: "Data Tools & BI",
@@ -240,6 +247,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "ksp-intelligence-hub",
+      featured: false,
       title: "KSP Strategic Intelligence Hub",
       tagline: "Spatial Hotspot Mapping, Incident Analytics & Network Visualization",
       category: "Data Visualization & BI",
@@ -263,6 +271,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "janseva-connect",
+      featured: false,
       title: "Jan-Seva Connect (Netritva)",
       tagline: "Hierarchical Civic CRM, Grievance Analytics & Field Operations App",
       category: "Civic Tech & Dashboards",
@@ -288,6 +297,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "disasterlens",
+      featured: false,
       title: "DisasterLens",
       tagline: "Video Frame Processing & Geotagged Situational Monitoring Pipeline",
       category: "Data Processing & Civic Tech",
@@ -312,271 +322,326 @@ const PORTFOLIO_DATA = {
   ],
 
   // -------------------------------------------------------------------------
-  // CERTIFICATIONS & LEARNING (1 Featured Specialization + 16 Courses)
-  // Categories:
-  // - Professional Certificates / Specializations
-  // - Data Analytics
-  // - Programming & Computer Science
-  // - Sports Analytics
-  // - Professional Development
-  // - Other Technical Courses
+  // CERTIFICATIONS GALLERY (1 Specialization + 16 Courses)
+  // Upload files as certificates/c1.pdf (or c1.jpg) ... certificates/c17.pdf
   // -------------------------------------------------------------------------
   certifications: [
-    // A. PROFESSIONAL CERTIFICATE / SPECIALIZATION (Featured)
+    // A. SPECIALIZATION (1)
     {
+      id: "c1",
       title: "Google Data Analytics Professional Certificate",
       issuer: "Google",
-      category: "Professional Certificates / Specializations",
-      type: "Professional Certificate / Specialization",
+      category: "Specialization",
       completionDate: "October 2026",
-      sortDate: "2026-10-15",
-      skills: ["Data Cleaning", "SQL", "R & Python", "Tableau / Data Visualization", "Spreadsheets", "Data-Driven Decision Making"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c1.pdf",
+      certificateUrl: "certificates/c1.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: true
     },
 
-    // B. COURSERA AND OTHER COURSE CERTIFICATES (16 Courses)
+    // B. COURSES (16)
     {
+      id: "c2",
       title: "Google Data Analytics Capstone: Complete a Case Study",
       issuer: "Google",
-      category: "Data Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-14",
-      skills: ["Case Study Analysis", "Data Storytelling", "Portfolio Presentation"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c2.pdf",
+      certificateUrl: "certificates/c2.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c3",
       title: "Introduction to Data Analysis Using Python",
       issuer: "Google",
-      category: "Data Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-13",
-      skills: ["Python", "Pandas", "Exploratory Data Analysis"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c3.pdf",
+      certificateUrl: "certificates/c3.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c4",
       title: "Share Data Through the Art of Visualization",
       issuer: "Google",
-      category: "Data Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-12",
-      skills: ["Data Visualization", "Dashboards", "Visual Storytelling"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c4.pdf",
+      certificateUrl: "certificates/c4.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c5",
       title: "Analyze Data to Answer Questions",
       issuer: "Google",
-      category: "Data Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-11",
-      skills: ["SQL Aggregations", "Data Formatting", "Analytical Calculations"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c5.pdf",
+      certificateUrl: "certificates/c5.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c6",
       title: "Process Data from Dirty to Clean",
       issuer: "Google",
-      category: "Data Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-10",
-      skills: ["Data Cleaning", "SQL Data Integrity", "Data Verification"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c6.pdf",
+      certificateUrl: "certificates/c6.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c7",
       title: "Prepare Data for Exploration",
       issuer: "Google",
-      category: "Data Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-09",
-      skills: ["Data Structures", "Metadata", "Bias & Ethics in Data"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c7.pdf",
+      certificateUrl: "certificates/c7.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c8",
       title: "Ask Questions to Make Data-Driven Decisions",
       issuer: "Google",
-      category: "Data Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-08",
-      skills: ["Structured Thinking", "KPI Definition", "Stakeholder Communication"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c8.pdf",
+      certificateUrl: "certificates/c8.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c9",
       title: "Foundations: Data, Data, Everywhere",
       issuer: "Google",
-      category: "Data Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-07",
-      skills: ["Data Lifecycle", "Analytical Ecosystem", "Spreadsheets & SQL Basics"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c9.pdf",
+      certificateUrl: "certificates/c9.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
-      title: "Fundamentals of Computer Organization",
-      issuer: "International Institute of Information Technology, Hyderabad",
-      category: "Programming & Computer Science",
-      type: "Course",
-      completionDate: "October 2026",
-      sortDate: "2026-10-06",
-      skills: ["Computer Architecture", "Memory Hierarchy", "Digital Systems"],
-      certificateUrl: "",
-      credentialId: "",
-      featured: false
-    },
-    {
-      title: "Introduction to C++ Programming: Create a Tic-Tac-Toe Game",
-      issuer: "Coursera",
-      category: "Programming & Computer Science",
-      type: "Course",
-      completionDate: "October 2026",
-      sortDate: "2026-10-05",
-      skills: ["C++", "Control Flow", "Game Logic Implementation"],
-      certificateUrl: "",
-      credentialId: "",
-      featured: false
-    },
-    {
+      id: "c10",
       title: "Fibonacci Numbers and the Golden Ratio",
       issuer: "The Hong Kong University of Science and Technology",
-      category: "Programming & Computer Science",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-04",
-      skills: ["Mathematical Reasoning", "Sequences & Recurrence", "Quantitative Analysis"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c10.pdf",
+      certificateUrl: "certificates/c10.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c11",
+      title: "Fundamentals of Computer Organization",
+      issuer: "International Institute of Information Technology, Hyderabad",
+      category: "Courses",
+      completionDate: "October 2026",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c11.pdf",
+      certificateUrl: "certificates/c11.pdf",
+      linkedinUrl: "",
+      credentialId: "",
+      featured: false
+    },
+    {
+      id: "c12",
+      title: "Introduction to C++ Programming: Create a Tic-Tac-Toe Game",
+      issuer: "Coursera",
+      category: "Courses",
+      completionDate: "October 2026",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c12.pdf",
+      certificateUrl: "certificates/c12.pdf",
+      linkedinUrl: "",
+      credentialId: "",
+      featured: false
+    },
+    {
+      id: "c13",
       title: "Build a Movie Recommendation App with OpenAI",
       issuer: "Scrimba",
-      category: "Other Technical Courses",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-03",
-      skills: ["API Integration", "Recommendation Logic", "Web App Development"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c13.pdf",
+      certificateUrl: "certificates/c13.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c14",
       title: "Strategic HRM: Talent, Performance, Compensation Design",
       issuer: "Coursera",
-      category: "Professional Development",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-02",
-      skills: ["Performance Metrics", "Organizational Strategy", "Compensation Frameworks"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c14.pdf",
+      certificateUrl: "certificates/c14.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c15",
       title: "Accelerate Your Job Search with AI",
       issuer: "Google",
-      category: "Professional Development",
-      type: "Course",
+      category: "Courses",
       completionDate: "October 2026",
-      sortDate: "2026-10-01",
-      skills: ["Career Positioning", "Resume Structuring", "Interview Preparation"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c15.pdf",
+      certificateUrl: "certificates/c15.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c16",
       title: "Moneyball and Beyond",
       issuer: "University of Michigan",
-      category: "Sports Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "July 2026",
-      sortDate: "2026-07-15",
-      skills: ["Sabermetrics", "Player Valuation", "Statistical Modeling in Sports"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 7,
+      image: "certificates/c16.pdf",
+      certificateUrl: "certificates/c16.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     },
     {
+      id: "c17",
       title: "Foundations of Sports Analytics: Data, Representation, and Models in Sports",
       issuer: "University of Michigan",
-      category: "Sports Analytics",
-      type: "Course",
+      category: "Courses",
       completionDate: "July 2026",
-      sortDate: "2026-07-10",
-      skills: ["Sports Data Representation", "Predictive Models", "Python Sports Analysis"],
-      certificateUrl: "",
+      issueYear: 2026,
+      issueMonth: 7,
+      image: "certificates/c17.pdf",
+      certificateUrl: "certificates/c17.pdf",
+      linkedinUrl: "",
       credentialId: "",
       featured: false
     }
   ],
 
-  // C. NPTEL CERTIFICATIONS (4 Exact Records)
+  // -------------------------------------------------------------------------
+  // C. NPTEL CERTIFICATES (4)
+  // Upload files as certificates/c18.pdf ... certificates/c21.pdf
+  // -------------------------------------------------------------------------
   nptelCertificates: [
     {
+      id: "c18",
       title: "The Joy of Computing using Python",
       issuer: "NPTEL",
+      category: "NPTEL",
       courseCode: "noc26-cs136",
       semester: "July–December 2026",
       result: "Elite + Silver",
       score: "88.0%",
       certificateDate: "November 06, 2026",
-      certificateUrl: ""
+      issueYear: 2026,
+      issueMonth: 11,
+      image: "certificates/c18.pdf",
+      certificateUrl: "certificates/c18.pdf",
+      linkedinUrl: ""
     },
     {
+      id: "c19",
       title: "Developing Soft Skills and Personality",
       issuer: "NPTEL",
+      category: "NPTEL",
       courseCode: "noc25-hs174",
       semester: "July–December 2025",
       result: "Elite + Silver",
       score: "85.0%",
       certificateDate: "October 08, 2026",
-      certificateUrl: ""
+      issueYear: 2026,
+      issueMonth: 10,
+      image: "certificates/c19.pdf",
+      certificateUrl: "certificates/c19.pdf",
+      linkedinUrl: ""
     },
     {
+      id: "c20",
       title: "United Nations Sustainable Development Goals (UN SDGs)",
       issuer: "NPTEL",
+      category: "NPTEL",
       courseCode: "noc26-hs100",
       semester: "January–April 2026",
       result: "Elite + Gold",
       score: "90.0%",
       certificateDate: "May 25, 2026",
-      certificateUrl: ""
+      issueYear: 2026,
+      issueMonth: 5,
+      image: "certificates/c20.pdf",
+      certificateUrl: "certificates/c20.pdf",
+      linkedinUrl: ""
     },
     {
+      id: "c21",
       title: "Data Science for Engineers",
       issuer: "NPTEL",
+      category: "NPTEL",
       courseCode: "noc26-cs65",
       semester: "January–April 2026",
       result: "Completion",
-      score: "Not provided",
-      certificateDate: "Not provided",
-      certificateUrl: ""
+      score: "",
+      certificateDate: "",
+      issueYear: 2026,
+      issueMonth: 4,
+      image: "certificates/c21.pdf",
+      certificateUrl: "certificates/c21.pdf",
+      linkedinUrl: ""
     }
   ],
 
   // -------------------------------------------------------------------------
-  // CODING PROFILES & PLATFORM STATISTICS (Updated directly in data.js)
+  // CODING PROFILES & PLATFORM STATISTICS
   // -------------------------------------------------------------------------
   codingProfiles: {
     github: {
@@ -593,9 +658,6 @@ const PORTFOLIO_DATA = {
     leetcode: {
       username: "",
       profileUrl: "https://leetcode.com/"
-    },
-    unstop: {
-      profileUrl: "https://unstop.com/"
     }
   },
 
@@ -608,7 +670,7 @@ const PORTFOLIO_DATA = {
       fallbackFollowing: null
     },
     mygov: {
-      totalPoints: null, // Enter exact MyGov points here
+      totalPoints: null,
       completedTasks: null,
       participatedQuizzes: null,
       completedChallenges: 5,
@@ -621,13 +683,13 @@ const PORTFOLIO_DATA = {
       ]
     },
     skillrack: {
-      totalPoints: null, // Enter exact SkillRack points here
-      problemsSolved: null, // Enter exact SkillRack problems solved here
+      totalPoints: null,
+      problemsSolved: null,
       dailyStreak: null,
       focus: "C, Python, SQL & Data Structures"
     },
     leetcode: {
-      totalSolved: null, // Enter exact LeetCode total solved here
+      totalSolved: null,
       easySolved: null,
       mediumSolved: null,
       hardSolved: null,
@@ -640,7 +702,7 @@ const PORTFOLIO_DATA = {
         icon: "fa-trophy",
         profileUrl: "https://unstop.com/",
         status: "Active Competitor",
-        summary: "Participated in national data, strategy, and innovation competitions (STRAT-X, Powerplay, Hack2Skill)."
+        summary: "Participated in national data analytics, business strategy, and innovation competitions (STRAT-X, Powerplay, Hack2Skill)."
       }
     ]
   },
@@ -650,25 +712,25 @@ const PORTFOLIO_DATA = {
       title: "NPTEL Elite + Gold — United Nations Sustainable Development Goals",
       category: "NPTEL Distinction",
       year: "May 2026",
-      description: "Achieved Elite + Gold certification with a score of 90.0% in course noc26-hs100."
+      description: "Achieved Elite + Gold certification with a 90.0% score in course noc26-hs100."
     },
     {
       title: "NPTEL Elite + Silver — The Joy of Computing using Python",
       category: "NPTEL Distinction",
       year: "Nov 2026",
-      description: "Achieved Elite + Silver certification with a score of 88.0% in course noc26-cs136."
+      description: "Achieved Elite + Silver certification with an 88.0% score in course noc26-cs136."
     },
     {
       title: "NPTEL Elite + Silver — Developing Soft Skills and Personality",
       category: "NPTEL Distinction",
       year: "Oct 2026",
-      description: "Achieved Elite + Silver certification with a score of 85.0% in course noc25-hs174."
+      description: "Achieved Elite + Silver certification with an 85.0% score in course noc25-hs174."
     },
     {
       title: "Google Data Analytics Professional Certificate",
       category: "Professional Specialization",
       year: "Oct 2026",
-      description: "Completed the 8-course Google Data Analytics specialization culminating in a full analytical case study."
+      description: "Completed the 8-course Google Data Analytics specialization culminating in an end-to-end case study."
     },
     {
       title: "UIDAI Strategic Data Analysis Submission",
