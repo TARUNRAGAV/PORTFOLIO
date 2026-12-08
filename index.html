@@ -1,263 +1,1579 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="dark scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tarun Ragav R | Portfolio</title>
-    
-    <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarun Ragav R | Software Engineer, AI/ML & Computer Vision Developer</title>
+  <meta name="description" content="Portfolio of Tarun Ragav R — Second-year B.E. Computer Science & Engineering student (9.18 CGPA), AI/ML & Computer Vision builder, and MyGov Campus Ambassador." />
+  <meta name="keywords" content="Tarun Ragav R, Software Engineer, AI ML Developer, Computer Vision, CricPitch AI, DisasterLens, Flutter Developer, Chennai, Sri Sairam Engineering College" />
+  <meta name="author" content="Tarun Ragav R" />
+  <meta name="robots" content="index, follow" />
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { sans: ['Inter', 'sans-serif'] },
-                    colors: {
-                        bg: '#0a0a0a',
-                        card: '#121212', /* Slightly darker card for contrast */
-                        border: '#262626',
-                        accent: '#22c55e', /* Matrix Green */
-                        text: '#a3a3a3',
-                        textLight: '#d4d4d4'
-                    }
-                }
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tarun Ragav R | Software Engineer & AI/ML Developer" />
+  <meta property="og:description" content="Explore projects in AI/ML, Computer Vision, Full-Stack Development, Certifications, and Coding Progress." />
+  <meta property="og:url" content="https://tarunragav.github.io/PORTFOLIO/" />
+  <meta property="og:image" content="profile.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+
+  <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            surface: {
+              light: '#ffffff',
+              lightMuted: '#f4f4f5',
+              dark: '#09090b',
+              darkCard: '#111114',
+              darkElevated: '#18181c',
+            },
+            brand: {
+              emerald: '#10b981',
+              blue: '#3b82f6',
             }
+          }
         }
-    </script>
-    <style>
-        body { background-color: #0a0a0a; color: #e5e5e5; }
-        /* Subtle glow on hover for cards */
-        .project-card:hover { transform: translateY(-5px); border-color: #22c55e; box-shadow: 0 10px 30px -10px rgba(34, 197, 94, 0.15); }
-        .nav-blur { backdrop-filter: blur(12px); background: rgba(10, 10, 10, 0.9); }
-        .btn-primary { background: #22c55e; color: black; font-weight: bold; padding: 0.75rem 1.5rem; border-radius: 9999px; transition: 0.3s; display: inline-flex; align-items: center; gap: 0.5rem;}
-        .btn-primary:hover { background: #16a34a; box-shadow: 0 0 15px rgba(34, 197, 94, 0.4); }
-        .btn-outline { border: 1px solid #262626; color: #e5e5e5; padding: 0.75rem 1.5rem; border-radius: 9999px; transition: 0.3s; }
-        .btn-outline:hover { border-color: #22c55e; color: #22c55e; bg: rgba(34, 197, 94, 0.05); }
-        /* Utilities for list spacing */
-        .prose ul { list-style-type: disc; padding-left: 1.25rem; margin-top: 1rem; }
-        .prose li { margin-bottom: 0.5rem; color: #a3a3a3; font-size: 0.95rem; }
-        .prose strong { color: #e5e5e5; font-weight: 600; }
-    </style>
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-grid: rgba(0, 0, 0, 0.04);
+    }
+    html.dark {
+      --bg-grid: rgba(255, 255, 255, 0.03);
+    }
+
+    body {
+      background-image: radial-gradient(var(--bg-grid) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* Subtle Linear/Vercel hairline borders & glassmorphism */
+    .glass-header {
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .linear-card {
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .linear-card:hover {
+      transform: translateY(-3px);
+    }
+
+    /* Scrollbar styling */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(113, 113, 122, 0.35); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(113, 113, 122, 0.55); }
+
+    /* Subtle reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .linear-card { transition: none; }
+    }
+  </style>
 </head>
-<body class="antialiased selection:bg-accent selection:text-black font-sans">
+<body class="bg-zinc-50 text-zinc-900 dark:bg-surface-dark dark:text-zinc-100 antialiased selection:bg-emerald-500 selection:text-zinc-950">
 
-    <nav class="fixed w-full z-50 nav-blur border-b border-border/50">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="text-xl font-extrabold tracking-tight text-white">
-                <span>R </span>T <span class="text-accent">ARUN </span>R <span class="text-accent">AGAV</span>
-            </div>
-            <div class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-widest text-text">
-                <a href="#about" class="hover:text-accent transition">About</a>
-                <a href="#projects" class="hover:text-accent transition">Projects</a>
-                <a href="mailto:tarunragavravindran@gmail.com" class="text-accent/80 hover:text-accent transition">Contact</a>
-            </div>
-        </div>
-    </nav>
+  <!-- Skip to main content for Accessibility -->
+  <a href="#home" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-emerald-500 focus:text-zinc-950 focus:font-semibold focus:rounded-lg">
+    Skip to content
+  </a>
 
-    <header class="pt-36 pb-24 max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center border-b border-border/30">
-        <div class="md:col-span-7 order-2 md:order-1">
-            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full border border-accent/20 bg-accent/5 mb-8">
-                <span class="w-2 h-2 rounded-full bg-accent animate-pulse shadow-[0_0_8px_rgba(34,197,94,0.8)]"></span>
-                <span class="text-xs font-bold tracking-wider text-accent uppercase">Pursuing B.E. CSE ,Data Analyst,AI Prompt Engineer</span>
-            </div>
-            <h1 class="text-5xl md:text-7xl font-black text-white mb-8 tracking-tighter leading-[1.1]">
-                ENGINEERING <br>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-emerald-400">STRATEGIC IMPACT.</span>
-            </h1>
-            <p class="text-xl text-textLight mb-10 leading-relaxed max-w-2xl">
-                I am <strong class="text-white">Tarun Ragav R</strong>, a <b>Data Analysis-AI Prompt Engineering</b> and Project Enthusiast. 
-                I bridge the gap between complex data analytics and real-world governance challenges to build scalable, national-level solutions.
-            </p>
-            <div class="flex flex-wrap gap-4">
-                <a href="#projects" class="btn-primary">
-                    View Proof of Work <i class="fas fa-arrow-right ml-2 text-sm"></i>
-                </a>
-                <a href="mailto:tarunragavravindran@gmail.com" class="btn-outline font-bold">
-                    Get In Touch
-                </a>
-            </div>
-        </div>
-        <div class="md:col-span-5 order-1 md:order-2 flex justify-center relative">
-             <div class="absolute inset-0 bg-accent/20 blur-3xl rounded-full transform translate-x-6 translate-y-6 -z-10 w-3/4 h-3/4 mx-auto"></div>
-             <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-3xl overflow-hidden border-2 border-accent/30 shadow-2xl z-10 rotate-3 hover:rotate-0 transition duration-500">
-                <img src="profile.jpg" alt="Tarun Ragav R" class="w-full h-full object-cover scale-110 hover:scale-100 transition duration-500">
-            </div>
-        </div>
-    </header>
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION (All 11 Required Sections)                             -->
+  <!-- ===================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-40 glass-header bg-white/80 dark:bg-surface-dark/80 border-b border-zinc-200/80 dark:border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Identity -->
+      <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+        <img src="favicon.png" alt="RTR Logo" onerror="this.style.display='none'" class="w-7 h-7 rounded-md object-cover border border-zinc-300 dark:border-zinc-700" />
+        <span id="nav-brand" class="font-extrabold tracking-tight text-base sm:text-lg">
+          <span class="text-emerald-500">R</span> <span class="text-emerald-500">T</span>ARUN <span class="text-emerald-500">R</span>AGAV
+        </span>
+      </a>
 
-    <section id="projects" class="py-32 max-w-7xl mx-auto px-6 relative z-20">
-        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
-            <div>
-                <h2 class="text-4xl font-black text-white mb-2">FEATURED WORK</h2>
-                <p class="text-lg text-text">A deep dive into my technical projects and national-level contributions.</p>
-            </div>
-        </div>
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-5 text-xs font-medium text-zinc-600 dark:text-zinc-400">
+        <a href="#home" class="hover:text-zinc-950 dark:hover:text-white transition">Home</a>
+        <a href="#about" class="hover:text-zinc-950 dark:hover:text-white transition">About</a>
+        <a href="#skills" class="hover:text-zinc-950 dark:hover:text-white transition">Skills</a>
+        <a href="#projects" class="hover:text-zinc-950 dark:hover:text-white transition">Projects</a>
+        <a href="#certifications" class="hover:text-zinc-950 dark:hover:text-white transition">Courses & Certs</a>
+        <a href="#achievements" class="hover:text-zinc-950 dark:hover:text-white transition">Achievements</a>
+        <a href="#coding-profiles" class="hover:text-zinc-950 dark:hover:text-white transition">Coding Profiles</a>
+        <a href="#government" class="hover:text-zinc-950 dark:hover:text-white transition">Gov Programmes</a>
+        <a href="#experience" class="hover:text-zinc-950 dark:hover:text-white transition">Experience</a>
+        <a href="#education" class="hover:text-zinc-950 dark:hover:text-white transition">Education</a>
+        <a href="#contact" class="hover:text-zinc-950 dark:hover:text-white transition">Contact</a>
+      </nav>
 
-        <div class="grid lg:grid-cols-2 gap-10">
-            
-            <div class="project-card group bg-card border border-border p-8 rounded-3xl transition duration-300 flex flex-col h-full">
-                <div class="flex justify-between items-start mb-6">
-                    <div class="p-4 bg-border/50 rounded-2xl text-3xl text-accent"><i class="fas fa-users-cog"></i></div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-accent border border-accent/30 bg-accent/5 px-3 py-1.5 rounded-lg">Flagship Project</span>
-                </div>
-                <h3 class="text-2xl font-extrabold text-white mb-4 group-hover:text-accent transition">Jan-Seva Connect (Netritva)</h3>
-                <div class="prose mb-8 flex-grow">
-                    <p class="text-textLight font-medium leading-relaxed mb-4">
-                        A comprehensive <b>Political CRM & Party Management Super-App</b> designed to digitalize the entire political hierarchy from State President down to Booth Workers(PROTOTYPE).
-                    </p>
-                    <strong class="text-white block mb-2">Key Technical Features:</strong>
-                    <ul>
-                        <li><b>6-Level RBAC:</b> Implemented complex Role-Based Access Control depending on organizational hierarchy (High Command vs. Grassroots view).</li>
-                        <li><b>Gamification Engine:</b> Developed a "Seva Points" logic system that awards points and digital badges for verified task completion to incentivize groundwork.</li>
-                        <li><b>Omnichannel Grievance Redressal:</b> Simulation of intake via WhatsApp/Voice, with automated routing and geo-tagged proof-of-work upload.</li>
-                        <li><b>State Management Simulation:</b> Utilized the <code>Provider</code> package in Flutter to mock real-time database interactions and state updates across screens.</li>
-                    </ul>
-                </div>
-                <div class="flex flex-wrap gap-2 mt-auto pt-6 border-t border-border/50">
-                    <span class="text-xs font-bold border border-border px-3 py-1.5 rounded-lg text-textLight bg-bg">Flutter (Dart)</span>
-                    <span class="text-xs font-bold border border-border px-3 py-1.5 rounded-lg text-textLight bg-bg">GovTech Architecture</span>
-                    <span class="text-xs font-bold border border-border px-3 py-1.5 rounded-lg text-textLight bg-bg">Complex State Management</span>
-                </div>
-            </div>
+      <!-- Action Controls -->
+      <div class="flex items-center gap-2.5">
+        <button id="theme-toggle" type="button" aria-label="Toggle Dark or Light Theme"
+          class="w-9 h-9 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard flex items-center justify-center text-zinc-700 dark:text-zinc-300 hover:border-emerald-500/60 transition">
+          <i id="theme-icon" class="fas fa-sun text-sm"></i>
+        </button>
 
-            <div class="project-card group bg-card border border-border p-8 rounded-3xl transition duration-300 flex flex-col h-full">
-                 <div class="flex justify-between items-start mb-6">
-                    <div class="p-4 bg-border/50 rounded-2xl text-3xl text-accent"><i class="fas fa-fingerprint"></i></div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-accent border border-accent/30 bg-accent/5 px-3 py-1.5 rounded-lg">Hackathon Finalist</span>
-                </div>
-                <h3 class="text-2xl font-extrabold text-white mb-4 group-hover:text-accent transition">UIDAI Strategic Analysis</h3>
-                <div class="prose mb-8 flex-grow">
-                     <p class="text-textLight font-medium leading-relaxed mb-4">
-                        Conducted a high-level data analysis of <b>1.3 Billion Aadhaar enrollment records</b> to identify demographic anomalies and propose strategic policy interventions for UIDAI.
-                    </p>
-                     <strong class="text-white block mb-2">Key Analytical Insights:</strong>
-                    <ul>
-                        <li><b>Anomaly Detection:</b> Identified 14 "Red List" districts exhibiting statistically improbable saturation levels (>105%), indicating potential data quality issues or migration trends.</li>
-                        <li><b>Financial Impact Modeling:</b> Projected a potential <b>₹500 Crore annual financial leakage</b> due to delayed mandatory biometric updates in the 5-15 age bracket.</li>
-                        <li><b>Strategic Proposal:</b> Recommended a "Born-Digital" integration strategy with hospital birth registries to automate neonatal enrollment and improve data freshness.</li>
-                        <li><b>Tools Used:</b> Utilized Python (Pandas, Matplotlib) for data cleaning and statistical analysis of massive datasets.</li>
-                    </ul>
-                </div>
-                <div class="flex flex-wrap gap-3 mt-auto pt-6 border-t border-border/50">
-                    <a href="UIDAI-Hackathon-FinalReport.pdf" target="_blank" class="text-xs font-bold flex items-center gap-2 bg-red-500/10 text-red-400 px-4 py-2 rounded-lg hover:bg-red-500/20 transition border border-red-500/30">
-                        <i class="fas fa-file-pdf"></i> Read Official Report
-                    </a>
-                    <a href="UIDAI%20REC.mp4" target="_blank" class="text-xs font-bold flex items-center gap-2 bg-blue-500/10 text-blue-400 px-4 py-2 rounded-lg hover:bg-blue-500/20 transition border border-blue-500/30">
-                        <i class="fas fa-play-circle"></i> Watch Analysis Video
-                    </a>
-                </div>
-            </div>
-
-            <div class="project-card group bg-card border border-border p-8 rounded-3xl transition duration-300 flex flex-col h-full">
-                <div class="flex justify-between items-start mb-6">
-                    <div class="p-4 bg-border/50 rounded-2xl text-3xl text-accent"><i class="fas fa-chess-knight"></i></div>
-                </div>
-                <h3 class="text-2xl font-extrabold text-white mb-4 group-hover:text-accent transition">InteractUp STRAT-X Competition</h3>
-                <div class="prose mb-8 flex-grow">
-                    <p class="text-textLight font-medium leading-relaxed mb-4">
-                        Led the strategy team to develop a comprehensive, 50-page business strategy document for a national-level consulting competition.
-                    </p>
-                     <strong class="text-white block mb-2">Contributions & Methodologies:</strong>
-                    <ul>
-                        <li><b>Market Research:</b> Conducted deep-dive secondary research into industry trends, competitor analysis, and regulatory landscapes.</li>
-                        <li><b>Strategic Frameworks:</b> Applied PESTLE and SWOT analysis to formulate actionable business logic for the Stage 1 submission.</li>
-                        <li><b>Documentation:</b> structured complex business ideas into a professional, compelling narrative for executive evaluation.</li>
-                    </ul>
-                </div>
-                <div class="flex gap-2 mt-auto pt-6 border-t border-border/50">
-                    <span class="text-xs font-bold border border-border px-3 py-1.5 rounded-lg text-textLight bg-bg">Business Strategy</span>
-                    <span class="text-xs font-bold border border-border px-3 py-1.5 rounded-lg text-textLight bg-bg">Market Research</span>
-                </div>
-            </div>
-
-            <div class="project-card group bg-card border border-border p-8 rounded-3xl transition duration-300 flex flex-col h-full">
-                <div class="flex justify-between items-start mb-6">
-                    <div class="p-4 bg-border/50 rounded-2xl text-3xl text-accent"><i class="fas fa-brain"></i></div>
-                </div>
-                <h3 class="text-2xl font-extrabold text-white mb-4 group-hover:text-accent transition">Ignite Knights x RapidMiner</h3>
-                <div class="prose mb-8 flex-grow">
-                    <p class="text-textLight font-medium leading-relaxed mb-4">
-                        Leveraged the Altair RapidMiner platform to build predictive models for complex societal problem statements in a No-Code environment.
-                    </p>
-                     <strong class="text-white block mb-2">Key Learnings:</strong>
-                    <ul>
-                        <li><b>Visual Data Workflows:</b> Designed end-to-end data pipelines including data loading, cleaning, transformation, and modeling without manual coding.</li>
-                        <li><b>Predictive Modeling:</b> Applied machine learning algorithms (e.g., Decision Trees, Logistic Regression) to identify patterns and forecast outcomes.</li>
-                        <li><b>Model Evaluation:</b> Analyzed confusion matrices and ROC curves to validate model performance and accuracy.</li>
-                    </ul>
-                </div>
-                <div class="flex gap-2 mt-auto pt-6 border-t border-border/50">
-                    <span class="text-xs font-bold border border-border px-3 py-1.5 rounded-lg text-textLight bg-bg">AI/ML</span>
-                    <span class="text-xs font-bold border border-border px-3 py-1.5 rounded-lg text-textLight bg-bg">No-Code Analytics</span>
-                    <span class="text-xs font-bold border border-border px-3 py-1.5 rounded-lg text-textLight bg-bg">Altair</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <section id="about" class="py-32 bg-card border-y border-border/50 relative">
-        <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
-            <div class="absolute top-1/4 left-10 w-64 h-64 bg-accent/5 rounded-full blur-3xl"></div>
-            <div class="absolute bottom-1/4 right-10 w-80 h-80 bg-blue-500/5 rounded-full blur-3xl"></div>
-        </div>
-
-        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center relative z-10">
-            <div>
-                <h2 class="text-4xl font-black text-white mb-8">THE PERSON BEHIND THE CODE.</h2>
-                <p class="text-lg text-textLight leading-relaxed mb-8 font-medium">
-                    I am a first-year undergraduate passionate about the intersection of <b>Technology and Governance</b>. 
-                    Unlike typical developers, I focus on how technical tools like Python, Flutter, and RapidMiner can create actionable policy insights and streamline public administration.
-                </p>
-                <div class="bg-bg/80 backdrop-blur-sm p-8 rounded-3xl border border-accent/20 relative overflow-hidden group hover:border-accent/50 transition duration-500">
-                    <div class="absolute top-0 right-0 p-4 opacity-10 text-accent group-hover:opacity-20 transition__"><i class="fas fa-certificate text-7xl"></i></div>
-                    <h3 class="text-2xl font-extrabold text-white mb-2">MyGov Campus Ambassador</h3>
-                    <p class="text-textLight mb-6 font-medium">Official Representative for Sri Sai Ram Engineering College, bridging the gap between government initiatives and student participation.</p>
-                    
-                    <a href="Screenshot%202026-02-12%20220255.png" target="_blank" class="inline-flex items-center gap-3 text-sm font-bold text-accent hover:underline bg-accent/10 px-4 py-2 rounded-full border border-accent/20 hover:bg-accent/20 transition">
-                        <i class="fas fa-check-circle text-lg"></i> View Official Badge Verification
-                    </a>
-                </div>
-            </div>
-            
-            <div class="space-y-4">
-                <h3 class="text-xl font-bold text-white mb-6 tracking-widest uppercase">Key Roles & Timeline</h3>
-                <div class="flex gap-6 p-6 bg-bg/50 border border-border/50 rounded-3xl hover:border-accent/40 hover:bg-bg/80 transition duration-300">
-                    <div class="text-accent font-black text-lg pt-1 tracking-wider">2026</div>
-                    <div>
-                        <div class="text-white font-extrabold text-xl mb-1">Strategy Lead</div>
-                        <div class="text-sm text-textLight font-bold uppercase tracking-wider mb-2">InteractUp STRAT-X Competition</div>
-                         <p class="text-sm text-text">Spearheaded business logic formulation and documentation for national-level consulting approach.</p>
-                    </div>
-                </div>
-                 <div class="flex gap-6 p-6 bg-bg/50 border border-border/50 rounded-3xl hover:border-accent/40 hover:bg-bg/80 transition duration-300">
-                    <div class="text-accent font-black text-lg pt-1 tracking-wider">2025</div>
-                    <div>
-                        <div class="text-white font-extrabold text-xl mb-1">Research Participant</div>
-                        <div class="text-sm text-textLight font-bold uppercase tracking-wider mb-2">SIRD Immersion Program (LSDGs)</div>
-                        <p class="text-sm text-text">Conducted field research on Localization of Sustainable Development Goals in rural districts.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer id="contact" class="py-32 max-w-7xl mx-auto px-6 text-center relative overflow-hidden">
-         <div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_bottom,_var(--tw-gradient-stops))] from-accent/10 via-transparent to-transparent"></div>
-        <h2 class="text-5xl md:text-7xl font-black text-white mb-10 tracking-tighter">LET'S BUILD THE FUTURE.</h2>
-        <a href="mailto:tarunragavravindran@gmail.com" class="text-2xl md:text-4xl font-bold text-textLight hover:text-accent transition border-b-2 border-transparent hover:border-accent pb-2">
-            tarunragavravindran@gmail.com
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 hover:opacity-90 transition">
+          <span>Connect</span>
+          <i class="fas fa-arrow-right text-[10px]"></i>
         </a>
-        <div class="flex justify-center gap-8 mt-16 mb-16">
-             <a href="#" class="w-14 h-14 flex items-center justify-center rounded-full bg-card border border-border text-textLight text-2xl hover:text-accent hover:border-accent hover:-translate-y-2 transition duration-300"><i class="fab fa-linkedin-in"></i></a>
-             <a href="#" class="w-14 h-14 flex items-center justify-center rounded-full bg-card border border-border text-textLight text-2xl hover:text-accent hover:border-accent hover:-translate-y-2 transition duration-300"><i class="fab fa-github"></i></a>
-             <a href="mailto:tarunragavravindran@gmail.com" class="w-14 h-14 flex items-center justify-center rounded-full bg-card border border-border text-textLight text-2xl hover:text-accent hover:border-accent hover:-translate-y-2 transition duration-300"><i class="fas fa-envelope"></i></a>
-        </div>
-        <p class="text-sm text-zinc-600 font-bold tracking-wider uppercase">© 2026 Tarun Ragav R. All Rights Reserved.</p>
-    </footer>
 
+        <button id="mobile-menu-btn" type="button" aria-label="Open Navigation Menu" aria-expanded="false"
+          class="xl:hidden w-9 h-9 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard flex items-center justify-center text-zinc-700 dark:text-zinc-300">
+          <i class="fas fa-bars text-sm"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Collapsible Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden border-t border-zinc-200 dark:border-zinc-800 bg-white/95 dark:bg-surface-dark/95 px-6 py-5">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm font-medium text-zinc-700 dark:text-zinc-300">
+        <a href="#home" class="mobile-nav-link py-1.5 hover:text-emerald-500">1. Home</a>
+        <a href="#about" class="mobile-nav-link py-1.5 hover:text-emerald-500">2. About</a>
+        <a href="#skills" class="mobile-nav-link py-1.5 hover:text-emerald-500">3. Skills</a>
+        <a href="#projects" class="mobile-nav-link py-1.5 hover:text-emerald-500">4. Projects</a>
+        <a href="#certifications" class="mobile-nav-link py-1.5 hover:text-emerald-500">5. Courses & Certs</a>
+        <a href="#achievements" class="mobile-nav-link py-1.5 hover:text-emerald-500">6. Achievements</a>
+        <a href="#coding-profiles" class="mobile-nav-link py-1.5 hover:text-emerald-500">7. Coding Profiles</a>
+        <a href="#government" class="mobile-nav-link py-1.5 hover:text-emerald-500">8. Gov Programmes</a>
+        <a href="#experience" class="mobile-nav-link py-1.5 hover:text-emerald-500">9. Experience</a>
+        <a href="#education" class="mobile-nav-link py-1.5 hover:text-emerald-500">10. Education</a>
+        <a href="#contact" class="mobile-nav-link py-1.5 hover:text-emerald-500">11. Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================== -->
+    <!-- 1. HERO SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section id="home" class="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden border-b border-zinc-200/80 dark:border-zinc-800/80">
+      <!-- Subtle Ambient Glow -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[44rem] h-[22rem] rounded-full bg-gradient-to-r from-emerald-500/15 via-blue-500/10 to-transparent blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center relative z-10">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 text-xs font-mono">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span id="hero-availability">Open to Software Engineering & AI/ML Internships</span>
+          </div>
+
+          <div class="space-y-2">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400" id="hero-location">
+              <i class="fas fa-location-dot text-emerald-500 mr-1.5"></i>Tambaram, Chennai, Tamil Nadu, India
+            </p>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-zinc-950 dark:text-white leading-[1.1]" id="hero-name">
+              <span class="text-emerald-500">R</span> <span class="text-emerald-500">T</span>ARUN <span class="text-emerald-500">R</span>AGAV
+            </h1>
+            <p class="text-base sm:text-lg font-semibold text-emerald-600 dark:text-emerald-400" id="hero-designation">
+              Computer Science Engineering Student | AI/ML Enthusiast | Software Developer | Problem Solver
+            </p>
+          </div>
+
+          <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-300 leading-relaxed max-w-2xl" id="hero-headline">
+            Building intelligent software systems, computer vision pipelines, and data-driven civic solutions.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400 transition shadow-sm">
+              <i class="fas fa-folder-open"></i>
+              <span>Explore Projects</span>
+            </a>
+
+            <button id="resume-btn" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-surface-darkCard hover:border-emerald-500 transition">
+              <i class="fas fa-file-arrow-down text-emerald-500"></i>
+              <span id="resume-btn-label">Download Resume</span>
+            </button>
+          </div>
+
+          <!-- Direct Social & Contact Links -->
+          <div class="flex flex-wrap items-center gap-4 pt-3 text-sm text-zinc-600 dark:text-zinc-400">
+            <a id="hero-github" href="https://github.com/TARUNRAGAV" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 hover:text-zinc-950 dark:hover:text-white transition">
+              <i class="fab fa-github text-base"></i>
+              <span>github.com/TARUNRAGAV</span>
+            </a>
+            <span class="text-zinc-300 dark:text-zinc-700">|</span>
+            <a id="hero-linkedin" href="https://www.linkedin.com/in/tarun-ragav/" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 hover:text-zinc-950 dark:hover:text-white transition">
+              <i class="fab fa-linkedin text-base text-blue-500"></i>
+              <span>LinkedIn</span>
+            </a>
+            <span class="text-zinc-300 dark:text-zinc-700">|</span>
+            <a id="hero-email" href="mailto:tarunragavravindran@gmail.com"
+              class="inline-flex items-center gap-2 hover:text-zinc-950 dark:hover:text-white transition">
+              <i class="fas fa-envelope text-base text-emerald-500"></i>
+              <span>tarunragavravindran@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual: Developer Identity & Terminal Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard shadow-xl overflow-hidden">
+            <!-- Terminal Header Bar -->
+            <div class="px-4 py-3 border-b border-zinc-200 dark:border-zinc-800 bg-zinc-100/70 dark:bg-zinc-900/80 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+              </div>
+              <span class="font-mono text-xs text-zinc-500">tarun@engineer:~/portfolio</span>
+              <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">v2.0</span>
+            </div>
+
+            <!-- Profile Snapshot + Code Metadata -->
+            <div class="p-6 space-y-5">
+              <div class="flex items-center gap-4">
+                <img id="hero-avatar" src="profile.jpg" alt="Tarun Ragav R"
+                  class="w-20 h-20 rounded-2xl object-cover border-2 border-emerald-500/40 shadow-md" />
+                <div>
+                  <h2 class="font-bold text-lg text-zinc-950 dark:text-white">Tarun Ragav R</h2>
+                  <p class="text-xs font-mono text-zinc-500 dark:text-zinc-400">B.E. CSE • 2025–2029 Batch</p>
+                  <p class="text-xs text-zinc-600 dark:text-zinc-300 mt-1">Sri Sairam Engineering College</p>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-zinc-950 text-zinc-200 p-4 font-mono text-xs leading-relaxed border border-zinc-800">
+                <div class="text-zinc-500">// Active Engineering Focus</div>
+                <div><span class="text-emerald-400">const</span> engineer = {</div>
+                <div class="pl-4">cgpa: <span class="text-amber-300">"9.18 / 10"</span>,</div>
+                <div class="pl-4">domains: [<span class="text-sky-300">"AI/ML"</span>, <span class="text-sky-300">"Computer Vision"</span>, <span class="text-sky-300">"Full-Stack"</span>],</div>
+                <div class="pl-4">flagships: [<span class="text-emerald-300">"CricPitch AI"</span>, <span class="text-emerald-300">"DisasterLens"</span>, <span class="text-emerald-300">"Jan-Seva"</span>],</div>
+                <div class="pl-4">github: <span class="text-sky-300">"@TARUNRAGAV"</span></div>
+                <div>};</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 2. ABOUT ME                                                         -->
+    <!-- =================================================================== -->
+    <section id="about" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">01 / Profile</p>
+          <h2 class="text-3xl font-extrabold tracking-tight">About Me</h2>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div id="about-paragraphs" class="lg:col-span-7 space-y-4 text-zinc-600 dark:text-zinc-300 leading-relaxed text-base"></div>
+
+          <div id="about-highlights" class="lg:col-span-5 grid grid-cols-2 gap-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. TECHNICAL SKILLS                                                 -->
+    <!-- =================================================================== -->
+    <section id="skills" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">02 / Technical Stack</p>
+          <h2 class="text-3xl font-extrabold tracking-tight">Technical Skills & Tooling</h2>
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 mt-2">
+            Technologies verified across shipped software prototypes, computer vision pipelines, and analytical coursework.
+          </p>
+        </div>
+
+        <div id="skills-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. PROJECTS SHOWCASE                                                -->
+    <!-- =================================================================== -->
+    <section id="projects" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">03 / Engineering Portfolio</p>
+            <h2 class="text-3xl font-extrabold tracking-tight">Featured Projects & Case Studies</h2>
+          </div>
+
+          <!-- Project Category Filters -->
+          <div id="project-filters" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="projects-grid" class="grid md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. LEARNING & CERTIFICATIONS                                        -->
+    <!-- =================================================================== -->
+    <section id="certifications" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">04 / Continuous Learning</p>
+            <div class="flex items-center gap-3">
+              <h2 class="text-3xl font-extrabold tracking-tight">Courses & Certifications</h2>
+              <span id="cert-count-badge" class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">
+                0 Completed
+              </span>
+            </div>
+          </div>
+
+          <!-- Search & Sort Controls -->
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="relative">
+              <i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400 text-xs"></i>
+              <input id="cert-search" type="search" placeholder="Search courses or skills..."
+                aria-label="Search courses and certifications"
+                class="pl-8 pr-3 py-2 text-xs rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard focus:outline-none focus:border-emerald-500 w-56" />
+            </div>
+
+            <select id="cert-sort" aria-label="Sort certifications by date"
+              class="px-3 py-2 text-xs rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard focus:outline-none focus:border-emerald-500">
+              <option value="newest">Newest First</option>
+              <option value="oldest">Oldest First</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="cert-category-filters" class="flex flex-wrap gap-2 mb-8"></div>
+
+        <!-- Certifications Grid -->
+        <div id="certifications-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. ACHIEVEMENTS & RECOGNITION                                       -->
+    <!-- =================================================================== -->
+    <section id="achievements" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">05 / Milestones</p>
+          <h2 class="text-3xl font-extrabold tracking-tight">Achievements & Recognition</h2>
+        </div>
+
+        <div id="achievements-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. CODING PROFILES & PLATFORM PROGRESS DASHBOARD                    -->
+    <!-- =================================================================== -->
+    <section id="coding-profiles" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">06 / Verified Activity & Metrics</p>
+            <h2 class="text-3xl font-extrabold tracking-tight">Coding Profiles & Platform Progress</h2>
+            <p class="text-sm text-zinc-600 dark:text-zinc-400 mt-2">
+              Live GitHub statistics via official REST API alongside manually verified platform records.
+            </p>
+          </div>
+          <div class="text-xs font-mono text-zinc-500">
+            Last Synced: <span id="metrics-last-updated">December 2026</span>
+          </div>
+        </div>
+
+        <!-- Top 4 Core Platform Cards: GitHub (Live API), MyGov, SkillRack, LeetCode -->
+        <div class="grid lg:grid-cols-2 gap-6 mb-6">
+          <!-- A. GitHub Card (Official REST API) -->
+          <div id="github-dashboard-card" class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-xl bg-zinc-900 text-white dark:bg-zinc-800 flex items-center justify-center text-xl">
+                    <i class="fab fa-github"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-lg">GitHub</h3>
+                    <p class="text-xs font-mono text-zinc-500">@TARUNRAGAV</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">
+                    <i class="fas fa-circle text-[7px] mr-1"></i>Live API
+                  </span>
+                  <a href="https://github.com/TARUNRAGAV" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub Profile"
+                    class="p-2 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500 transition text-xs">
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div id="github-stats-content" class="space-y-4">
+                <div class="animate-pulse flex space-x-4 py-6">
+                  <div class="flex-1 space-y-3">
+                    <div class="h-4 bg-zinc-200 dark:bg-zinc-800 rounded w-3/4"></div>
+                    <div class="h-4 bg-zinc-200 dark:bg-zinc-800 rounded w-1/2"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- B. MyGov Card -->
+          <div id="mygov-dashboard-card" class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between"></div>
+
+          <!-- C. SkillRack Card -->
+          <div id="skillrack-dashboard-card" class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between"></div>
+
+          <!-- D. LeetCode Card -->
+          <div id="leetcode-dashboard-card" class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between"></div>
+        </div>
+
+        <!-- E. Additional Platforms Strip -->
+        <div id="additional-platforms-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 8. GOVERNMENT PROGRAMMES & PROFESSIONAL DEVELOPMENT                 -->
+    <!-- =================================================================== -->
+    <section id="government" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">07 / Public Initiatives & Training</p>
+          <h2 class="text-3xl font-extrabold tracking-tight">Government Programmes & Professional Development</h2>
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 mt-2">
+            Verified participation across MyGov, UIDAI, SIRD, and national student initiatives—with transparent application and completion statuses.
+          </p>
+        </div>
+
+        <div id="government-grid" class="grid md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 9. EXPERIENCE & ACTIVITIES                                          -->
+    <!-- =================================================================== -->
+    <section id="experience" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">08 / Leadership & Practice</p>
+          <h2 class="text-3xl font-extrabold tracking-tight">Experience & Activities</h2>
+        </div>
+
+        <div id="experience-timeline" class="relative border-l border-zinc-200 dark:border-zinc-800 ml-3 space-y-8"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 10. EDUCATION                                                       -->
+    <!-- =================================================================== -->
+    <section id="education" class="py-20 border-b border-zinc-200/80 dark:border-zinc-800/80 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">09 / Academic Foundation</p>
+          <h2 class="text-3xl font-extrabold tracking-tight">Education</h2>
+        </div>
+
+        <div id="education-list" class="space-y-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 11. RESUME & CONTACT                                                -->
+    <!-- =================================================================== -->
+    <section id="contact" class="py-20 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-12 gap-12">
+          <!-- Contact Info Column -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">10 / Get In Touch</p>
+              <h2 class="text-3xl font-extrabold tracking-tight">Let’s Build Something Meaningful</h2>
+              <p class="text-sm text-zinc-600 dark:text-zinc-400 mt-3 leading-relaxed">
+                Reach out for software engineering internships, AI/ML and computer vision collaborations, hackathons, or technical research discussions.
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <a href="mailto:tarunragavravindran@gmail.com"
+                class="flex items-center gap-4 p-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard hover:border-emerald-500/60 transition">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-mono text-zinc-500">Email</div>
+                  <div class="text-sm font-semibold break-all">tarunragavravindran@gmail.com</div>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/tarun-ragav/" target="_blank" rel="noopener noreferrer"
+                class="flex items-center gap-4 p-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard hover:border-emerald-500/60 transition">
+                <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-500 flex items-center justify-center">
+                  <i class="fab fa-linkedin-in"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-mono text-zinc-500">LinkedIn</div>
+                  <div class="text-sm font-semibold">linkedin.com/in/tarun-ragav</div>
+                </div>
+              </a>
+
+              <a href="https://github.com/TARUNRAGAV" target="_blank" rel="noopener noreferrer"
+                class="flex items-center gap-4 p-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard hover:border-emerald-500/60 transition">
+                <div class="w-10 h-10 rounded-xl bg-zinc-500/10 text-zinc-700 dark:text-zinc-200 flex items-center justify-center">
+                  <i class="fab fa-github"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-mono text-zinc-500">GitHub</div>
+                  <div class="text-sm font-semibold">github.com/TARUNRAGAV</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form Column -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" novalidate class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-8 space-y-5 shadow-sm">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="contact-name" class="block text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Your Name *</label>
+                  <input id="contact-name" name="name" type="text" required placeholder="Jane Doe"
+                    class="w-full px-4 py-3 rounded-xl text-sm border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 focus:outline-none focus:border-emerald-500" />
+                </div>
+                <div>
+                  <label for="contact-email" class="block text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Email Address *</label>
+                  <input id="contact-email" name="email" type="email" required placeholder="jane@company.com"
+                    class="w-full px-4 py-3 rounded-xl text-sm border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 focus:outline-none focus:border-emerald-500" />
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-subject" class="block text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Subject *</label>
+                <input id="contact-subject" name="subject" type="text" required placeholder="Internship Opportunity / Project Collaboration"
+                  class="w-full px-4 py-3 rounded-xl text-sm border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 focus:outline-none focus:border-emerald-500" />
+              </div>
+
+              <div>
+                <label for="contact-message" class="block text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Message *</label>
+                <textarea id="contact-message" name="message" rows="4" required placeholder="Share details about the role, project, or collaboration..."
+                  class="w-full px-4 py-3 rounded-xl text-sm border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 focus:outline-none focus:border-emerald-500"></textarea>
+              </div>
+
+              <div id="contact-feedback" role="status" aria-live="polite" class="hidden text-xs font-medium p-3.5 rounded-xl"></div>
+
+              <button type="submit" id="contact-submit"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400 transition">
+                <i class="fas fa-paper-plane"></i>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="border-t border-zinc-200/80 dark:border-zinc-800/80 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+      <div>© 2026 <strong class="text-zinc-800 dark:text-zinc-200">Tarun Ragav R</strong>. Engineered with clean modular architecture.</div>
+      <div class="flex items-center gap-4">
+        <button id="open-studio-btn" type="button" class="inline-flex items-center gap-1.5 font-mono text-zinc-600 dark:text-zinc-400 hover:text-emerald-500 transition">
+          <i class="fas fa-sliders"></i>
+          <span>Content Update Studio</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- PROJECT CASE STUDY MODAL                                              -->
+  <!-- ===================================================================== -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title"
+    class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm p-4 sm:p-6 overflow-y-auto flex items-center justify-center">
+    <div class="relative w-full max-w-3xl rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-8 shadow-2xl my-8">
+      <button id="close-project-modal" type="button" aria-label="Close Project Details"
+        class="absolute top-5 right-5 w-9 h-9 rounded-lg border border-zinc-200 dark:border-zinc-800 flex items-center justify-center text-zinc-500 hover:text-zinc-950 dark:hover:text-white">
+        <i class="fas fa-times"></i>
+      </button>
+      <div id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- LOCAL CONTENT UPDATE STUDIO MODAL (Admin Helper — Zero Secrets)       -->
+  <!-- ===================================================================== -->
+  <div id="studio-modal" role="dialog" aria-modal="true" aria-labelledby="studio-title"
+    class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm p-4 sm:p-6 overflow-y-auto flex items-center justify-center">
+    <div class="relative w-full max-w-2xl rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-8 shadow-2xl my-8 space-y-6">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 id="studio-title" class="text-xl font-bold">Portfolio Content Update Studio</h3>
+          <p class="text-xs text-zinc-500 mt-1">Update your platform scores or add a new certification, then copy the generated <code>data.js</code> into GitHub.</p>
+        </div>
+        <button id="close-studio-modal" type="button" aria-label="Close Studio"
+          class="w-9 h-9 rounded-lg border border-zinc-200 dark:border-zinc-800 flex items-center justify-center text-zinc-500">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <!-- Quick Platform Metrics Updater -->
+      <div class="space-y-4 border-t border-zinc-200 dark:border-zinc-800 pt-4">
+        <h4 class="text-xs font-mono uppercase tracking-wider text-emerald-500">1. Update Platform Scores</h4>
+        <div class="grid sm:grid-cols-3 gap-3 text-xs">
+          <div>
+            <label class="block text-zinc-500 mb-1">MyGov Points</label>
+            <input id="studio-mygov-pts" type="number" placeholder="e.g. 1500" class="w-full px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          </div>
+          <div>
+            <label class="block text-zinc-500 mb-1">SkillRack Points</label>
+            <input id="studio-sr-pts" type="number" placeholder="e.g. 420" class="w-full px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          </div>
+          <div>
+            <label class="block text-zinc-500 mb-1">SkillRack Solved</label>
+            <input id="studio-sr-solved" type="number" placeholder="e.g. 180" class="w-full px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          </div>
+          <div>
+            <label class="block text-zinc-500 mb-1">LeetCode Easy</label>
+            <input id="studio-lc-easy" type="number" placeholder="e.g. 45" class="w-full px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          </div>
+          <div>
+            <label class="block text-zinc-500 mb-1">LeetCode Medium</label>
+            <input id="studio-lc-med" type="number" placeholder="e.g. 20" class="w-full px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          </div>
+          <div>
+            <label class="block text-zinc-500 mb-1">LeetCode Hard</label>
+            <input id="studio-lc-hard" type="number" placeholder="e.g. 3" class="w-full px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Add Course -->
+      <div class="space-y-3 border-t border-zinc-200 dark:border-zinc-800 pt-4">
+        <h4 class="text-xs font-mono uppercase tracking-wider text-emerald-500">2. Append New Course / Certification (Optional)</h4>
+        <div class="grid sm:grid-cols-2 gap-3 text-xs">
+          <input id="studio-cert-name" type="text" placeholder="Course Name" class="px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          <input id="studio-cert-issuer" type="text" placeholder="Issuing Organization (e.g. NPTEL, AWS)" class="px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          <input id="studio-cert-platform" type="text" placeholder="Platform (e.g. Coursera)" class="px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          <select id="studio-cert-cat" class="px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900">
+            <option>Artificial Intelligence & Machine Learning</option>
+            <option>Programming & Software Development</option>
+            <option>Data Science & Analytics</option>
+            <option>Cloud Computing</option>
+            <option>Cybersecurity</option>
+            <option>Web Development</option>
+            <option>Professional & Technical Skills</option>
+            <option>Other Certifications</option>
+          </select>
+          <input id="studio-cert-date" type="month" class="px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+          <input id="studio-cert-url" type="url" placeholder="Credential Verification URL" class="px-3 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900" />
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 pt-2">
+        <button id="studio-apply-preview" type="button" class="px-4 py-2.5 rounded-xl text-xs font-semibold bg-emerald-500 text-zinc-950 hover:bg-emerald-400 transition">
+          Preview Live & Copy Updated data.js
+        </button>
+        <span id="studio-status" class="text-xs font-mono text-emerald-500"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Centralized Data -->
+  <script src="data.js"></script>
+
+  <!-- Application Logic -->
+  <script>
+    (function () {
+      if (typeof PORTFOLIO_DATA === 'undefined') {
+        console.error('PORTFOLIO_DATA not found. Ensure data.js is uploaded in the same directory as index.html.');
+        return;
+      }
+
+      const data = PORTFOLIO_DATA;
+
+      // -------------------------------------------------------------------
+      // 1. THEME MANAGEMENT (Dark / Light Mode)
+      // -------------------------------------------------------------------
+      const htmlEl = document.documentElement;
+      const themeToggle = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+
+      function applyTheme(theme) {
+        if (theme === 'dark') {
+          htmlEl.classList.add('dark');
+          themeIcon.className = 'fas fa-sun text-sm';
+        } else {
+          htmlEl.classList.remove('dark');
+          themeIcon.className = 'fas fa-moon text-sm';
+        }
+        localStorage.setItem('rtr_portfolio_theme', theme);
+      }
+
+      const savedTheme = localStorage.getItem('rtr_portfolio_theme') || 'dark';
+      applyTheme(savedTheme);
+
+      themeToggle.addEventListener('click', () => {
+        applyTheme(htmlEl.classList.contains('dark') ? 'light' : 'dark');
+      });
+
+      // -------------------------------------------------------------------
+      // 2. MOBILE MENU
+      // -------------------------------------------------------------------
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenuBtn.addEventListener('click', () => {
+        const expanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+        mobileMenuBtn.setAttribute('aria-expanded', String(!expanded));
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // 3. HERO, ABOUT & RESUME BUTTON
+      // -------------------------------------------------------------------
+      const brandHtml = data.profile.brandSegments
+        .map(seg => seg.accent ? `<span class="text-emerald-500">${seg.text}</span>` : seg.text)
+        .join('');
+      document.getElementById('nav-brand').innerHTML = brandHtml;
+      document.getElementById('hero-name').innerHTML = brandHtml;
+      document.getElementById('hero-availability').textContent = data.profile.availability;
+      document.getElementById('hero-location').innerHTML = `<i class="fas fa-location-dot text-emerald-500 mr-1.5"></i>${data.profile.location}`;
+      document.getElementById('hero-designation').textContent = data.profile.designation;
+      document.getElementById('hero-headline').textContent = data.profile.headline;
+      document.getElementById('metrics-last-updated').textContent = data.meta.lastUpdated;
+
+      const resumeBtn = document.getElementById('resume-btn');
+      const resumeBtnLabel = document.getElementById('resume-btn-label');
+      if (!data.profile.resumeUrl) {
+        resumeBtnLabel.textContent = 'Request Resume';
+      }
+      resumeBtn.addEventListener('click', () => {
+        if (data.profile.resumeUrl) {
+          window.open(data.profile.resumeUrl, '_blank', 'noopener');
+        } else {
+          document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+          const subj = document.getElementById('contact-subject');
+          if (subj && !subj.value) subj.value = 'Resume Request — Tarun Ragav R';
+        }
+      });
+
+      document.getElementById('about-paragraphs').innerHTML = data.profile.aboutParagraphs
+        .map(p => `<p>${p}</p>`)
+        .join('');
+
+      document.getElementById('about-highlights').innerHTML = data.profile.highlights
+        .map(h => `
+          <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-5">
+            <div class="text-xs font-mono text-zinc-500 mb-1">${h.label}</div>
+            <div class="text-base sm:text-lg font-bold text-zinc-950 dark:text-white">${h.value}</div>
+          </div>
+        `).join('');
+
+      // -------------------------------------------------------------------
+      // 4. TECHNICAL SKILLS
+      // -------------------------------------------------------------------
+      document.getElementById('skills-grid').innerHTML = data.skills
+        .map(group => `
+          <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-9 h-9 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center text-sm">
+                <i class="fas ${group.icon}"></i>
+              </div>
+              <h3 class="font-bold text-sm text-zinc-950 dark:text-white">${group.category}</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              ${group.items.map(item => `
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-800">
+                  ${item}
+                </span>
+              `).join('')}
+            </div>
+          </div>
+        `).join('');
+
+      // -------------------------------------------------------------------
+      // 5. PROJECTS & CASE STUDY MODAL
+      // -------------------------------------------------------------------
+      let activeProjectCategory = 'All';
+      const projectCategories = ['All', ...new Set(data.projects.map(p => p.category))];
+
+      function renderProjectFilters() {
+        document.getElementById('project-filters').innerHTML = projectCategories.map(cat => `
+          <button type="button" data-pcat="${cat}"
+            class="project-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition ${
+              cat === activeProjectCategory
+                ? 'bg-emerald-500 text-zinc-950 border-emerald-500 font-semibold'
+                : 'border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard text-zinc-600 dark:text-zinc-400 hover:border-emerald-500/50'
+            }">
+            ${cat}
+          </button>
+        `).join('');
+
+        document.querySelectorAll('.project-filter-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeProjectCategory = btn.dataset.pcat;
+            renderProjectFilters();
+            renderProjects();
+          });
+        });
+      }
+
+      function renderProjects() {
+        const filtered = activeProjectCategory === 'All'
+          ? data.projects
+          : data.projects.filter(p => p.category === activeProjectCategory);
+
+        document.getElementById('projects-grid').innerHTML = filtered.map(proj => `
+          <article class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-xs font-mono text-emerald-600 dark:text-emerald-400">${proj.category}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono border ${
+                  proj.status === 'Completed' || proj.status === 'Prototype Completed'
+                    ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400'
+                    : 'border-amber-500/30 bg-amber-500/10 text-amber-600 dark:text-amber-400'
+                }">${proj.status}</span>
+              </div>
+
+              <h3 class="text-xl font-bold text-zinc-950 dark:text-white mb-1.5">${proj.title}</h3>
+              <p class="text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-4">${proj.tagline}</p>
+              <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-5">${proj.overview}</p>
+
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                ${proj.technologies.map(t => `
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/70 dark:border-zinc-800">${t}</span>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-zinc-200/80 dark:border-zinc-800/80 flex flex-wrap items-center justify-between gap-3">
+              <button type="button" data-open-project="${proj.id}"
+                class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
+                <span>View Architecture & Details</span>
+                <i class="fas fa-arrow-right text-[10px]"></i>
+              </button>
+
+              <div class="flex items-center gap-2">
+                ${proj.githubUrl ? `
+                  <a href="${proj.githubUrl}" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository for ${proj.title}"
+                    class="px-3 py-1.5 rounded-lg text-xs font-medium border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500 transition">
+                    <i class="fab fa-github mr-1"></i>Repo
+                  </a>` : ''}
+                ${proj.liveUrl ? `
+                  <a href="${proj.liveUrl}" target="_blank" rel="noopener noreferrer"
+                    class="px-3 py-1.5 rounded-lg text-xs font-medium bg-zinc-900 text-white dark:bg-white dark:text-zinc-950">
+                    Live Demo
+                  </a>` : ''}
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        document.querySelectorAll('[data-open-project]').forEach(btn => {
+          btn.addEventListener('click', () => openProjectModal(btn.dataset.openProject));
+        });
+      }
+
+      const projectModal = document.getElementById('project-modal');
+      const projectModalBody = document.getElementById('project-modal-body');
+
+      function openProjectModal(projectId) {
+        const proj = data.projects.find(p => p.id === projectId);
+        if (!proj) return;
+
+        projectModalBody.innerHTML = `
+          <div class="space-y-6">
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <span class="text-xs font-mono text-emerald-500">${proj.category}</span>
+                <span class="text-zinc-400">•</span>
+                <span class="text-xs font-mono text-zinc-500">${proj.status}</span>
+              </div>
+              <h3 id="modal-project-title" class="text-2xl sm:text-3xl font-extrabold text-zinc-950 dark:text-white">${proj.title}</h3>
+              <p class="text-sm text-zinc-500 mt-1">${proj.tagline}</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-zinc-50 dark:bg-zinc-900/70 border border-zinc-200/80 dark:border-zinc-800">
+                <h4 class="text-xs font-mono uppercase tracking-wider text-zinc-500 mb-1.5">Problem Statement</h4>
+                <p class="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed">${proj.problem}</p>
+              </div>
+              <div class="p-4 rounded-xl bg-zinc-50 dark:bg-zinc-900/70 border border-zinc-200/80 dark:border-zinc-800">
+                <h4 class="text-xs font-mono uppercase tracking-wider text-emerald-500 mb-1.5">Engineered Solution</h4>
+                <p class="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed">${proj.solution}</p>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-xs font-mono uppercase tracking-wider text-zinc-500 mb-2">My Contribution</h4>
+              <p class="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed">${proj.contribution}</p>
+            </div>
+
+            <div>
+              <h4 class="text-xs font-mono uppercase tracking-wider text-zinc-500 mb-2">Key Features & Implementation</h4>
+              <ul class="space-y-2 text-sm text-zinc-700 dark:text-zinc-300">
+                ${proj.features.map(f => `<li class="flex items-start gap-2.5"><i class="fas fa-check text-emerald-500 mt-1 text-xs"></i><span>${f}</span></li>`).join('')}
+              </ul>
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-2">
+              ${proj.technologies.map(t => `<span class="px-2.5 py-1 rounded-md text-xs font-mono bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800">${t}</span>`).join('')}
+            </div>
+
+            <div class="pt-4 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap gap-3">
+              ${proj.githubUrl ? `<a href="${proj.githubUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-semibold bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"><i class="fab fa-github mr-1.5"></i>View Source on GitHub</a>` : ''}
+              ${(proj.proofLinks || []).map(pl => `<a href="${pl.url}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-semibold border border-emerald-500/40 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400"><i class="fas ${pl.icon || 'fa-link'} mr-1.5"></i>${pl.label}</a>`).join('')}
+            </div>
+          </div>
+        `;
+        projectModal.classList.remove('hidden');
+      }
+
+      document.getElementById('close-project-modal').addEventListener('click', () => projectModal.classList.add('hidden'));
+      projectModal.addEventListener('click', (e) => { if (e.target === projectModal) projectModal.classList.add('hidden'); });
+
+      renderProjectFilters();
+      renderProjects();
+
+      // -------------------------------------------------------------------
+      // 6. COURSES & CERTIFICATIONS (Filter, Search, Sort)
+      // -------------------------------------------------------------------
+      const allCertCategories = [
+        "All",
+        "Artificial Intelligence & Machine Learning",
+        "Programming & Software Development",
+        "Data Science & Analytics",
+        "Cloud Computing",
+        "Cybersecurity",
+        "Web Development",
+        "Professional & Technical Skills",
+        "Other Certifications"
+      ];
+      let activeCertCategory = "All";
+      let certSearchQuery = "";
+      let certSortOrder = "newest";
+
+      function renderCertCategoryPills() {
+        document.getElementById('cert-category-filters').innerHTML = allCertCategories.map(cat => `
+          <button type="button" data-ccat="${cat}"
+            class="cert-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition ${
+              cat === activeCertCategory
+                ? 'bg-emerald-500 text-zinc-950 border-emerald-500 font-semibold'
+                : 'border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard text-zinc-600 dark:text-zinc-400 hover:border-emerald-500/50'
+            }">
+            ${cat}
+          </button>
+        `).join('');
+
+        document.querySelectorAll('.cert-cat-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeCertCategory = btn.dataset.ccat;
+            renderCertCategoryPills();
+            renderCertifications();
+          });
+        });
+      }
+
+      function renderCertifications() {
+        document.getElementById('cert-count-badge').textContent = `${data.coursesAndCertifications.length} Completed`;
+
+        let list = [...data.coursesAndCertifications];
+        if (activeCertCategory !== "All") {
+          list = list.filter(c => c.category === activeCertCategory);
+        }
+        if (certSearchQuery.trim()) {
+          const q = certSearchQuery.toLowerCase();
+          list = list.filter(c =>
+            c.name.toLowerCase().includes(q) ||
+            c.issuer.toLowerCase().includes(q) ||
+            c.platform.toLowerCase().includes(q) ||
+            c.skills.some(s => s.toLowerCase().includes(q))
+          );
+        }
+        list.sort((a, b) => {
+          return certSortOrder === 'newest'
+            ? (b.completionDate || '').localeCompare(a.completionDate || '')
+            : (a.completionDate || '').localeCompare(b.completionDate || '');
+        });
+
+        const grid = document.getElementById('certifications-grid');
+        if (list.length === 0) {
+          grid.innerHTML = `
+            <div class="col-span-full rounded-2xl border border-dashed border-zinc-300 dark:border-zinc-800 p-8 text-center text-sm text-zinc-500">
+              No certifications match this filter yet. Add new courses anytime in <code>data.js</code> or via the Content Update Studio.
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = list.map(cert => `
+          <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-mono text-emerald-600 dark:text-emerald-400">${cert.platform}</span>
+                ${cert.recent ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-blue-500/10 text-blue-500 border border-blue-500/30">Recent</span>` : ''}
+              </div>
+              <h3 class="font-bold text-base text-zinc-950 dark:text-white mb-1">${cert.name}</h3>
+              <p class="text-xs text-zinc-500 mb-3">${cert.issuer} • ${cert.displayDate || cert.completionDate}</p>
+              <p class="text-[11px] font-mono text-zinc-400 mb-4">${cert.category}</p>
+
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                ${cert.skills.map(s => `<span class="px-2 py-0.5 rounded text-[11px] bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">${s}</span>`).join('')}
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-zinc-200/80 dark:border-zinc-800/80 flex items-center justify-between text-xs">
+              <span class="font-mono text-zinc-500">${cert.credentialId ? `ID: ${cert.credentialId}` : 'Verified Coursework'}</span>
+              ${cert.verificationUrl
+                ? `<a href="${cert.verificationUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">Verify <i class="fas fa-arrow-up-right-from-square text-[10px]"></i></a>`
+                : `<span class="text-zinc-400 font-mono text-[11px]">Credential Link Pending</span>`}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('cert-search').addEventListener('input', (e) => {
+        certSearchQuery = e.target.value;
+        renderCertifications();
+      });
+      document.getElementById('cert-sort').addEventListener('change', (e) => {
+        certSortOrder = e.target.value;
+        renderCertifications();
+      });
+
+      renderCertCategoryPills();
+      renderCertifications();
+
+      // -------------------------------------------------------------------
+      // 7. ACHIEVEMENTS
+      // -------------------------------------------------------------------
+      document.getElementById('achievements-grid').innerHTML = data.achievements.map(item => `
+        <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6">
+          <div class="flex items-center justify-between text-xs font-mono mb-3">
+            <span class="text-emerald-600 dark:text-emerald-400">${item.category}</span>
+            <span class="text-zinc-500">${item.year}</span>
+          </div>
+          <h3 class="font-bold text-base text-zinc-950 dark:text-white mb-2">${item.title}</h3>
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">${item.description}</p>
+        </div>
+      `).join('');
+
+      // -------------------------------------------------------------------
+      // 8. CODING PROFILES & PLATFORM PROGRESS (GitHub Live API + Manual)
+      // -------------------------------------------------------------------
+      async function loadGitHubStats() {
+        const container = document.getElementById('github-stats-content');
+        const username = data.codingPlatforms.github.username;
+        const cacheKey = `gh_portfolio_${username}`;
+
+        try {
+          let payload = null;
+          const cached = sessionStorage.getItem(cacheKey);
+          if (cached) {
+            payload = JSON.parse(cached);
+          } else {
+            const [userRes, reposRes] = await Promise.all([
+              fetch(`https://api.github.com/users/${username}`),
+              fetch(`https://api.github.com/users/${username}/repos?per_page=100&sort=updated`)
+            ]);
+            if (!userRes.ok) throw new Error('GitHub API rate limit or network error');
+            const user = await userRes.json();
+            const repos = reposRes.ok ? await reposRes.json() : [];
+            payload = { user, repos };
+            sessionStorage.setItem(cacheKey, JSON.stringify(payload));
+          }
+
+          const { user, repos } = payload;
+          const langCounts = {};
+          repos.forEach(r => {
+            if (r.language) langCounts[r.language] = (langCounts[r.language] || 0) + 1;
+          });
+          const topLangs = Object.entries(langCounts)
+            .sort((a, b) => b[1] - a[1])
+            .slice(0, 5);
+
+          const featuredRepos = repos
+            .filter(r => !r.fork)
+            .slice(0, 3);
+
+          container.innerHTML = `
+            <div class="grid grid-cols-3 gap-3">
+              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-xl font-extrabold text-zinc-950 dark:text-white">${user.public_repos}</div>
+                <div class="text-[11px] font-mono text-zinc-500">Public Repos</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-xl font-extrabold text-zinc-950 dark:text-white">${user.followers}</div>
+                <div class="text-[11px] font-mono text-zinc-500">Followers</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-xl font-extrabold text-zinc-950 dark:text-white">${user.following}</div>
+                <div class="text-[11px] font-mono text-zinc-500">Following</div>
+              </div>
+            </div>
+
+            ${topLangs.length ? `
+              <div>
+                <div class="text-xs font-mono text-zinc-500 mb-2">Most-Used Languages (Across Public Repos)</div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${topLangs.map(([lang, count]) => `
+                    <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20">
+                      ${lang} (${count})
+                    </span>
+                  `).join('')}
+                </div>
+              </div>` : ''}
+
+            ${featuredRepos.length ? `
+              <div>
+                <div class="text-xs font-mono text-zinc-500 mb-2">Recent Public Repositories</div>
+                <div class="space-y-2">
+                  ${featuredRepos.map(r => `
+                    <a href="${r.html_url}" target="_blank" rel="noopener noreferrer"
+                      class="flex items-center justify-between p-2.5 rounded-xl border border-zinc-200/80 dark:border-zinc-800 hover:border-emerald-500/50 transition text-xs">
+                      <span class="font-semibold truncate pr-2">${r.name}</span>
+                      <span class="font-mono text-zinc-500 shrink-0">${r.language || 'Code'} • ★ ${r.stargazers_count}</span>
+                    </a>
+                  `).join('')}
+                </div>
+              </div>` : ''}
+          `;
+        } catch (err) {
+          container.innerHTML = `
+            <div class="p-4 rounded-xl bg-zinc-50 dark:bg-zinc-900/70 border border-zinc-200 dark:border-zinc-800 text-xs text-zinc-500 space-y-2">
+              <p>Live GitHub API temporarily unavailable. View verified profile directly:</p>
+              <a href="https://github.com/${username}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-emerald-500 hover:underline">
+                github.com/${username} <i class="fas fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          `;
+        }
+      }
+
+      function renderManualPlatformCards() {
+        const mg = data.codingPlatforms.mygov;
+        document.getElementById('mygov-dashboard-card').innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-6">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-500 flex items-center justify-center text-xl">
+                  <i class="fas fa-landmark"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg">MyGov India</h3>
+                  <p class="text-xs font-mono text-zinc-500">Campus Ambassador & Contributor</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-800">
+                  Manual Verified
+                </span>
+                <a href="${mg.proofAsset}" target="_blank" rel="noopener noreferrer" title="View MyGov Badge Proof"
+                  class="p-2 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500 transition text-xs">
+                  <i class="fas fa-certificate text-emerald-500"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5">
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-lg font-extrabold text-emerald-500">${mg.totalPoints !== null ? mg.totalPoints : '—'}</div>
+                <div class="text-[10px] font-mono text-zinc-500">MyGov Points</div>
+              </div>
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-lg font-extrabold">${mg.completedChallenges !== null ? mg.completedChallenges : '—'}</div>
+                <div class="text-[10px] font-mono text-zinc-500">Challenges</div>
+              </div>
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-lg font-extrabold">${mg.completedTasks !== null ? mg.completedTasks : '—'}</div>
+                <div class="text-[10px] font-mono text-zinc-500">Tasks</div>
+              </div>
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-lg font-extrabold">${mg.participatedQuizzes !== null ? mg.participatedQuizzes : '—'}</div>
+                <div class="text-[10px] font-mono text-zinc-500">Quizzes</div>
+              </div>
+            </div>
+
+            <div class="space-y-1.5 text-xs text-zinc-600 dark:text-zinc-400">
+              ${mg.campaigns.map(c => `<div class="flex items-start gap-2"><i class="fas fa-check-circle text-emerald-500 mt-0.5"></i><span>${c}</span></div>`).join('')}
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-zinc-200/70 dark:border-zinc-800/70 flex items-center justify-between text-[11px] font-mono text-zinc-500">
+            <span>Updated: ${mg.lastUpdated}</span>
+            <a href="${mg.proofAsset}" target="_blank" rel="noopener noreferrer" class="text-emerald-500 hover:underline">View Ambassador Proof</a>
+          </div>
+        `;
+
+        const sr = data.codingPlatforms.skillrack;
+        document.getElementById('skillrack-dashboard-card').innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-6">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-blue-500/15 text-blue-500 flex items-center justify-center text-xl">
+                  <i class="fas fa-terminal"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg">SkillRack</h3>
+                  <p class="text-xs font-mono text-zinc-500">Competitive Programming & Lab Tracks</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-800">
+                Manual Entry
+              </span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 mb-5">
+              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-xl font-extrabold text-blue-500">${sr.totalPoints !== null ? sr.totalPoints : '—'}</div>
+                <div class="text-[11px] font-mono text-zinc-500">Total Points</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-xl font-extrabold">${sr.problemsSolved !== null ? sr.problemsSolved : '—'}</div>
+                <div class="text-[11px] font-mono text-zinc-500">Solved</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-xl font-extrabold">${sr.dailyStreak !== null ? sr.dailyStreak : '—'}</div>
+                <div class="text-[11px] font-mono text-zinc-500">Streak</div>
+              </div>
+            </div>
+
+            <p class="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">${sr.notes}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-zinc-200/70 dark:border-zinc-800/70 flex items-center justify-between text-[11px] font-mono text-zinc-500">
+            <span>Status: ${sr.lastUpdated}</span>
+            <span>C • Python • Data Structures</span>
+          </div>
+        `;
+
+        const lc = data.codingPlatforms.leetcode;
+        const totalLc = (lc.easySolved || 0) + (lc.mediumSolved || 0) + (lc.hardSolved || 0);
+        const hasLcData = lc.totalSolved !== null || totalLc > 0;
+        const displayLcTotal = lc.totalSolved !== null ? lc.totalSolved : (hasLcData ? totalLc : '—');
+        const easyPct = hasLcData && displayLcTotal > 0 ? Math.round(((lc.easySolved || 0) / displayLcTotal) * 100) : 0;
+        const medPct = hasLcData && displayLcTotal > 0 ? Math.round(((lc.mediumSolved || 0) / displayLcTotal) * 100) : 0;
+        const hardPct = hasLcData && displayLcTotal > 0 ? Math.round(((lc.hardSolved || 0) / displayLcTotal) * 100) : 0;
+
+        document.getElementById('leetcode-dashboard-card').innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-6">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-orange-500/15 text-orange-500 flex items-center justify-center text-xl">
+                  <i class="fas fa-code"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg">LeetCode</h3>
+                  <p class="text-xs font-mono text-zinc-500">${lc.username ? `@${lc.username}` : 'Algorithmic Problem Solving'}</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-800">
+                Manual Entry
+              </span>
+            </div>
+
+            <div class="grid grid-cols-4 gap-2.5 mb-4">
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-lg font-extrabold">${displayLcTotal}</div>
+                <div class="text-[10px] font-mono text-zinc-500">Total</div>
+              </div>
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-lg font-extrabold text-emerald-500">${lc.easySolved !== null ? lc.easySolved : '—'}</div>
+                <div class="text-[10px] font-mono text-zinc-500">Easy</div>
+              </div>
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-lg font-extrabold text-amber-500">${lc.mediumSolved !== null ? lc.mediumSolved : '—'}</div>
+                <div class="text-[10px] font-mono text-zinc-500">Medium</div>
+              </div>
+              <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/70 dark:border-zinc-800">
+                <div class="text-lg font-extrabold text-rose-500">${lc.hardSolved !== null ? lc.hardSolved : '—'}</div>
+                <div class="text-[10px] font-mono text-zinc-500">Hard</div>
+              </div>
+            </div>
+
+            <!-- Difficulty Breakdown Bar -->
+            <div class="w-full h-2 rounded-full bg-zinc-200 dark:bg-zinc-800 overflow-hidden flex mb-3">
+              <div style="width: ${easyPct}%" class="bg-emerald-500"></div>
+              <div style="width: ${medPct}%" class="bg-amber-500"></div>
+              <div style="width: ${hardPct}%" class="bg-rose-500"></div>
+            </div>
+            <p class="text-xs text-zinc-500">
+              ${hasLcData
+                ? `Contest Rating: ${lc.contestRating || 'Unrated'} • Streak: ${lc.streak || 0} days`
+                : 'Ready for your verified LeetCode counts—update anytime in Content Studio.'}
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-zinc-200/70 dark:border-zinc-800/70 flex items-center justify-between text-[11px] font-mono text-zinc-500">
+            <span>Status: ${lc.lastUpdated}</span>
+            <a href="${lc.profileUrl}" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500">LeetCode Profile</a>
+          </div>
+        `;
+
+        document.getElementById('additional-platforms-grid').innerHTML = data.codingPlatforms.additionalPlatforms
+          .map(p => `
+            <a href="${p.profileUrl}" target="_blank" rel="noopener noreferrer"
+              class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-5 flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
+                <i class="fas ${p.icon}"></i>
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <h4 class="font-bold text-sm">${p.name}</h4>
+                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-500">${p.status}</span>
+                </div>
+                <p class="text-xs text-zinc-600 dark:text-zinc-400 mt-1">${p.highlight}</p>
+              </div>
+            </a>
+          `).join('');
+      }
+
+      loadGitHubStats();
+      renderManualPlatformCards();
+
+      // -------------------------------------------------------------------
+      // 9. GOVERNMENT PROGRAMMES & PROFESSIONAL DEVELOPMENT
+      // -------------------------------------------------------------------
+      const statusColorMap = {
+        "Completed": "border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
+        "Certificate Received": "border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
+        "In Progress": "border-blue-500/30 bg-blue-500/10 text-blue-600 dark:text-blue-400",
+        "Registered": "border-amber-500/30 bg-amber-500/10 text-amber-600 dark:text-amber-400",
+        "Applied": "border-zinc-400/40 bg-zinc-500/10 text-zinc-600 dark:text-zinc-300"
+      };
+
+      document.getElementById('government-grid').innerHTML = data.governmentProgrammes.map(gp => `
+        <div class="linear-card rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-mono text-zinc-500">${gp.category}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono border ${statusColorMap[gp.status] || statusColorMap['Applied']}">
+                ${gp.status}
+              </span>
+            </div>
+            <h3 class="font-bold text-lg text-zinc-950 dark:text-white mb-1">${gp.name}</h3>
+            <p class="text-xs text-zinc-500 mb-4">${gp.authority} • ${gp.registrationDate}</p>
+
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              ${gp.skillsGained.map(s => `<span class="px-2.5 py-1 rounded-md text-xs bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">${s}</span>`).join('')}
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-zinc-200/80 dark:border-zinc-800/80 flex items-center justify-between text-xs">
+            ${gp.proofUrl
+              ? `<a href="${gp.proofUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold text-emerald-600 dark:text-emerald-400 hover:underline"><i class="fas fa-file-circle-check mr-1"></i>${gp.proofLabel}</a>`
+              : `<span class="text-zinc-400 font-mono text-[11px]">Status Tracked</span>`}
+            ${gp.officialUrl
+              ? `<a href="${gp.officialUrl}" target="_blank" rel="noopener noreferrer" class="text-zinc-500 hover:text-zinc-900 dark:hover:text-white">Official Portal <i class="fas fa-arrow-up-right-from-square text-[10px]"></i></a>`
+              : ''}
+          </div>
+        </div>
+      `).join('');
+
+      // -------------------------------------------------------------------
+      // 10. EXPERIENCE & ACTIVITIES TIMELINE
+      // -------------------------------------------------------------------
+      document.getElementById('experience-timeline').innerHTML = data.experienceAndActivities.map(exp => `
+        <div class="relative pl-8">
+          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-zinc-50 dark:ring-surface-dark"></span>
+          <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-mono text-emerald-600 dark:text-emerald-400">${exp.type}</span>
+              <span class="text-xs font-mono text-zinc-500">${exp.duration}</span>
+            </div>
+            <h3 class="text-lg font-bold text-zinc-950 dark:text-white">${exp.role}</h3>
+            <p class="text-xs font-medium text-zinc-500 mb-3">${exp.organization}</p>
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-4">${exp.description}</p>
+            <div class="flex flex-wrap gap-2">
+              ${exp.highlights.map(h => `<span class="px-2.5 py-1 rounded-md text-xs bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/70 dark:border-zinc-800">${h}</span>`).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // -------------------------------------------------------------------
+      // 11. EDUCATION
+      // -------------------------------------------------------------------
+      document.getElementById('education-list').innerHTML = data.education.map(edu => `
+        <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-surface-darkCard p-6 sm:p-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-zinc-950 dark:text-white">${edu.degree}</h3>
+              <p class="text-sm text-zinc-600 dark:text-zinc-300 mt-1">${edu.institution} • ${edu.location}</p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30 font-semibold">
+                CGPA: ${edu.cgpa}
+              </span>
+              <span class="px-3 py-1 rounded-full text-xs font-mono bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">
+                ${edu.duration}
+              </span>
+            </div>
+          </div>
+          <p class="text-xs font-mono text-zinc-500 mb-4">${edu.currentYear}</p>
+          <ul class="space-y-2 text-sm text-zinc-600 dark:text-zinc-300">
+            ${edu.highlights.map(h => `<li class="flex items-start gap-2.5"><i class="fas fa-graduation-cap text-emerald-500 mt-1 text-xs"></i><span>${h}</span></li>`).join('')}
+          </ul>
+        </div>
+      `).join('');
+
+      // -------------------------------------------------------------------
+      // 12. VALIDATED CONTACT FORM (Real Endpoint or Mailto Fallback)
+      // -------------------------------------------------------------------
+      const contactForm = document.getElementById('contact-form');
+      const contactFeedback = document.getElementById('contact-feedback');
+
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const subject = document.getElementById('contact-subject').value.trim();
+        const message = document.getElementById('contact-message').value.trim();
+
+        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        if (!name || !emailValid || !subject || !message) {
+          contactFeedback.className = 'text-xs font-medium p-3.5 rounded-xl bg-rose-500/10 text-rose-500 border border-rose-500/30';
+          contactFeedback.textContent = 'Please complete all fields with a valid email address before sending.';
+          contactFeedback.classList.remove('hidden');
+          return;
+        }
+
+        const endpoint = data.contactConfig.formspreeEndpoint;
+        if (endpoint) {
+          try {
+            const res = await fetch(endpoint, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+              body: JSON.stringify({ name, email, subject, message })
+            });
+            if (!res.ok) throw new Error('Submission failed');
+            contactFeedback.className = 'text-xs font-medium p-3.5 rounded-xl bg-emerald-500/10 text-emerald-500 border border-emerald-500/30';
+            contactFeedback.textContent = 'Message sent successfully. Thank you for reaching out!';
+            contactFeedback.classList.remove('hidden');
+            contactForm.reset();
+          } catch (err) {
+            contactFeedback.className = 'text-xs font-medium p-3.5 rounded-xl bg-rose-500/10 text-rose-500 border border-rose-500/30';
+            contactFeedback.textContent = 'Unable to reach form service right now. Please email tarunragavravindran@gmail.com directly.';
+            contactFeedback.classList.remove('hidden');
+          }
+        } else {
+          const mailtoHref = `mailto:${data.profile.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${message}`)}`;
+          contactFeedback.className = 'text-xs font-medium p-3.5 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
+          contactFeedback.textContent = 'Opening your default email client with your pre-filled message...';
+          contactFeedback.classList.remove('hidden');
+          window.location.href = mailtoHref;
+        }
+      });
+
+      // -------------------------------------------------------------------
+      // 13. LOCAL CONTENT UPDATE STUDIO (Generates Updated data.js)
+      // -------------------------------------------------------------------
+      const studioModal = document.getElementById('studio-modal');
+      document.getElementById('open-studio-btn').addEventListener('click', () => studioModal.classList.remove('hidden'));
+      document.getElementById('close-studio-modal').addEventListener('click', () => studioModal.classList.add('hidden'));
+      studioModal.addEventListener('click', (e) => { if (e.target === studioModal) studioModal.classList.add('hidden'); });
+
+      document.getElementById('studio-apply-preview').addEventListener('click', async () => {
+        const mgPts = document.getElementById('studio-mygov-pts').value;
+        const srPts = document.getElementById('studio-sr-pts').value;
+        const srSolved = document.getElementById('studio-sr-solved').value;
+        const lcEasy = document.getElementById('studio-lc-easy').value;
+        const lcMed = document.getElementById('studio-lc-med').value;
+        const lcHard = document.getElementById('studio-lc-hard').value;
+
+        const todayLabel = new Date().toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+
+        if (mgPts !== '') { data.codingPlatforms.mygov.totalPoints = Number(mgPts); data.codingPlatforms.mygov.lastUpdated = todayLabel; }
+        if (srPts !== '') { data.codingPlatforms.skillrack.totalPoints = Number(srPts); data.codingPlatforms.skillrack.lastUpdated = todayLabel; }
+        if (srSolved !== '') { data.codingPlatforms.skillrack.problemsSolved = Number(srSolved); data.codingPlatforms.skillrack.lastUpdated = todayLabel; }
+        if (lcEasy !== '') { data.codingPlatforms.leetcode.easySolved = Number(lcEasy); data.codingPlatforms.leetcode.lastUpdated = todayLabel; }
+        if (lcMed !== '') { data.codingPlatforms.leetcode.mediumSolved = Number(lcMed); data.codingPlatforms.leetcode.lastUpdated = todayLabel; }
+        if (lcHard !== '') { data.codingPlatforms.leetcode.hardSolved = Number(lcHard); data.codingPlatforms.leetcode.lastUpdated = todayLabel; }
+
+        const certName = document.getElementById('studio-cert-name').value.trim();
+        const certIssuer = document.getElementById('studio-cert-issuer').value.trim();
+        const certPlatform = document.getElementById('studio-cert-platform').value.trim();
+        const certCat = document.getElementById('studio-cert-cat').value;
+        const certDate = document.getElementById('studio-cert-date').value || '2026-12';
+        const certUrl = document.getElementById('studio-cert-url').value.trim();
+
+        if (certName && certIssuer) {
+          data.coursesAndCertifications.unshift({
+            id: `cert-${Date.now()}`,
+            name: certName,
+            issuer: certIssuer,
+            platform: certPlatform || certIssuer,
+            completionDate: certDate,
+            displayDate: certDate,
+            category: certCat,
+            skills: [certCat.split('&')[0].trim()],
+            credentialId: "",
+            verificationUrl: certUrl,
+            certificateImage: "",
+            recent: true
+          });
+        }
+
+        renderManualPlatformCards();
+        renderCertifications();
+
+        const generatedFile = `const PORTFOLIO_DATA = ${JSON.stringify(data, null, 2)};\n`;
+        try {
+          await navigator.clipboard.writeText(generatedFile);
+          document.getElementById('studio-status').textContent = 'Preview updated & full data.js copied to clipboard! Paste it into data.js on GitHub.';
+        } catch (err) {
+          document.getElementById('studio-status').textContent = 'Preview updated live on page!';
+        }
+      });
+
+      // -------------------------------------------------------------------
+      // 14. SCROLL REVEAL OBSERVER
+      // -------------------------------------------------------------------
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    })();
+  </script>
 </body>
-</html>
+</html>S
