@@ -777,15 +777,7 @@ const PORTFOLIO_DATA = {
   ],
 
   experience: [
-    {
-      role: "Technical Event Organizer & Student Club Lead",
-      organization: "Sri Sairam Engineering College",
-      duration: "2026 – Present",
-      type: "Campus Technical Leadership",
-      description:
-        "Organized a campus-wide student hackathon and coordinated technical workshops focused on practical programming, data problem solving, and collaborative software building.",
-      highlights: ["Hosted Campus Technical Hackathon", "Workshop Coordination"]
-    },
+    
     {
       role: "MyGov Campus Ambassador",
       organization: "MyGov India — Sri Sairam Engineering College",
