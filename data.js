@@ -26,7 +26,7 @@ const PORTFOLIO_DATA = {
     email: "tarunragavravindran@gmail.com",
     profileImage: "profile.jpg",
     favicon: "favicon.png",
-    resumeUrl: "", // Set to e.g. "Tarun_Ragav_Resume.pdf" once uploaded to repo root
+    resumeUrl: "", // Set to e.g. "Tarun_Ragav_Resume.pdf" once uploaded to repo  root
     availability: "Open to Data Analyst & Analytics Internships",
     lastUpdated: "December 2026"
   },
