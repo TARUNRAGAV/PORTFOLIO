@@ -636,7 +636,7 @@ const PORTFOLIO_DATA = {
       proofAsset: "Screenshot%202026-02-12%20220255.png"
     },
     skillrack: {
-      profileUrl: "https://www.skillrack.com/"
+      profileUrl: "http://www.skillrack.com/profile/545170/d57f6722ce84b265c83fdff71fa108869a4d2d29"
     },
     leetcode: {
       username: "",
