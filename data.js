@@ -2,9 +2,7 @@
  * ============================================================================
  * TARUN RAGAV R — DATA ANALYST PORTFOLIO CONFIGURATION (data.js)
  * ============================================================================
- * Single source of truth for all 10 routes and the global footer.
- * Upload certificate files into the `/certificates/` folder in your repo root
- * and update `image` / `certificateUrl` below.
+ 
  * ============================================================================
  */
 
