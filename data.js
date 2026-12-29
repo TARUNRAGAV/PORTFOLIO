@@ -664,8 +664,8 @@ const PORTFOLIO_DATA = {
       ]
     },
     skillrack: {
-      totalPoints: 1232,
-      problemsSolved: 647,
+      totalPoints: 1254,
+      problemsSolved: 649,
       dailyStreak: null,
       focus: "C, Python, SQL & Data Structures"
     },
